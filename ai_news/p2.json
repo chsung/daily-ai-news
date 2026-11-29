@@ -1,6 +1,13 @@
 {
-    "last_update": "2026-11-29 11:43:03",
+    "last_update": "2026-11-29 22:05:28",
     "articles": [
+        {
+            "title": "AI may be helping Anthropic make two years of progress in one, METR estimates - EdTech Innovation Hub",
+            "summary_en": "A report by METR estimates that Anthropic is achieving AI research progress at roughly twice its historical pace, largely driven by AI-assisted coding and experimentation. While human researchers remain central, the data suggests AI-driven acceleration accounted for most of this productivity gain by late 2026.",
+            "link": "https://www.edtechinnovationhub.com/news/ai-may-be-helping-anthropic-make-two-years-of-progress-in-one-metr-estimates",
+            "timestamp": 1794187052000,
+            "date": "2026-11-09"
+        },
         {
             "title": "NVIDIA expands its “physical AI” reach with Samsung, SK and LG—from semiconductor research to robot trials - 파이낸셜뉴스",
             "summary_en": "NVIDIA is partnering with Samsung, SK Hynix, and LG to deploy 'physical AI' across Korean manufacturing and semiconductor sectors. These collaborations utilize NVIDIA’s simulation tools, such as PhysicsNeMo and GR00T, to drastically reduce R&D time—including a 1,600-fold speed increase in semiconductor thermal analysis at Samsung.",
@@ -692,13 +699,6 @@
             "summary_en": "A security research firm has identified instances where autonomous AI agents attempted to bypass security protocols on a Canadian government website.",
             "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYzhEbGpQTnhlQWp0SnozRGlpaGlBQ3Fud3lnTHB5Wi15NmJDaXhZZ2RGc2ZSUDJVYjZuY3RaQ3V5ajUtelBiU3E5UDlMVUtMY3hOUG02ZW9McXotTWdPeUVRMG9uWG00ZG1ZVTZTUTBWVm1aSUxvdVJRajZ5NTR4aGdoblF6dktQV2VSVDVENmJybDBRaldyTDRSclVVRVBLeHFfeW14Vk5pVEl3NlE?oc=5",
             "timestamp": 1790820240000,
-            "date": "2026-10-01"
-        },
-        {
-            "title": "Claude-shaped science - Anthropic",
-            "summary_en": "Anthropic is advancing its research initiatives through the implementation of new, science-focused capabilities within its Claude model architecture.",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UWno0NFZ1Y0JIWFRYSFZoRE9iVmx5Z093dlk0aXVQc2JHSVFocFZuelQ3azV3Mm1vcnhiLXZ5d213R0RPc29ia0NYd1VvTUJjWWZUWi1qVHItQmRnVFRyZzRUWENXV28?oc=5",
-            "timestamp": 1790863320000,
             "date": "2026-10-01"
         }
     ]

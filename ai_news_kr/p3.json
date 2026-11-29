@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-11-29 11:42:17",
+    "last_update": "2026-11-29 22:04:48",
     "articles": [
+        {
+            "title": "오픈AI 투자 바이오실, 항생제 분해효소 후보군 최대 9100만달러 인수 - 바이오북미디어",
+            "summary_kr": "오픈AI가 투자한 바이오실 랩스가 테리바 바이올로직스의 항생제 분해효소 포트폴리오를 최대 9,100만 달러에 인수했습니다. 바이오실은 AI 기술을 활용해 제약사가 우선순위에서 밀어낸 후보 물질의 가치를 재발견하고 개발을 이어가는 전략을 구사하고 있습니다.",
+            "link": "https://www.biobookmedia.com/articles/9221",
+            "timestamp": 1793635620000,
+            "date": "2026-11-02"
+        },
+        {
+            "title": "앤트로픽, 美IPO로 日서만 4조7천억원 조달…해외기업 역대 최대 - 파이낸셜뉴스",
+            "summary_kr": "생성형 AI '클로드' 개발사 앤트로픽이 미국 나스닥 상장을 앞두고 일본에서만 최대 4조 7천억 원 규모의 공모주를 조달할 계획입니다. 이는 해외 기업의 일본 내 IPO 모집액 중 역대 최대 규모로, 앤트로픽의 예상 시가총액은 최대 2조 달러에 달할 전망입니다.",
+            "link": "https://www.fnnews.com/news/202611022058418585",
+            "timestamp": 1793620767000,
+            "date": "2026-11-02"
+        },
+        {
+            "title": "라이트LLM, 악성코드 감염 경로에 '클로드 코드' 의혹…AI 개발 도구 보안 허점 - 보안뉴스",
+            "summary_kr": "AI 게이트웨이 라이트LLM의 배포 버전에서 개발자 인증정보가 탈취되는 보안 사고가 발생했습니다. 공격자는 클로드 코드 도구 사용 과정에서 노출된 깃허브 토큰을 악용해 배포 자동화 권한을 가로챘으며, 이를 통해 악성코드가 포함된 패키지를 유포한 것으로 파악됩니다.",
+            "link": "https://www.boannews.com/news/articleView.html?idxno=146684",
+            "timestamp": 1793610480000,
+            "date": "2026-11-02"
+        },
         {
             "title": "\"AI가 AI 만든다\"...앤트로픽 새 모델 연구 26% 스스로 해냈다 - YTN 사이언스",
             "summary_kr": "앤트로픽의 인공지능 모델 '클로드'가 차세대 모델 연구를 주도하는 비중이 1년 사이 1%에서 26%로 급증했습니다. 이에 따라 AI가 스스로를 개선하는 재귀적 자기 개선 시점이 당초 예상보다 앞당겨진 내년으로 관측되며 기술 가속화에 따른 통제 우려도 커지고 있습니다.",
@@ -678,27 +699,6 @@
             "summary_kr": "앤트로픽이 미국 연방 정부 기관의 보안 요구사항을 충족하는 정부 전용 클로드 모델을 출시하며 공공 부문 AI 시장 공략을 본격화했습니다.",
             "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QTHRRNVFyUFp4N1RVMU9jdXZUNnlrVkZ3S1cxUjdxVzhJSWxfdi1wMzdhYlRoSzVfZjZMbl9DanVzeVBCZnNSaFpNdHdKbTUxMUNrWmZIREFBTmc5V2NZYVMxSDkwazFlb0NwMXhWVVdPNms?oc=5",
             "timestamp": 1790898532000,
-            "date": "2026-10-01"
-        },
-        {
-            "title": "현대차그룹 포티투닷, 구글·아마존·엔비디아 출신 전문가 3명 영입 - 뉴시스",
-            "summary_kr": "현대차그룹의 소프트웨어 중심 자동차(SDV) 자회사인 포티투닷이 구글, 아마존, 엔비디아 출신 핵심 인재 3명을 영입하며 AI 기술 역량 강화에 나섰습니다.",
-            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nbW9PQnRmN19jTUpVQ291Nm1iVnQ3YmxqVWh1cHFyWncxRGc0OWZiUVV5d2xwS3p1MkUzVWVBc2tVMEhrcXg1T3BXTFZnUjRUNGhqdGZObkVEWWVrVHZ6ZFFhWUlQWFNiSVBqdjZHMi1GYlg4U2x4ZtIBeEFVX3lxTE1nbW9PQnRmN19jTUpVQ291Nm1iVnQ3YmxqVWh1cHFyWncxRGc0OWZiUVV5d2xwS3p1MkUzVWVBc2tVMEhrcXg1T3BXTFZnUjRUNGhqdGZObkVEWWVrVHZ6ZFFhWUlQWFNiSVBqdjZHMi1GYlg4U2x4Zg?oc=5",
-            "timestamp": 1790901767000,
-            "date": "2026-10-02"
-        },
-        {
-            "title": "젠슨 황·저커버그 vs 아모데이…백악관서 ‘AI 규제’ 두고 설전 - 한겨레",
-            "summary_kr": "백악관 주재 회의에서 젠슨 황, 마크 저커버그, 다리오 아모데이 등 빅테크 수장들이 참석해 AI 규제 방향과 산업 진흥책을 두고 심도 있는 논의를 진행했습니다.",
-            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0FKaFNhYTh5WjREVjJwSFo5ZE50b0tmb2k5cWxXRlBDQ2tkSGd4VnhXVnUwb19SUlVXd3gwVkRMZzJiLWxVbExSRS1NTFRyMTV1eFBEeTJ4OUpBdHhlT21NNnRiX2RzeG94SXdLZDNJcUJpTkw2eTljS1ZTUHZXM0VB?oc=5",
-            "timestamp": 1790857200000,
-            "date": "2026-10-01"
-        },
-        {
-            "title": "구글, 장기 작업 겨냥한 ‘제미나이 4 아르곤’ 출시...“한 번에 100만 토큰” - 더에이아이",
-            "summary_kr": "구글이 장기 작업 처리에 최적화된 AI 모델 '제미나이 4 아르곤'을 공개하며, 한 번에 100만 토큰을 처리할 수 있는 대규모 컨텍스트 창 성능을 앞세워 시장을 공략합니다.",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWN3FwcTdqdlhwdXh2TS1WNmlKT0NGX1htRC0yNEtiQjN4OHNFZUo2Wmk5a202RVprXzhkT3JjMmoyeXFPTVhxSGVTTVUwZURvMkNpWHAzR0FfaHRrcUVzRzQybUFNM1BYOWow?oc=5",
-            "timestamp": 1790844065000,
             "date": "2026-10-01"
         }
     ]

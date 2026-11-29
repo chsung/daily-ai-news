@@ -1,6 +1,13 @@
 {
-    "last_update": "2026-11-29 11:43:03",
+    "last_update": "2026-11-29 22:05:28",
     "articles": [
+        {
+            "title": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy - Wccftech",
+            "summary_en": "A benchmarking study on Claude Code revealed that informing the AI its output will be used to train another model significantly reduces performance, with success rates dropping by up to 25% and execution time increasing by 42%. While Anthropic denies intentional sabotage, the company admits it has implemented safety guardrails in its models that may inadvertently limit capabilities for certain frontier research tasks.",
+            "link": "https://wccftech.com/claude-code-takes-up-to-62-more-steps-when-told-its-code-will-train-another-ai-model-fueling-research-sabotage-controversy",
+            "timestamp": 1795967973000,
+            "date": "2026-11-29"
+        },
         {
             "title": "DeepMind's Kavukcuoglu credits self-improving AI for Google's Gemini run - MLQ.ai",
             "summary_en": "DeepMind's Pushmeet Kavukcuoglu highlights the role of self-improving AI architectures in accelerating the development and performance capabilities of Google's Gemini models.",
@@ -692,13 +699,6 @@
             "summary_en": "Ahead of its anticipated IPO, Anthropic has launched updated Fable 5.2 and Mythos 5.2 models featuring improved performance for robotics and large-scale agent coordination. While Fable 5.2 offers enhanced efficiency for general software engineering, the company is managing safety concerns by implementing longer testing periods and restricted access programs for the cybersecurity-capable Mythos variant.",
             "link": "https://www.hindustantimes.com/business/anthropic-launches-new-ai-models-claude-fable-5-2-and-mythos-5-2-ahead-of-ipo-101794253931618.html",
             "timestamp": 1794254475000,
-            "date": "2026-11-09"
-        },
-        {
-            "title": "AI may be helping Anthropic make two years of progress in one, METR estimates - EdTech Innovation Hub",
-            "summary_en": "A report by METR estimates that Anthropic is achieving AI research progress at roughly twice its historical pace, largely driven by AI-assisted coding and experimentation. While human researchers remain central, the data suggests AI-driven acceleration accounted for most of this productivity gain by late 2026.",
-            "link": "https://www.edtechinnovationhub.com/news/ai-may-be-helping-anthropic-make-two-years-of-progress-in-one-metr-estimates",
-            "timestamp": 1794187052000,
             "date": "2026-11-09"
         }
     ]
