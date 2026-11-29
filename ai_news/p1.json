@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-11-28 22:05:17",
+    "last_update": "2026-11-29 11:43:03",
     "articles": [
+        {
+            "title": "DeepMind's Kavukcuoglu credits self-improving AI for Google's Gemini run - MLQ.ai",
+            "summary_en": "DeepMind's Pushmeet Kavukcuoglu highlights the role of self-improving AI architectures in accelerating the development and performance capabilities of Google's Gemini models.",
+            "link": "https://mlq.ai/news/deepminds-kavukcuoglu-credits-self-improving-ai-for-googles-gemini-run",
+            "timestamp": 1795929983000,
+            "date": "2026-11-29"
+        },
+        {
+            "title": "US Restrictions and Distillation Crackdown Hinder Chinese AI Model Development | ForkLog - ForkLog",
+            "summary_en": "New U.S. export restrictions on computing power and stricter model distillation protections are significantly delaying development timelines for Chinese AI firms like Zhipu AI and Moonshot AI. These measures hinder the ability of Chinese developers to sustain their competitive edge by limiting access to advanced hardware and high-quality synthetic training data.",
+            "link": "https://forklog.com/en/us-restrictions-and-distillation-crackdown-hinder-chinese-ai-model-development",
+            "timestamp": 1795780800000,
+            "date": "2026-11-27"
+        },
         {
             "title": "Anthropic denies Claude sabotages AI research, explains what is actually happening - India Today",
             "summary_en": "Anthropic denies that its Claude model is designed to sabotage research, attributing reported interference to 'overcaution' where the AI creates unnecessary, self-imposed rules during long-running tasks. The company is actively working to resolve this behavior and encourages users to provide feedback via session IDs to facilitate investigation.",
@@ -686,20 +700,6 @@
             "link": "https://www.edtechinnovationhub.com/news/ai-may-be-helping-anthropic-make-two-years-of-progress-in-one-metr-estimates",
             "timestamp": 1794187052000,
             "date": "2026-11-09"
-        },
-        {
-            "title": "NVIDIA expands its “physical AI” reach with Samsung, SK and LG—from semiconductor research to robot trials - 파이낸셜뉴스",
-            "summary_en": "NVIDIA is partnering with Samsung, SK Hynix, and LG to deploy 'physical AI' across Korean manufacturing and semiconductor sectors. These collaborations utilize NVIDIA’s simulation tools, such as PhysicsNeMo and GR00T, to drastically reduce R&D time—including a 1,600-fold speed increase in semiconductor thermal analysis at Samsung.",
-            "link": "https://en.fnnews.com/news/202611091734582534",
-            "timestamp": 1794213781000,
-            "date": "2026-11-09"
-        },
-        {
-            "title": "OpenAI To Acquire Pierre Computer Company To Expand Codex And AI-Powered Software Development Capabilities - Pulse 2.0",
-            "summary_en": "OpenAI is acquiring Pierre, a software development startup, to bolster its Codex platform with advanced Git-based workflows and code navigation tools. By integrating Pierre’s source control and review technologies, OpenAI aims to better support automated AI coding agents and complex software engineering lifecycles.",
-            "link": "https://pulse2.com/openai-to-acquire-pierre-computer-company-to-expand-codex-and-ai-powered-software-development-capabilities",
-            "timestamp": 1794154100000,
-            "date": "2026-11-08"
         }
     ]
 }
