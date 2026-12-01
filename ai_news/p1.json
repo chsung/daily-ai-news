@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-11-30 13:14:00",
+    "last_update": "2026-12-01 05:37:44",
     "articles": [
+        {
+            "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself - Reuters",
+            "summary_en": "Anthropic CEO Dario Amodei has publicly outlined a strategic plan to implement safety-focused constraints, or 'speed limits,' on the self-improvement capabilities of artificial intelligence systems.",
+            "link": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30",
+            "timestamp": 1796059504000,
+            "date": "2026-11-30"
+        },
+        {
+            "title": "Anthropic says it has cracked form of advanced data protection encryption - The Guardian",
+            "summary_en": "Anthropic has identified a theoretical method to compromise lattice-based encryption standards, prompting the company to delay its next model's development by six weeks to bolster AI safety and alignment.",
+            "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+            "timestamp": 1796063400000,
+            "date": "2026-11-30"
+        },
+        {
+            "title": "Apple Strikes Deals With Over 25 News Publishers to Feed Siri AI | PYMNTS.com - PYMNTS.com",
+            "summary_en": "Apple has secured licensing agreements with over 25 major news publishers, including the Associated Press and USA Today, to provide verified, high-quality content for its enhanced Siri AI responses.",
+            "link": "https://www.pymnts.com/news/artificial-intelligence/2026/apple-strikes-deals-with-over-25-news-publishers-to-feed-siri-ai",
+            "timestamp": 1796069517000,
+            "date": "2026-11-30"
+        },
         {
             "title": "Google DeepMind Staffers Quit Over Military AI as Drone CEO Warns of Risk - Military.com",
             "summary_en": "Google DeepMind employees are resigning over the company's expanding military AI contracts, citing concerns that current oversight is insufficient for safe deployment in defense settings. Meanwhile, industry leaders argue that rapid AI development is necessary to remain competitive against adversaries, despite the inherent risks of autonomous or semi-autonomous military systems.",
@@ -679,27 +700,6 @@
             "link": "https://thequantuminsider.com/2026/11/10/quera-harvard-anthropic-ai-quantum-circuit-resource-requirements",
             "timestamp": 1794334401000,
             "date": "2026-11-10"
-        },
-        {
-            "title": "AWS Commits $100 Million To Expand AI Use In Healthcare - CIO Africa",
-            "summary_en": "AWS has launched a $100 million initiative to provide cloud infrastructure and AI tools to healthcare organizations, aiming to address critical resource gaps in underserved regions over the next five years. The program specifically targets three pillars: expanding healthcare access, advancing research in women’s and children’s health, and tackling global food insecurity.",
-            "link": "https://cioafrica.co/aws-commits-100-million-to-expand-ai-use-in-healthcare-targeting-underserved-markets",
-            "timestamp": 1794297180000,
-            "date": "2026-11-10"
-        },
-        {
-            "title": "NVIDIA and KAIST Partner to Build 1 Million Korean AI Datasets - 조선일보",
-            "summary_en": "NVIDIA is partnering with KAIST to address the scarcity of Korean-language training data by investing $300 million over five years to produce 1 million high-quality datasets. The initiative focuses on utilizing synthetic data technology to improve AI proficiency in Korean while providing domestic researchers with essential GPU resources and expertise.",
-            "link": "https://www.chosun.com/english/industry-en/2026/11/10/NE5WIIIF7VAUPCW6KN2YDVZTP4",
-            "timestamp": 1794300416000,
-            "date": "2026-11-10"
-        },
-        {
-            "title": "Nvidia launches GR00T 2, a robot model that learns new skills from human video, and Isaac Lab 3 at CoRL - MLQ.ai",
-            "summary_en": "NVIDIA has unveiled GR00T 2, a foundational model that enables robots to acquire new skills by observing human video, alongside the release of Isaac Lab 3. These technologies were introduced at the Conference on Robot Learning (CoRL) to accelerate the development and training of autonomous robotic systems.",
-            "link": "https://mlq.ai/news/nvidia-launches-gr00t-2-a-robot-model-that-learns-new-skills-from-human-video-and-isaac-lab-3-at-corl",
-            "timestamp": 1794268633000,
-            "date": "2026-11-09"
         }
     ]
 }
