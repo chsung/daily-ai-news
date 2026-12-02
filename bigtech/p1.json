@@ -1,6 +1,78 @@
 {
-    "last_update": "2026-12-01 06:14:35",
+    "last_update": "2026-12-02 13:20:44",
     "articles": [
+        {
+            "company": "Microsoft",
+            "timestamp": 1796158094000,
+            "date": "2026-12-01",
+            "title": "Designing tomorrow's airport journeys with the help of Microsoft Copilot  - Source EMEA",
+            "summary_kr": "daa International은 마이크로소프트 코파일럿을 도입하여 복잡한 공항 설계 및 물류 최적화 과정을 획기적으로 단축하고, 전문 인력이 고부가가치 업무에 집중할 수 있는 환경을 구축했습니다.",
+            "summary_en": "daa International has integrated Microsoft Copilot to significantly accelerate complex airport design and logistics, allowing its expert staff to focus on high-value client advisory work.",
+            "link": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1796155085000,
+            "date": "2026-12-01",
+            "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+            "summary_kr": "NVIDIA는 에이전트 보안을 위한 의사결정 모델의 지연 시간을 획기적으로 줄이기 위해 Vera Rubin 플랫폼에 Groq 3 LPX를 도입하여, 기존 하드웨어 대비 20배 빠른 보안 검증 성능을 구현했습니다.",
+            "summary_en": "NVIDIA has integrated the Groq 3 LPX into its Vera Rubin platform to minimize latency in agentic security, delivering up to 20x faster decision-model processing compared to standard industry hardware.",
+            "link": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1796154000000,
+            "date": "2026-12-01",
+            "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+            "summary_kr": "엔비디아는 우주 데이터 센터를 위한 고성능 컴퓨팅 플랫폼 'Kyber Galaxy'와 지리공간 AI 에이전트 도구 'GeoNeMo'를 출시하여 궤도 상의 AI 추론 및 데이터 처리 능력을 혁신합니다.",
+            "summary_en": "NVIDIA is transforming orbital AI with 'Kyber Galaxy', a space-qualified high-performance computing platform, and 'GeoNeMo', a geospatial AI toolkit, to accelerate satellite data-to-insight workflows.",
+            "link": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1796151600000,
+            "date": "2026-12-01",
+            "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+            "summary_kr": "엔비디아의 'Aerial Sense'는 AI와 GPU 가속을 활용해 5G 무선 네트워크를 고정밀 객체 감지 플랫폼으로 전환하여, 별도의 전용 감지 하드웨어 없이도 산업용 감지 및 공간 인식 서비스를 구현할 수 있게 합니다.",
+            "summary_en": "NVIDIA’s 'Aerial Sense' platform leverages AI and GPU-accelerated signal processing to transform 5G networks into high-fidelity sensing systems, enabling spatial awareness and industrial applications without the need for dedicated sensing hardware.",
+            "link": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1796151600000,
+            "date": "2026-12-01",
+            "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+            "summary_kr": "엔비디아는 에이전트 기반 AI 워크로드의 데이터 처리 병목 현상을 해결하기 위해 스토리지 및 연산 트래픽을 스케일아웃 네트워크로 통합하여 대역폭을 극대화하는 새로운 레퍼런스 아키텍처를 발표했습니다.",
+            "summary_en": "NVIDIA has introduced a new reference architecture that optimizes agentic AI workloads by routing both storage and compute traffic through a scale-out network, effectively overcoming traditional data bandwidth bottlenecks.",
+            "link": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1796144400000,
+            "date": "2026-12-01",
+            "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+            "summary_kr": "구글 딥마인드의 'CellGemma'는 경량화된 오픈 파운데이션 모델로, 약물 및 유전자 치료에 대한 세포 반응을 가상으로 시뮬레이션하여 암 연구의 속도와 효율성을 획기적으로 높입니다.",
+            "summary_en": "Google DeepMind’s CellGemma is a lightweight open foundation model that accelerates cancer research by virtually predicting cellular responses to drugs and genetic interventions with high efficiency.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1796142600000,
+            "date": "2026-12-01",
+            "title": "OpenAI and AWS expand partnership at re:Invent",
+            "summary_kr": "OpenAI와 AWS가 파트너십을 대폭 확대하여 Amazon Bedrock 내 사이버 보안 모델 강화, 공동 엔지니어링 지원, 크레딧 제공을 통해 기업들의 AI 도입과 실무 적용을 가속화합니다.",
+            "summary_en": "OpenAI and AWS have significantly expanded their partnership to accelerate enterprise AI adoption by integrating advanced cyber models into Amazon Bedrock, providing joint engineering support, and offering deployment credits.",
+            "link": "https://openai.com/index/openai-aws-reinvent-2026"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1792454400000,
+            "date": "2026-10-20",
+            "title": "How Claude designed protein binders against scorpion neurotoxins",
+            "summary_kr": "앤스로픽은 클로드(Claude)를 활용해 전갈 독소에 결합하는 단백질 바인더 17개를 성공적으로 설계했으며, 이는 AI가 소외된 질병의 치료제 개발 속도를 획기적으로 높일 수 있음을 시사합니다.",
+            "summary_en": "Anthropic successfully used Claude to design 17 protein binders against scorpion neurotoxins, demonstrating that AI can significantly accelerate the discovery process for neglected diseases.",
+            "link": "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design"
+        },
         {
             "company": "Microsoft",
             "timestamp": 1796058054000,
@@ -828,78 +900,6 @@
             "summary_kr": "구글 랩스가 출시한 'Stitch Loop'은 코드베이스와 실시간 메트릭을 연동해 제품 출시 후 유지보수와 최적화를 24시간 자율적으로 수행하는 AI 에이전트 서비스입니다.",
             "summary_en": "Google Labs has introduced 'Stitch Loop,' an autonomous product agent that connects to your codebase and live metrics to continuously maintain and optimize products 24/7.",
             "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1795021200000,
-            "date": "2026-11-18",
-            "title": "Build Training-Ready Physical AI Datasets with Two Prompts in NVIDIA Cosmos",
-            "summary_kr": "엔비디아의 'Cosmos Data Factory'는 두 개의 프롬프트만으로 물리 AI 학습을 위한 고품질 데이터를 자동 생성하고 관리할 수 있는 플랫폼으로, 데이터 구축의 비용과 시간을 획기적으로 단축합니다.",
-            "summary_en": "NVIDIA's 'Cosmos Data Factory' streamlines physical AI development by enabling users to curate and generate high-quality, diverse training datasets through a simplified, two-prompt orchestration process.",
-            "link": "https://developer.nvidia.com/blog/build-training-ready-physical-ai-datasets-with-two-prompts-in-nvidia-cosmos"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1795014000000,
-            "date": "2026-11-18",
-            "title": "Tackling GPU Bottlenecks in Plane-Wave DFT with K-Point Batching and Mixed Precision",
-            "summary_kr": "엔비디아는 평면파 DFT 계산 시 K-포인트 배칭과 혼합 정밀도를 활용하는 'Daviator' 기술을 도입하여, GPU 병목 현상을 해결하고 기존 CPU 대비 최대 22배 빠른 연산 속도와 75%의 비용 절감을 달성했습니다.",
-            "summary_en": "NVIDIA introduced 'Daviator' to optimize plane-wave DFT by using k-point batching and mixed precision, overcoming GPU bottlenecks to achieve up to 22x faster performance and 75% cost reduction compared to CPU-based execution.",
-            "link": "https://developer.nvidia.com/blog/tackling-gpu-bottlenecks-in-plane-wave-dft-with-k-point-batching-and-mixed-precision"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1794873600000,
-            "date": "2026-11-17",
-            "title": "Claude solves two open problems in the physics of black holes",
-            "summary_kr": "AI 모델 클로드(Claude)가 20년 넘게 풀리지 않았던 블랙홀 물리학 난제들을 해결하며 양자 중력 이론 연구의 새로운 돌파구를 마련했습니다.",
-            "summary_en": "AI model Claude has solved long-standing challenges in black hole physics, marking a significant breakthrough in the pursuit of a unified theory of quantum gravity.",
-            "link": "https://www.anthropic.com/research/claude-black-hole-physics"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1794863189000,
-            "date": "2026-11-16",
-            "title": "What AI at work really costs | Microsoft Copilot Blog",
-            "summary_kr": "마이크로소프트가 의뢰한 연구에 따르면, Copilot은 ChatGPT Enterprise 및 Claude Enterprise와 유사한 업무 품질을 유지하면서도 실제 사용량 기반 비용을 고려할 때 일반 및 고급 사용자 모두에게 가장 낮은 총소유비용(TCO)을 제공하는 것으로 나타났습니다.",
-            "summary_en": "A Microsoft-commissioned study reveals that Copilot offers the lowest total cost of ownership (TCO) for both everyday and advanced users compared to ChatGPT Enterprise and Claude Enterprise, while maintaining comparable output quality across identical workloads.",
-            "link": "https://www.microsoft.com/en-us/copilot/blog/2026/11/16/what-ai-at-work-really-costs"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1791244800000,
-            "date": "2026-10-06",
-            "title": "Expanding the Cyber Verification Program",
-            "summary_kr": "사이버 보안 전문가들에게 자사의 고성능 AI 모델에 대한 맞춤형 접근 권한을 제공하는 '사이버 검증 프로그램(CVP)'을 3단계 접근 체계로 확대 개편했습니다.",
-            "summary_en": "The Cyber Verification Program (CVP) has been expanded into a three-tier access system, providing qualified security professionals with tailored access to advanced AI models for defensive and adversarial operations.",
-            "link": "https://www.anthropic.com/news/cyber-verification-program"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1794952800000,
-            "date": "2026-11-17",
-            "title": "How genome mapping can help researchers better understand disease",
-            "summary_kr": "구글 딥마인드의 AlphaGenome은 90억 개의 DNA 변이 영향을 예측하는 AlphaGenome Atlas를 통해 유전 질환의 원인 규명 및 치료제 개발을 가속화하고 있습니다.",
-            "summary_en": "Google DeepMind's AlphaGenome accelerates the identification of disease-causing genetic variants and drug discovery by providing predictive impact scores through its comprehensive AlphaGenome Atlas.",
-            "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1794939016000,
-            "date": "2026-11-17",
-            "title": "Microsoft and Salesforce Announce Copilotforce Partnership at Ignite",
-            "summary_kr": "마이크로소프트와 세일즈포스가 파트너십을 통해 세일즈포스의 데이터와 업무 프로세스를 마이크로소프트 코파일럿 환경에 통합하여 엔터프라이즈 생산성을 극대화합니다.",
-            "summary_en": "Microsoft and Salesforce have partnered to integrate Salesforce data and business processes into Microsoft Copilot, enabling seamless enterprise productivity and AI-driven decision-making.",
-            "link": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1794938424000,
-            "date": "2026-11-17",
-            "title": "Apollo Hospitals and Microsoft build AI-powered DTH agent to transform patient safety reviews",
-            "summary_kr": "아폴로 병원과 마이크로소프트는 환자 안전 검토 과정을 자동화하는 AI 에이전트를 도입하여, 데이터 분석 시간을 대폭 단축하고 의료진이 고위험 사례 관리에 집중할 수 있는 환경을 구축했습니다.",
-            "summary_en": "Apollo Hospitals and Microsoft have developed an AI-powered agent to automate patient safety reviews, significantly reducing data analysis time and allowing clinicians to focus on complex, high-priority medical cases.",
-            "link": "https://news.microsoft.com/source/features/digital-transformation/at-apollo-hospitals-clinicians-use-a-continuous-learning-ai-system-to-improve-patient-safety-reviews"
         }
     ]
 }
