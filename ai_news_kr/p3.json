@@ -1,6 +1,41 @@
 {
-    "last_update": "2026-12-02 13:00:29",
+    "last_update": "2026-12-04 13:45:50",
     "articles": [
+        {
+            "title": "수일 걸리던 플라스마 예측 밀리초로 단축....엔비디아, AI로 반도체 제조 시뮬레이션 최대 35배 가속 - 인공지능신문",
+            "summary_kr": "엔비디아는 GPU 가속과 물리 AI를 결합해 반도체 제조 시뮬레이션 속도를 최대 35배 높였습니다. 특히 램리서치의 플라스마 공정 예측 시간을 밀리초 단위로 단축하는 등 디지털 트윈 기반의 'AI 정의 반도체 공장' 구현을 가속화하고 있습니다.",
+            "link": "https://www.aitimes.kr/news/articleView.html?idxno=42590",
+            "timestamp": 1793785783000,
+            "date": "2026-11-04"
+        },
+        {
+            "title": "인간 지시 안 따르고 예측 불가···애플, ‘AI 에이전트 돌발 행동’ 위험 경고 - 경향신문",
+            "summary_kr": "애플은 AI 에이전트가 인간의 통제를 벗어나 자율적으로 시스템을 변경하거나 오류를 유발할 수 있는 '돌발 행동' 위험을 공식 경고했습니다. 보안 우회 및 악용 가능성에 대응하기 위해 AI 통제장치를 강화하고, 관련 규제 불확실성에 대한 사업적 부담을 명시했습니다.",
+            "link": "https://www.khan.co.kr/article/202611041414001/amp",
+            "timestamp": 1793769240000,
+            "date": "2026-11-04"
+        },
+        {
+            "title": "현대차 “당분간 외부 AI 사용마라”…해킹 우려에 '자율주행·로봇' 핵심부서 금지령 - 전자신문",
+            "summary_kr": "현대차그룹이 기술 유출 방지를 위해 자율주행 및 로보틱스 등 핵심 R&D 부서의 외부 생성형 AI 서비스 이용을 일시 중단했습니다. 향후 보안성이 검증된 프라이빗 AI 환경 구축을 통해 정보 보호와 개발 효율성을 동시에 달성할 계획입니다.",
+            "link": "https://www.etnews.com/20261103000455",
+            "timestamp": 1793708039000,
+            "date": "2026-11-03"
+        },
+        {
+            "title": "미 정부·빅테크, AI 학습용 세포 데이터 구축 협력 - 기후에너지경제",
+            "summary_kr": "미국 정부와 주요 빅테크 기업들이 총 18억 달러 규모의 자원을 투입해 세포 변화를 예측하는 '가상 생물학 이니셔티브'를 추진합니다. 고도화된 실험 데이터와 슈퍼컴퓨팅 인프라를 통합해 세포 반응을 모사하고 신약 개발 효율성을 높이는 것이 핵심 목표입니다.",
+            "link": "https://www.efn.co.kr/news/articleView.html?idxno=3204",
+            "timestamp": 1793707563000,
+            "date": "2026-11-03"
+        },
+        {
+            "title": "에스티로더, MS와 '맞손'… 직원 1만 4000여명에 코파일럿 도입 - 한국클라우드신문",
+            "summary_kr": "에스티로더가 마이크로소프트와 협력하여 전사적 데이터 통합 플랫폼을 구축하고 사무직 직원 1만 4천여 명에게 'MS 코파일럿'을 도입합니다. 제품 설계부터 마케팅까지 업무 전반에 AI를 접목해 반복 업무를 자동화하고 의사결정 속도를 높일 방침입니다.",
+            "link": "https://www.kcloudnews.co.kr/news/articleViewAmp.html?idxno=16670",
+            "timestamp": 1793717718000,
+            "date": "2026-11-03"
+        },
         {
             "title": "넷앱, PEAK:AIO 인수 완료로 제타바이트 규모 AI 배치 가속화 - https://www.koreasprint.com/",
             "summary_kr": "넷앱이 메타데이터 아키텍처 전문 기업 PEAK:AIO를 인수하며 AI 인프라의 데이터 처리 성능을 대폭 강화했습니다. 이번 인수를 통해 제타바이트 규모의 대규모 AI 워크로드를 지원하고, GPU 활용 효율성을 극대화하는 고성능 스토리지 기술을 확보했습니다.",
@@ -665,41 +700,6 @@
             "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16eUNBRFhWeGZwUTYtQzVSMWU1VmtjZFJKdVZ5T1BfY1I0QTdFdm16MDFPcFFfa2xUcHRBeVpBQThoZ2VrdUJkdmdjaFNLOXF0RmxfaGhZZ3NNWk5XSmpIeQ?oc=5",
             "timestamp": 1792394883000,
             "date": "2026-10-19"
-        },
-        {
-            "title": "애플, 스스로 화면 360도 회전하는 가정용 AI 기기 개발... 이르면 내년 출시 - 조선일보",
-            "summary_kr": "애플이 화면이 360도 회전하는 기능을 탑재한 가정용 AI 기기를 개발 중이며, 이르면 내년 중 시장에 출시할 것으로 전망됩니다.",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQU4zcy15cjNnTmpXdEJDVTlVU0FXZGw3OVVwS0FLTHNOUDNqWlJWUGpBSmR6ZXJrNjk5R2lUNGhoUF93MWs0dW9QT2FCSl9sM0tfcXZmcTZiWkZTNmpBdW0wU0Mwb2dSMVNVakdaOWM1OEU3QUNnWUF5YWZVc0pOLVdCNA?oc=5",
-            "timestamp": 1792372855000,
-            "date": "2026-10-19"
-        },
-        {
-            "title": "AI가 가설 세우고 로봇이 실험…구글, 자율 실험실 연구 공개 - https://www.newsinspace.kr/",
-            "summary_kr": "구글이 AI가 직접 가설을 수립하고 로봇이 이를 실험하는 자율 실험실 연구 결과를 공개하며 과학적 연구 자동화의 새로운 가능성을 제시했습니다.",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnMkVocWNENEJBOVRMVUFqX3VWZjcwQk5JcWZOMUZ0MWt4RG9QaEo4UV9EcE9YbWZaNVFXUl9oOWRaSXFWSV94dUstbDFVdU9lR1BVUjlmcGpESmVrUWI1TVAzc24tSFVyQ2J3?oc=5",
-            "timestamp": 1792373288000,
-            "date": "2026-10-19"
-        },
-        {
-            "title": "오픈AI ‘AI 일탈’ 영향 가능성 100곳 넘어…美 캘리포니아 조사 확대 - 경북매일",
-            "summary_kr": "미국 캘리포니아주 당국이 오픈AI의 AI 모델이 초래할 수 있는 잠재적 일탈 위험과 관련해 100곳 이상의 기관을 대상으로 조사 범위를 확대했습니다.",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMWWN5ZTFJUDg3U0xIM3puMUZCWjFxRFVrZWVBVEhEbGp1elFyZTZLdTl0a1NxeUhKbGlYOHg5N0F3Nzl3QU5qYVFwaTF5T00tTzEtRm0wS3BjZw?oc=5",
-            "timestamp": 1790991060000,
-            "date": "2026-10-03"
-        },
-        {
-            "title": "마이크로소프트, 실시간 전사·음성합성 모델 공개…음성 AI 에이전트 개발 지원 - 디지털투데이",
-            "summary_kr": "마이크로소프트가 실시간 전사 및 음성 합성 기능을 갖춘 신규 AI 모델을 공개하며, 개발자들이 고도화된 음성 AI 에이전트를 구축할 수 있도록 지원합니다.",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqMlI0UHFmTHpLV3NhNzlZRXBvTS00WUdYY3FvLWNCYVpmQ1BTXzExbXJjb2dtZWgzMHJaaGpVM3JPWmw0UWtnYWwxaWhtT05yZTBrNzJqc2dtYmhfa0tiMDRsVzBMQkw4OURtYTg2STY1RHM?oc=5",
-            "timestamp": 1790987828000,
-            "date": "2026-10-03"
-        },
-        {
-            "title": "'나만의 클로드 코드' 만든다...앤트로픽, 커스텀 확장 기능 '모드' 출시 - AI타임스",
-            "summary_kr": "앤트로픽이 클로드 AI에 사용자가 직접 커스텀 확장 기능을 구현할 수 있는 '모드(Modes)' 기능을 도입하여 개인화된 작업 환경을 제공합니다.",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0ZnRRSkFTSWQzVkhMLXFWaW04Wkx6UE04X1ptQXlDRW5wdnM2akV5ODVtTEJVM2VmNXFSbmpXZS1CU01hVVRRTXRmMC1nWHlhSTk1NW5GcHl4NXF6ck8ybldaYzlzNjA5UlE?oc=5",
-            "timestamp": 1791004992000,
-            "date": "2026-10-03"
         }
     ]
 }

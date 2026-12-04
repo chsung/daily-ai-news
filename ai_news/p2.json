@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-01 05:37:44",
+    "last_update": "2026-12-04 13:46:31",
     "articles": [
+        {
+            "title": "Apple's 'Harbor' app will make running local AI across multiple Macs trivial - AppleInsider",
+            "summary_en": "Apple is developing a new application called 'Harbor' designed to simplify the process of running local artificial intelligence models across multiple Mac devices. The tool aims to improve accessibility for users looking to manage AI workloads within the Apple hardware ecosystem.",
+            "link": "https://appleinsider.com/articles/26/11/10/apples-harbor-app-will-make-running-local-ai-across-multiple-macs-trivial",
+            "timestamp": 1794342445000,
+            "date": "2026-11-10"
+        },
+        {
+            "title": "Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks | TechCrunch - TechCrunch",
+            "summary_en": "Anthropic has launched a suite of workplace productivity features, including 'Claude Meetings,' which integrates an AI assistant into video calls to generate real-time action items and visual plans. These tools compete directly with offerings from OpenAI and Google by enabling collaborative, app-integrated workflows for enterprise users.",
+            "link": "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks",
+            "timestamp": 1794331800000,
+            "date": "2026-11-10"
+        },
+        {
+            "title": "QuEra, Harvard and Anthropic Use AI to Reduce Quantum Circuit Resource Requirements - The Quantum Insider",
+            "summary_en": "Researchers from QuEra, Harvard, and Anthropic used Claude to significantly optimize quantum circuit designs, achieving up to a 39-fold reduction in resource requirements for key computational building blocks. This collaboration demonstrates how AI can accelerate the practical utility of fault-tolerant quantum computers by decreasing gate counts and qubit demands.",
+            "link": "https://thequantuminsider.com/2026/11/10/quera-harvard-anthropic-ai-quantum-circuit-resource-requirements",
+            "timestamp": 1794334401000,
+            "date": "2026-11-10"
+        },
         {
             "title": "AWS Commits $100 Million To Expand AI Use In Healthcare - CIO Africa",
             "summary_en": "AWS has launched a $100 million initiative to provide cloud infrastructure and AI tools to healthcare organizations, aiming to address critical resource gaps in underserved regions over the next five years. The program specifically targets three pillars: expanding healthcare access, advancing research in women’s and children’s health, and tackling global food insecurity.",
@@ -678,27 +699,6 @@
             "summary_en": "Microsoft is implementing a comprehensive strategic plan to enhance the security architecture and reliability of its emerging AI agent ecosystem.",
             "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbFRoVVdUa2NaUDhNcE9FbUJyWEhwTDFzR3o2MVpTeXJMVUpDQV9ZMHAzamFvQVp4eEF2Yzg0Qk5oY0VYeGJMOTlWU2RaekMyYWF2ZHdCNlZJbjBOZ1RieWQ5RzNvMV94UjFZZXY2NndmYVV1NC1sc3lIWFFTakFUaVdSeUR1Ulk?oc=5",
             "timestamp": 1792429395000,
-            "date": "2026-10-19"
-        },
-        {
-            "title": "NVIDIA Open Sources Run:ai Under Apache 2.0 for Kubernetes GPU Orchestration - MarkTechPost",
-            "summary_en": "NVIDIA has open-sourced its Run:ai software under the Apache 2.0 license to standardize and optimize GPU orchestration across Kubernetes clusters. This move aims to simplify the management of AI computing resources for developers and infrastructure teams.",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ2JIR2puYk1SMlQwVlBzTHhMcTRDNGxpOG9fenpOWjhGbDZvRWYwUHdIRHB6YzNMQ1JUNTFjc0RvSmFmTnN2UFdKRnlQNl8wWW9oeVZpWlNJTFJ6UVpnSVRJVUdicGl6T2ttUHRlV0VnSWtiNnlpUkhwMHNoNTFqX0JlOV9jVnN3M3FIZzM0bUlFR2o1Y20wV2dB0gGaAUFVX3lxTFBDYkhHam5iTVIyVDBWUHNMeExxNEM0bGk4b196ek5aOEZsNm9FZjBQd0hEcHpjM0xDUlQ1MWNzRG9KYWZOc3ZQV0pGeVA2XzBZb2h5VmlaU0lMUnpRWmdJVElVR2JwaXpPa21QdGVXRWdJa2I2eWlSSHAwc2g1MWpfQmU5X2NWc3czcUhnMzRtSUVHajVjbTBXZ0E?oc=5",
-            "timestamp": 1792379958000,
-            "date": "2026-10-19"
-        },
-        {
-            "title": "Google 뉴스 - MarkTechPost",
-            "summary_en": "Google is actively leveraging its news aggregation platform to distribute the latest artificial intelligence research and industry developments from MarkTechPost. The integration highlights Google's ongoing commitment to organizing and disseminating specialized technical information to a global audience.",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU01Pdmx0bjRMaGliTFl6ejlMcDhSSnMwbU4yZ0dkMFY2bXJuVGVQRzB1UFpGR3k1bU5lUmtuOERydHc5bkJRZllOcWo3aXk1YnduejJ4U0YySV9Ua2Y1UWIzTkRIWTFxSnV0N1RWLVJObTJGS2Z5NG41M1VDUGtEcUNEajE3Wm9fRVhscVJJTVM3RWdncmVLdNIBmAFBVV95cUxQU01Pdmx0bjRMaGliTFl6ejlMcDhSSnMwbU4yZ0dkMFY2bXJuVGVQRzB1UFpGR3k1bU5lUmtuOERydHc5bkJRZllOcWo3aXk1YnduejJ4U0YySV9Ua2Y1UWIzTkRIWTFxSnV0N1RWLVJObTJGS2Z5NG41M1VDUGtEcUNEajE3Wm9fRVhscVJJTVM3RWdncmVLdA?oc=5",
-            "timestamp": 1792311304000,
-            "date": "2026-10-18"
-        },
-        {
-            "title": "New AI framework bridges a critical gap in mid-range weather forecasts - Microsoft",
-            "summary_en": "Microsoft has introduced a new AI framework designed to improve the accuracy and reliability of mid-range weather forecasting systems. This development aims to address significant gaps in predictive meteorological modeling through advanced machine learning techniques.",
-            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVENVYkFuNV9XZWh5dTRjZG5EaXM3WktvMGg5dEItdkNaRjhFUmhvSXhtWVdsWGJ2VXhVbTlha0dsWkRwbGxjWUhoOFdDakR5Z094X0tnVEU0bHNYcVpuRnJxa3phaWZvVDdpZzRORk9vTUt2ZjF2eDdWLWI0b3lqNEZNUHBINXg1WFBPeHMzcTBYbkQ2LWFjZGE1Sk4xRG1zUGJQb1ZUVUhORnpYclJvMlMycjNJTHgwRHc?oc=5",
-            "timestamp": 1792382120000,
             "date": "2026-10-19"
         }
     ]

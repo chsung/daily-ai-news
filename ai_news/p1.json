@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-01 05:37:44",
+    "last_update": "2026-12-04 13:46:31",
     "articles": [
+        {
+            "title": "Introducing MedGemma 2: Our most capable open model for health AI developers - Google Research",
+            "summary_en": "Google has released MedGemma 2, an open-source model built on Gemma 4 that features native tool calling and chain-of-thought reasoning to support complex clinical workflows. The model demonstrates significant performance improvements over its predecessor, including up to a 56% boost in clinical calculation accuracy and enhanced source grounding for healthcare applications.",
+            "link": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
+            "timestamp": 1796317994000,
+            "date": "2026-12-03"
+        },
+        {
+            "title": "Snowflake Expands Microsoft Collaboration with Multi-Billion Dollar Commitment to Accelerate the Agentic Enterprise - Snowflake",
+            "summary_en": "Snowflake has announced a multi-billion dollar commitment to strengthen its collaboration with Microsoft, aimed at accelerating the development and deployment of agentic AI solutions for enterprises.",
+            "link": "https://www.snowflake.com/en/news/press-releases/snowflake-expands-microsoft-collaboration",
+            "timestamp": 1796246584000,
+            "date": "2026-12-02"
+        },
+        {
+            "title": "NSA asked OpenAI and Anthropic to pause crypto research after undisclosed breakthroughs - MLQ.ai",
+            "summary_en": "The U.S. National Security Agency reportedly requested that OpenAI and Anthropic halt specific cryptographic research following the discovery of undisclosed breakthroughs in the field.",
+            "link": "https://mlq.ai/news/nsa-asked-openai-and-anthropic-to-pause-cryptography-research-nyt-reports",
+            "timestamp": 1796333280000,
+            "date": "2026-12-03"
+        },
         {
             "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself - Reuters",
             "summary_en": "Anthropic CEO Dario Amodei has publicly outlined a strategic plan to implement safety-focused constraints, or 'speed limits,' on the self-improvement capabilities of artificial intelligence systems.",
@@ -679,27 +700,6 @@
             "link": "https://www.theregister.com/ai-and-ml/2026/11/11/openai-builds-a-kill-switch-for-its-research-models/5309006",
             "timestamp": 1794374456000,
             "date": "2026-11-11"
-        },
-        {
-            "title": "Apple's 'Harbor' app will make running local AI across multiple Macs trivial - AppleInsider",
-            "summary_en": "Apple is developing a new application called 'Harbor' designed to simplify the process of running local artificial intelligence models across multiple Mac devices. The tool aims to improve accessibility for users looking to manage AI workloads within the Apple hardware ecosystem.",
-            "link": "https://appleinsider.com/articles/26/11/10/apples-harbor-app-will-make-running-local-ai-across-multiple-macs-trivial",
-            "timestamp": 1794342445000,
-            "date": "2026-11-10"
-        },
-        {
-            "title": "Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks | TechCrunch - TechCrunch",
-            "summary_en": "Anthropic has launched a suite of workplace productivity features, including 'Claude Meetings,' which integrates an AI assistant into video calls to generate real-time action items and visual plans. These tools compete directly with offerings from OpenAI and Google by enabling collaborative, app-integrated workflows for enterprise users.",
-            "link": "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks",
-            "timestamp": 1794331800000,
-            "date": "2026-11-10"
-        },
-        {
-            "title": "QuEra, Harvard and Anthropic Use AI to Reduce Quantum Circuit Resource Requirements - The Quantum Insider",
-            "summary_en": "Researchers from QuEra, Harvard, and Anthropic used Claude to significantly optimize quantum circuit designs, achieving up to a 39-fold reduction in resource requirements for key computational building blocks. This collaboration demonstrates how AI can accelerate the practical utility of fault-tolerant quantum computers by decreasing gate counts and qubit demands.",
-            "link": "https://thequantuminsider.com/2026/11/10/quera-harvard-anthropic-ai-quantum-circuit-resource-requirements",
-            "timestamp": 1794334401000,
-            "date": "2026-11-10"
         }
     ]
 }
