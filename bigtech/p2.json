@@ -1,6 +1,267 @@
 {
-    "last_update": "2026-12-02 13:20:44",
+    "last_update": "2026-12-04 22:51:17",
     "articles": [
+        {
+            "company": "OpenAI",
+            "timestamp": 1794937500000,
+            "date": "2026-11-17",
+            "title": "Introducing GPT-6.2 Astra and Sol",
+            "summary_kr": "오픈AI가 고난도 업무를 위한 'GPT-6.2 Astra'와 일상 업무 최적화 모델 'GPT-6.2 Sol'을 출시하며, 성능은 대폭 향상하고 비용은 획기적으로 낮춘 가성비 중심의 AI 생태계를 구축했습니다.",
+            "summary_en": "OpenAI has launched GPT-6.2 Astra for complex professional tasks and GPT-6.2 Sol for everyday efficiency, delivering superior performance at significantly reduced costs to provide a high-value solution for developers and businesses.",
+            "link": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794902400000,
+            "date": "2026-11-17",
+            "title": "Introducing ChatGPT for Sales",
+            "summary_kr": "OpenAI는 고객 데이터와 외부 CRM 및 영업 툴을 연동하여 업무 자동화와 성과 향상을 돕는 'ChatGPT for Sales'를 출시했습니다.",
+            "summary_en": "OpenAI has introduced 'ChatGPT for Sales,' which integrates customer data and external CRM/sales tools to streamline workflows and accelerate deal closures.",
+            "link": "https://openai.com/index/introducing-chatgpt-for-sales"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794873600000,
+            "date": "2026-11-17",
+            "title": "Strengthening NATO and allied cyber defenses with AI",
+            "summary_kr": "OpenAI는 NATO 및 유럽 국가들과 협력하여 'Daybreak' AI 모델을 통해 사이버 위협 탐지, 취약점 분석 및 대응 속도를 획기적으로 개선하며 동맹국의 보안 체계를 강화하고 있습니다.",
+            "summary_en": "OpenAI is partnering with NATO and European agencies to enhance collective cyber resilience by leveraging the 'Daybreak' AI model for accelerated vulnerability detection, analysis, and threat mitigation.",
+            "link": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794873600000,
+            "date": "2026-11-17",
+            "title": "Astra for Law leads in legal intelligence",
+            "summary_kr": "OpenAI는 최신 모델인 'Astra for Law'를 통해 법률 리서치 및 추론 성능을 비약적으로 높였으며, 할루시네이션을 최소화하여 ChatGPT Enterprise 고객들에게 API를 포함한 확장된 접근성을 제공합니다.",
+            "summary_en": "OpenAI has launched the updated 'Astra for Law,' delivering state-of-the-art legal reasoning, superior benchmark performance, and significantly reduced hallucination rates, now available to all ChatGPT Enterprise customers.",
+            "link": "https://openai.com/index/astra-law-6-2"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794873600000,
+            "date": "2026-11-17",
+            "title": "Introducing OpenAI for Chile",
+            "summary_kr": "OpenAI는 칠레 정부와 파트너십을 맺고 공공 부문의 AI 도입, 공무원 역량 강화, 현지 스타트업 생태계 활성화를 지원하며 국가적 AI 경쟁력을 높일 계획입니다.",
+            "summary_en": "OpenAI has partnered with the Chilean government to drive national AI adoption by enhancing public sector efficiency, upskilling civil servants, and fostering local startup innovation.",
+            "link": "https://openai.com/index/introducing-openai-for-chile"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794848400000,
+            "date": "2026-11-16",
+            "title": "Broadening access to AI for scientists",
+            "summary_kr": "OpenAI는 전 세계 20만 명의 연구자에게 ChatGPT Plus를 무료로 제공하는 학술 지원 프로그램을 확대하며, 이를 통해 연구 효율성을 높이고 과학적 발견을 가속화하고자 합니다.",
+            "summary_en": "OpenAI is expanding its academic research program to provide free access to ChatGPT Plus for 200,000 researchers worldwide, aiming to accelerate scientific discovery and enhance research productivity.",
+            "link": "https://openai.com/index/expanding-chatgpt-for-academic-researchers"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794848400000,
+            "date": "2026-11-16",
+            "title": "Strengthening the fight against online child sexual abuse with new tools and support",
+            "summary_kr": "OpenAI는 아동 성 착취물(CSAM)을 탐지하고 AI 생성 콘텐츠까지 식별할 수 있는 새로운 이미지 분류 도구를 공개하며, 이를 관련 기관들에 무료로 제공해 아동 보호를 위한 업계 협력을 강화합니다.",
+            "summary_en": "OpenAI has released a new image classifier to detect CSAM, including AI-generated material, and is providing it free of charge to organizations to strengthen cross-industry efforts in online child safety.",
+            "link": "https://openai.com/index/strengthening-online-child-safety"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794830400000,
+            "date": "2026-11-16",
+            "title": "Science at the Frontier: How scientists use ChatGPT",
+            "summary_kr": "오픈AI의 연구 결과, 1,800여 명의 과학자들은 챗GPT를 활용해 연구 효율을 1.9배 높였으며 대다수가 AI가 과학적 발견의 속도를 가속화할 것으로 기대하고 있습니다.",
+            "summary_en": "OpenAI's study of 1,800+ scientists reveals that ChatGPT increases research efficiency by 1.9 times, with the vast majority of participants expecting AI to accelerate the pace of scientific discovery.",
+            "link": "https://openai.com/index/science-at-the-frontier"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794821400000,
+            "date": "2026-11-16",
+            "title": "How Revolut raises ambition without lowering the bar",
+            "summary_kr": "레볼루트(Revolut)는 OpenAI의 모델과 Codex를 도입하여 소프트웨어 개발 효율을 30~60% 향상하고, 금융 범죄 대응 및 운영 업무를 자동화함으로써 인적 자원의 한계를 극복하고 혁신 속도를 높이고 있습니다.",
+            "summary_en": "Revolut is leveraging OpenAI models and Codex to enhance software development efficiency by 30-60% and automate financial crime investigations, enabling the company to scale operations and accelerate innovation while maintaining high standards.",
+            "link": "https://openai.com/business/customer-stories/revolut"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794819600000,
+            "date": "2026-11-16",
+            "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
+            "summary_kr": "LVMH 미디어 부문이 OpenAI와 전략적 파트너십을 체결하여 뉴스룸의 AI 도입을 가속화하고, ChatGPT를 통해 고품질 저널리즘 콘텐츠의 접근성과 효율성을 강화합니다.",
+            "summary_en": "LVMH’s Media Division has entered a strategic partnership with OpenAI to integrate AI into its newsrooms, aiming to boost editorial efficiency and increase the accessibility of its high-quality journalism via ChatGPT.",
+            "link": "https://openai.com/index/lvmh-media-division-partnership"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794816000000,
+            "date": "2026-11-16",
+            "title": "Our first phase of embedded assessments",
+            "summary_kr": "OpenAI는 자사 AI 모델의 안전성 검증을 강화하기 위해 외부 전문 기관들과 협력하여 모델 내부 구조 및 학습 데이터에 대한 심층 평가를 실시하기로 했습니다.",
+            "summary_en": "OpenAI has partnered with four independent research organizations to conduct embedded assessments, granting them deep access to internal systems and models to enhance safety and alignment transparency.",
+            "link": "https://openai.com/index/our-first-phase-of-embedded-assessments"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794808800000,
+            "date": "2026-11-16",
+            "title": "More ways to move care forward with ChatGPT for Healthcare",
+            "summary_kr": "OpenAI는 의료진이 기존 소프트웨어와 연동하여 임상 및 행정 업무를 자동화할 수 있는 '컴퓨터 사용 에이전트'와 강화된 임상 검색 기능, 20개 이상의 신규 플러그인을 공개했습니다.",
+            "summary_en": "OpenAI has introduced computer-use agents for cross-platform workflow automation, enhanced clinical search capabilities, and over 20 new plugins to streamline healthcare operations and evidence-based decision-making.",
+            "link": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794808800000,
+            "date": "2026-11-16",
+            "title": "Advancing computer-use agents for healthcare teams",
+            "summary_kr": "OpenAI는 의료 현장의 복잡한 수동 워크플로우를 자동화하는 '컴퓨터 사용 에이전트'의 안전성과 성능을 입증하며, 주요 의료 기관과의 협업을 통해 임상 및 행정 업무의 효율성을 높이고 있습니다.",
+            "summary_en": "OpenAI is advancing 'computer-use agents' to automate complex manual healthcare workflows, demonstrating high clinical safety and performance while partnering with major organizations to streamline administrative and clinical tasks.",
+            "link": "https://openai.com/index/advancing-computer-use-for-healthcare-teams"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794787200000,
+            "date": "2026-11-16",
+            "title": "The King’s Trust and OpenAI launch £1m partnership",
+            "summary_kr": "더 킹스 트러스트와 OpenAI는 100만 파운드 규모의 파트너십을 통해 교육 및 고용 사각지대에 있는 2만 5천 명의 청년들에게 AI 실무 역량 교육과 자격 취득을 지원합니다.",
+            "summary_en": "The King’s Trust and OpenAI have launched a £1 million partnership to equip 25,000 disadvantaged young people with essential AI skills and recognized qualifications to enhance their future employability.",
+            "link": "https://openai.com/index/the-kings-trust-and-openai"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794787200000,
+            "date": "2026-11-16",
+            "title": "At Holiday Extras, dots get to work before anyone asks",
+            "summary_kr": "여행 기술 기업 Holiday Extras는 OpenAI의 기술을 활용한 개인화 AI '닷(Dots)'을 통해 데이터 분석, 업무 보조, 디자인 등 능동적인 업무 자동화를 실현하며 생산성을 혁신하고 있습니다.",
+            "summary_en": "Travel tech company Holiday Extras is revolutionizing productivity by leveraging personalized AI agents called 'dots' that proactively handle data analysis, task management, and complex workflows.",
+            "link": "https://openai.com/business/customer-stories/holiday-extras-dots"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794780001000,
+            "date": "2026-11-15",
+            "title": "A step toward defining the Standard Model on a lattice",
+            "summary_kr": "물리학자 나다니엘 크레이그가 OpenAI의 GPT-6 Astra를 활용해 입자 물리학 표준 모형의 난제였던 비섭동적 정의를 격자(lattice) 상에서 성공적으로 구축했습니다.",
+            "summary_en": "Physicist Nathaniel Craig, in collaboration with OpenAI's GPT-6 Astra, has successfully developed a candidate nonperturbative definition of the Standard Model using a lattice-based approach.",
+            "link": "https://openai.com/index/step-toward-defining-the-standard-model"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794780000000,
+            "date": "2026-11-15",
+            "title": "Our new blog for science",
+            "summary_kr": "OpenAI는 과학적 발견을 가속화하고 AI를 활용한 연구 방법론과 성과를 공유하기 위해 '과학 전용 블로그'를 새롭게 개설했습니다.",
+            "summary_en": "OpenAI has launched a dedicated science blog to accelerate discovery by sharing AI-driven research, practical methodologies, and insights from the scientific community.",
+            "link": "https://openai.com/index/our-new-blog-for-science"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1795120093000,
+            "date": "2026-11-19",
+            "title": "Reducing Rollout Bottlenecks in Reinforcement Learning with NVIDIA Dynamo",
+            "summary_kr": "NVIDIA Dynamo는 강화학습의 롤아웃 병목 현상을 해결하기 위해 KV 캐시 인식 라우팅과 효율적인 가중치 배포 시스템을 제공하여 GPU 활용도를 높이고 학습 속도를 가속화합니다.",
+            "summary_en": "NVIDIA Dynamo addresses reinforcement learning rollout bottlenecks by leveraging KV-aware routing and optimized weight distribution to maximize GPU utilization and accelerate training throughput.",
+            "link": "https://developer.nvidia.com/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1795114800000,
+            "date": "2026-11-19",
+            "title": "How we’re putting one of quantum mechanics’ deepest features to the test at scale.",
+            "summary_kr": "구글 퀀텀 AI는 양자 알고리즘의 핵심 동력인 '문맥성(Contextuality)' 현상을 최대 105개 큐비트 규모에서 입증하며, 차세대 양자 컴퓨팅 하드웨어 검증 및 오류 탐지의 새로운 길을 열었습니다.",
+            "summary_en": "Google Quantum AI has demonstrated the scalability of 'contextuality'—a fundamental driver of quantum algorithms—across 105 qubits, providing a robust method for hardware validation and error detection in future quantum applications.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/putting-one-of-quantum-mechanics-deepest-features-to-test-at-scale"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1795107600000,
+            "date": "2026-11-19",
+            "title": "Enabling Real-Time AI for Scientific Instruments with GPU-Native Data Acquisition",
+            "summary_kr": "NVIDIA DAQIRI는 센서 데이터를 GPU 메모리로 직접 전송해 실시간 AI 분석을 가능하게 함으로써, 고대역폭 계측 장비의 처리 한계를 극복하고 연구 효율을 혁신합니다.",
+            "summary_en": "NVIDIA DAQIRI overcomes processing bottlenecks in high-bandwidth scientific instruments by streaming sensor data directly into GPU memory, enabling real-time AI analysis and feedback.",
+            "link": "https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1795105846000,
+            "date": "2026-11-19",
+            "title": "Build Tool-Calling Parsers in Rust with AI Agents",
+            "summary_kr": "본 기사는 NVIDIA의 Rust 기반 'frontend-crates'를 활용해 AI 모델의 불완전하거나 파편화된 도구 호출 출력을 안정적으로 파싱하고 처리하는 기술적 방법론을 제시합니다.",
+            "summary_en": "This article outlines a technical approach to reliably parsing and processing fragmented or incomplete AI tool calls using NVIDIA's Rust-based 'frontend-crates' and a standardized Conformance Corpus.",
+            "link": "https://developer.nvidia.com/blog/build-tool-calling-parsers-in-rust-with-ai-agents"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1795104000000,
+            "date": "2026-11-19",
+            "title": "See some of the work from Google Flow and Flow Music Sessions artists",
+            "summary_kr": "구글은 'Google Flow'와 'Flow Music Sessions'를 통해 아티스트들이 자사의 AI 도구로 애니메이션, 음악 플러그인 등 창의적인 결과물을 제작하도록 지원하며 협업 생태계를 확장하고 있습니다.",
+            "summary_en": "Google is expanding its creative ecosystem by collaborating with artists through 'Google Flow' and 'Flow Music Sessions' to develop innovative visual projects and custom audio tools using generative AI.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-and-flow-music-session-artists"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1795093200000,
+            "date": "2026-11-19",
+            "title": "We’re partnering with Blue Origin on our first heavy-lift Project Suncatcher launch.",
+            "summary_kr": "AI 인프라 확장을 위한 '프로젝트 선캐쳐(Project Suncatcher)'의 일환으로, 블루 오리진의 뉴 글렌 로켓을 활용한 2029년 1분기 첫 중량급 위성 발사가 추진됩니다.",
+            "summary_en": "The company is partnering with Blue Origin to launch its 'Project Suncatcher' heavy-lift satellites in Q1 2029, aiming to scale space-based AI infrastructure using solar power.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1794960000000,
+            "date": "2026-11-18",
+            "title": "Anthropic prices initial public offering",
+            "summary_kr": "앤스로픽(Anthropic)이 기업공개(IPO) 공모가를 주당 83달러로 확정했으며, 오는 11월 19일 나스닥 시장에 상장될 예정입니다.",
+            "summary_en": "Anthropic has priced its IPO at $83.00 per share and is scheduled to begin trading on the Nasdaq under the ticker symbol 'ANT' on November 19, 2026.",
+            "link": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1795035600000,
+            "date": "2026-11-18",
+            "title": "Introducing Gemini 4 Neon",
+            "summary_kr": "구글이 공개한 'Gemini 4 Neon'은 복잡한 소프트웨어 엔지니어링, 데이터 분석 및 과학적 작업에서 최고 수준의 성능과 효율성을 제공하며 기업용 AI 시장을 공략합니다.",
+            "summary_en": "Google's 'Gemini 4 Neon' delivers frontier-level performance and high efficiency across complex engineering, analytical, and scientific workflows, positioning itself as a robust solution for enterprise-grade AI applications.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1795034864000,
+            "date": "2026-11-18",
+            "title": "Seven new world-class models at scalable price-performance | Microsoft AI",
+            "summary_kr": "Microsoft AI(MAI)는 보안, 코딩, 이미지, 실시간 음성 등 다양한 영역에서 업계 최고 수준의 성능과 압도적인 가성비를 갖춘 7종의 신규 모델을 출시했습니다.",
+            "summary_en": "Microsoft AI(MAI) has launched seven new world-class models across security, coding, image generation, and real-time speech, delivering frontier performance with exceptional price-performance.",
+            "link": "https://microsoft.ai/news/microsoft-ignite-2026"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1795034196000,
+            "date": "2026-11-18",
+            "title": "Security for the agentic era, powered by Microsoft Perception  | Microsoft Security Blog",
+            "summary_kr": "AI의 발전으로 사이버 공격의 속도와 자동화 수준이 급격히 높아짐에 따라, 마이크로소프트는 이에 대응하기 위해 신호, 맥락, AI 에이전트로 구성된 새로운 계층적 보안 아키텍처를 도입했습니다.",
+            "summary_en": "As AI accelerates the speed and automation of cyber threats, Microsoft is introducing a new three-layer security stack—comprising signals, context, and AI agents—to defend against the evolving agentic era.",
+            "link": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1795024800000,
+            "date": "2026-11-18",
+            "title": "Genie 4 is now available",
+            "summary_kr": "구글이 인터랙티브 월드 생성 모델인 'Genie 4'를 공개하며, 실시간 환경 수정 및 오디오 생성을 통해 사용자가 더욱 몰입감 있고 정교하게 가상 세계를 구축하고 공유할 수 있도록 기능을 대폭 강화했습니다.",
+            "summary_en": "Google has launched 'Genie 4,' an interactive world-generation model that enables users to build and edit immersive virtual environments in real-time with integrated native audio and AI-assisted creative tools.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1795021200000,
+            "date": "2026-11-18",
+            "title": "Introducing Stitch Loop: A new way to build and evolve products",
+            "summary_kr": "구글 랩스가 출시한 'Stitch Loop'은 코드베이스와 실시간 메트릭을 연동해 제품 출시 후 유지보수와 최적화를 24시간 자율적으로 수행하는 AI 에이전트 서비스입니다.",
+            "summary_en": "Google Labs has introduced 'Stitch Loop,' an autonomous product agent that connects to your codebase and live metrics to continuously maintain and optimize products 24/7.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop"
+        },
         {
             "company": "NVIDIA",
             "timestamp": 1795021200000,
@@ -639,267 +900,6 @@
             "summary_kr": "BioBasicsBench는 AI 에이전트가 실제 습식 실험실(wet-lab)의 복잡하고 모호한 원시 데이터를 얼마나 정확하게 분석하고 오류를 식별하는지 평가하기 위해 개발된 새로운 벤치마크입니다.",
             "summary_en": "BioBasicsBench is a new benchmark designed to evaluate how accurately AI agents can interpret complex, real-world raw data and identify experimental errors in routine wet-lab environments.",
             "link": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793908800000,
-            "date": "2026-11-05",
-            "title": "Cult.fit builds operational muscle with Codex",
-            "summary_kr": "인도의 피트니스 기업 컬트핏(Cult.fit)은 OpenAI의 Codex를 도입해 소프트웨어 개발 표준화와 업무 자동화를 달성하며, 운영 비용 절감 및 조직 전반의 데이터 민주화를 실현했습니다.",
-            "summary_en": "Cult.fit has standardized its software development and operations on OpenAI's Codex, enabling non-engineering teams to build internal tools and significantly reducing operational costs through AI-driven efficiency.",
-            "link": "https://openai.com/index/cultfit-builds-with-codex"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793898000000,
-            "date": "2026-11-05",
-            "title": "Australian universities are creating AI-native graduates",
-            "summary_kr": "호주 주요 대학들은 OpenAI와의 협력을 통해 AI 기반 교육 환경을 구축하고 있으며, 이를 통해 학생들이 실무 역량을 갖춘 'AI 네이티브' 인재로 성장하도록 지원하고 있습니다.",
-            "summary_en": "Australian universities are partnering with OpenAI to foster 'AI-native' graduates by integrating frontier AI tools and practical, industry-aligned learning into their curricula to ensure future workforce readiness.",
-            "link": "https://openai.com/index/australian-universities-ai-native-graduates"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793865600000,
-            "date": "2026-11-05",
-            "title": "Merge builds product and business tools with OpenAI technology",
-            "summary_kr": "통합 플랫폼 기업 Merge는 OpenAI의 GPT-6 Astra와 Codex 등을 활용해 AI 에이전트 도구 개발부터 사내 워크플로우 자동화까지 전방위적인 운영 효율성을 혁신하고 있습니다.",
-            "summary_en": "Integration platform Merge is leveraging OpenAI’s GPT-6 Astra and Codex to streamline both product development and internal business operations, significantly enhancing workflow automation and efficiency.",
-            "link": "https://openai.com/index/merge-builds-with-openai"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793839515000,
-            "date": "2026-11-05",
-            "title": "Flipsnack grows product signups with conversion optimization",
-            "summary_kr": "Flipsnack은 기존 클릭 중심 광고 전략을 전환 최적화 방식으로 재편하여 가입당 비용을 75% 절감하고 가입자 수를 310% 늘리는 성과를 거두었습니다.",
-            "summary_en": "Flipsnack achieved a 75% reduction in cost per registration and a 310% increase in signups by shifting its advertising strategy from click-focused to conversion-optimized campaigns.",
-            "link": "https://openai.com/ads/customers/flipsnack"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793836800000,
-            "date": "2026-11-05",
-            "title": "Franklin Templeton uses OpenAI to support investment research",
-            "summary_kr": "프랭클린 템플턴은 OpenAI의 기술을 활용해 데이터 기반의 '연결된 지능형 레이어'를 구축하고, 이를 통해 투자 리서치 및 리스크 분석 과정을 자동화하여 포트폴리오 매니저의 의사결정을 지원하고 있습니다.",
-            "summary_en": "Franklin Templeton is leveraging OpenAI's technology to build a 'connected intelligence layer' that automates investment research and risk analysis, empowering portfolio managers with actionable, data-driven insights.",
-            "link": "https://openai.com/index/franklin-templeton"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1793912970000,
-            "date": "2026-11-05",
-            "title": "A new standard for vulnerability management in the AI era",
-            "summary_kr": "마이크로소프트는 AI를 활용해 취약점 발견부터 수정, 배포에 이르는 전 과정을 자동화하고 가속화함으로써 AI 시대의 새로운 보안 표준을 정립하고 있습니다.",
-            "summary_en": "Microsoft is establishing a new standard for security in the AI era by leveraging AI to accelerate and automate the entire vulnerability management lifecycle from discovery to remediation and deployment.",
-            "link": "https://blogs.windows.com/windowsexperience/2026/11/05/a-new-standard-for-vulnerability-management-in-the-ai-era"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1793898000000,
-            "date": "2026-11-05",
-            "title": "Configure, Certify, and Operate Kubernetes GPU Clusters with NVIDIA DSX OS",
-            "summary_kr": "엔비디아의 DSX OS는 구성, 인증, 운영의 세 단계를 통해 쿠버네티스 GPU 클러스터의 성능을 지속적으로 검증하고 관리함으로써 AI 인프라의 효율성과 안정성을 극대화합니다.",
-            "summary_en": "NVIDIA DSX OS maximizes AI infrastructure efficiency by providing a continuous lifecycle management framework—configure, certify, and operate—to ensure the health and performance of Kubernetes GPU clusters.",
-            "link": "https://developer.nvidia.com/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1793894400000,
-            "date": "2026-11-05",
-            "title": "Five Ways NVIDIA Co-Design Maximizes the Value of Every Byte in the AI Factory",
-            "summary_kr": "NVIDIA는 하드웨어 아키텍처부터 소프트웨어까지 통합 설계(Co-design)하는 방식을 통해 고대역폭 메모리(HBM)의 효율을 극대화하고, NVFP4 연산 및 고도화된 전문가 병렬 처리로 AI 공장의 처리량을 획기적으로 개선하고 있습니다.",
-            "summary_en": "NVIDIA is maximizing HBM utility through a holistic co-design approach spanning hardware and software, leveraging NVFP4 precision and advanced expert parallelism to achieve a 30x increase in agentic throughput.",
-            "link": "https://developer.nvidia.com/blog/five-ways-nvidia-co-design-maximizes-the-value-of-every-byte-in-the-ai-factory"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1793894400000,
-            "date": "2026-11-05",
-            "title": "Formally verifying agent-written full-stack web apps with PDD Kit - Microsoft Research",
-            "summary_kr": "마이크로소프트의 PDD Kit는 AI가 작성한 코드와 의도된 명세 사이의 간극을 수학적 증명으로 검증하여, 수동 코드 리뷰 없이도 AI 에이전트의 결과물을 신뢰할 수 있게 만드는 '증명 주도 개발(PDD)' 프레임워크입니다.",
-            "summary_en": "Microsoft's PDD Kit introduces 'Proof-Driven Development,' a framework that uses mathematical verification to ensure AI-generated code strictly adheres to formal specifications, eliminating the need for manual line-by-line review.",
-            "link": "https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793869200000,
-            "date": "2026-11-05",
-            "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
-            "summary_kr": "GPT-6 Cyber는 취약점 탐지 및 패치 성능을 획기적으로 개선하고 보안 가이드라인 준수 능력을 대폭 강화하여 실질적인 보안 위협 대응에 특화된 모델입니다.",
-            "summary_en": "GPT-6 Cyber marks a significant advancement in cybersecurity AI, delivering superior vulnerability detection and patching capabilities while maintaining unprecedented reliability in adhering to strict operational boundaries.",
-            "link": "https://openai.com/index/introducing-gpt-6-cyber"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793844000000,
-            "date": "2026-11-05",
-            "title": "Setting a new standard for responsible AI infrastructure",
-            "summary_kr": "OpenAI는 AI 인프라 구축 과정에서 지역사회의 권익을 보호하고 경제적 혜택을 공유하기 위한 '국가 커뮤니티 협약'과 '컴퓨트 캠퍼스 정책 청사진'을 발표했습니다.",
-            "summary_en": "OpenAI has introduced a 'National Community Compact' and a 'Compute Campus Policy Blueprint' to ensure local communities gain meaningful influence and economic benefits from AI infrastructure development.",
-            "link": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1793839560000,
-            "date": "2026-11-05",
-            "title": "Frontier government: People-first lessons from cities around the world | The Microsoft Cloud Blog",
-            "summary_kr": "전 세계 도시들이 AI를 활용해 시민 중심의 공공 서비스를 혁신하고 있으며, 기술보다 사람을 우선시하는 인간 중심적 설계 전략을 채택할 때 더 높은 투자 효율과 사회적 신뢰를 얻고 있습니다.",
-            "summary_en": "Cities worldwide are leveraging AI to transform public services, with research indicating that prioritizing human-centered design over technology leads to significantly higher investment returns and greater public trust.",
-            "link": "https://www.microsoft.com/en-us/microsoft-cloud/blog/government/2026/11/03/frontier-government-people-first-lessons-from-cities-around-the-world"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1793836800000,
-            "date": "2026-11-05",
-            "title": "AI for scientific discovery: How researchers use Claude",
-            "summary_kr": "본 연구는 207,000건의 연구 세션을 분석하여 과학자들이 Claude를 주로 데이터 분석과 글쓰기에 활용하고 있음을 확인했으며, 향후 AI 도입이 과학 연구의 생산성을 분야별로 3배에서 최대 15배까지 가속화할 수 있다고 전망합니다.",
-            "summary_en": "An analysis of 207,000 research sessions reveals that scientists primarily use Claude for data analysis and writing, with projections suggesting that widespread AI adoption could accelerate scientific output by three to fifteen-fold depending on the field.",
-            "link": "https://www.anthropic.com/research/how-researchers-use-claude"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1793829617000,
-            "date": "2026-11-04",
-            "title": "How NVIDIA Uses AI Agents to Streamline AI Factory Operations",
-            "summary_kr": "엔비디아는 AI 팩토리 운영 효율을 높이기 위해 복잡한 인프라 계층을 분석하고 장애 원인을 자동 해결하는 'AI 팩토리 운영 에이전트'를 도입했습니다. 이 시스템은 전문화된 서브 에이전트와 MCP 표준을 활용해 운영자의 수동 개입을 줄이고 데이터 보안이 확보된 환경에서 시스템 가동률을 극대화합니다.",
-            "summary_en": "NVIDIA has introduced the AI Factory Operations Agent to streamline complex infrastructure management by automating root cause analysis across hardware and software layers. By utilizing specialized agents and the Model Context Protocol, the system reduces manual SRE workloads while ensuring secure, high-performance operations for large-scale GPU clusters.",
-            "link": "https://developer.nvidia.com/blog/how-nvidia-uses-ai-agents-to-streamline-ai-factory-operations"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793779200000,
-            "date": "2026-11-04",
-            "title": "A thousand fewer paths to root",
-            "summary_kr": "AI 기반의 자동화된 사이버 보안 파이프라인이 리눅스 커널 취약점을 탐지하고, 948개의 권한 상승 익스플로잇 및 패치를 생성하여 기존 보안 연구 방식의 효율성을 획기적으로 개선했습니다.",
-            "summary_en": "An AI-driven automated security pipeline has revolutionized vulnerability research by discovering Linux kernel flaws, generating 948 privilege escalation exploits, and producing patches at a fraction of the cost of traditional bounty programs.",
-            "link": "https://openai.com/index/a-thousand-fewer-paths-to-root"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793750400000,
-            "date": "2026-11-04",
-            "title": "Introducing Images 2.6",
-            "summary_kr": "Images 2.6은 50% 향상된 생성 속도와 GIF 애니메이션 기능을 통해 시각적 콘텐츠 제작의 효율성과 일관성을 대폭 강화했습니다.",
-            "summary_en": "Images 2.6 significantly enhances visual content creation with 50% faster generation speeds and new GIF animation capabilities for improved consistency and control.",
-            "link": "https://openai.com/index/introducing-images-2-6"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793750400000,
-            "date": "2026-11-04",
-            "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
-            "summary_kr": "DevRev는 OpenAI의 GPT-6.1 Sol 모델을 도입하여 기업용 서비스 자동화를 위한 'Computer'와 'Operator' 시스템의 추론 능력, 속도, 비용 효율성을 최적화했습니다.",
-            "summary_en": "DevRev has integrated OpenAI’s GPT-6.1 Sol to optimize the reasoning, speed, and cost-efficiency of its 'Computer' and 'Operator' systems for autonomous enterprise service.",
-            "link": "https://openai.com/index/devrev-enterprise-self-service"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1793817967000,
-            "date": "2026-11-04",
-            "title": "NVIDIA CUDA 13.5 Brings NVIDIA Vera Rubin GA Support",
-            "summary_kr": "NVIDIA CUDA 13.5는 Vera Rubin 아키텍처에 대한 정식 지원을 시작하고, GPU 자원 활용 효율과 유연한 워크로드 스케줄링을 극대화하는 다양한 최적화 기능을 도입했습니다.",
-            "summary_en": "NVIDIA CUDA 13.5 introduces general availability for the Vera Rubin architecture and delivers advanced features to optimize GPU resource allocation and workload scheduling flexibility.",
-            "link": "https://developer.nvidia.com/blog/nvidia-cuda-13-5-brings-nvidia-vera-rubin-ga-support"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1793811600000,
-            "date": "2026-11-04",
-            "title": "How NVIDIA Factory Operations Blueprint Coordinates AI Agents to Investigate Production Issues",
-            "summary_kr": "NVIDIA의 Factory Operations Blueprint(FOX)는 공장 내 AI 에이전트들을 통합 관리하여 실시간 문제 해결과 공정 최적화를 지원하며, 생산성 향상과 비용 절감을 실현합니다.",
-            "summary_en": "NVIDIA's Factory Operations Blueprint (FOX) coordinates specialized AI agents to streamline real-time problem solving and process optimization, significantly enhancing production efficiency and cost reduction.",
-            "link": "https://developer.nvidia.com/blog/how-nvidia-factory-operations-blueprint-coordinates-ai-agents-to-investigate-production-issues"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1793808000000,
-            "date": "2026-11-04",
-            "title": "Use NVIDIA NeMo to Turn Agent Failures into Tests and Harness Fixes",
-            "summary_kr": "엔비디아 NeMo Compass와 Eval Author를 활용하면 운영 데이터(trace)에서 에이전트의 오류를 식별하고 이를 기반으로 효과적인 평가 체계를 구축해 성능을 최적화할 수 있습니다.",
-            "summary_en": "NVIDIA NeMo Compass and Eval Author enable developers to identify agent failures from production traces and create targeted evaluations to systematically optimize agent performance.",
-            "link": "https://developer.nvidia.com/blog/use-nvidia-nemo-to-turn-agent-failures-into-tests-and-harness-fixes"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793802600000,
-            "date": "2026-11-04",
-            "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-            "summary_kr": "OpenAI는 코딩 에이전트 개발 및 Git 워크플로우 고도화를 위해 개발자 도구 기업 '피에르(Pierre)'를 인수하여 자사의 Codex 플랫폼 기능을 강화할 계획입니다.",
-            "summary_en": "OpenAI is acquiring Pierre Computer Company to integrate its developer tools and Git expertise into the Codex platform, aiming to advance the future of source control for coding agents.",
-            "link": "https://openai.com/index/openai-to-acquire-pierre"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793775600000,
-            "date": "2026-11-04",
-            "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
-            "summary_kr": "OpenAI의 사이버 보안 특화 모델인 GPT-5.6 Cyber가 AWS GovCloud(US-East)에서 공식 제공되어, 정부 기관이 보안 검증 및 취약점 대응 업무에 고도화된 AI 역량을 활용할 수 있게 되었습니다.",
-            "summary_en": "OpenAI's specialized cybersecurity model, GPT-5.6 Cyber, is now available in AWS GovCloud (US-East), enabling government agencies to leverage advanced AI for vulnerability research and security operations.",
-            "link": "https://openai.com/index/daybreak-red-aws-govcloud"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1793750400000,
-            "date": "2026-11-04",
-            "title": "Investigating vault particles with Claude",
-            "summary_kr": "앤스로픽은 자사의 AI 모델 클로드(Claude)를 활용해 원핵생물에서 발견되는 볼트 입자의 최초 3D 구조를 규명하며, 그동안 베일에 싸여 있던 생물학적 미스터리 해결의 돌파구를 마련했습니다.",
-            "summary_en": "Anthropic utilized its AI model, Claude, to determine the first 3D structure of a vault particle in prokaryotic cells, providing a significant breakthrough in understanding these long-standing biological enigmas.",
-            "link": "https://www.anthropic.com/research/investigating-vault-particles-with-claude"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1793680200000,
-            "date": "2026-11-03",
-            "title": "Advancing research and partnering with universities in Singapore",
-            "summary_kr": "구글이 싱가포르의 NUS 및 NTU와 600만 달러 규모의 연구 협력을 체결하며 AI 기반 과학 연구, 안전성 확보, 인재 양성을 위한 생태계 강화에 나섭니다.",
-            "summary_en": "Google is investing over $6 million to partner with NUS and NTU in Singapore, focusing on advancing AI-driven scientific research, enhancing safety frameworks, and building long-term academic capacity.",
-            "link": "https://blog.google/innovation-and-ai/technology/research/partnering-singapore-advance-scientific-discovery"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793707200000,
-            "date": "2026-11-03",
-            "title": "Accelerating engineering for the physical world",
-            "summary_kr": "OpenAI는 물리적 제품의 설계, 시뮬레이션 및 제조 전 과정을 가속화하기 위해 엔지니어링 워크플로우에 특화된 AI 모델 역량을 고도화하고 있습니다.",
-            "summary_en": "OpenAI is advancing specialized AI model capabilities to accelerate the end-to-end engineering lifecycle, covering mechanical design, simulation, and manufacturing for complex physical products.",
-            "link": "https://openai.com/index/accelerating-engineering-for-the-physical-world"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793692800000,
-            "date": "2026-11-03",
-            "title": "How Cisco defends at machine speed with OpenAI",
-            "summary_kr": "시스코는 오픈AI의 인공지능 기술과 자사의 네트워크 원격 측정 데이터를 결합하여, 공격자의 속도에 대응하는 지능적이고 적응형인 보안 방어 체계를 구축했습니다.",
-            "summary_en": "Cisco is integrating OpenAI's frontier AI models with its vast network telemetry to create an adaptive defense system capable of outpacing machine-speed cyber threats.",
-            "link": "https://openai.com/index/cisco-cyber"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793692800000,
-            "date": "2026-11-03",
-            "title": "Heimstaden is changing residential real estate management with AI",
-            "summary_kr": "유럽의 부동산 운영사 하임스타덴(Heimstaden)은 OpenAI 기술을 도입해 임대 프로세스 전반을 혁신하고 있으며, 특히 부동산 이미지 제작 비용을 99% 절감하는 등 운영 효율성을 극대화하고 있습니다.",
-            "summary_en": "European real estate operator Heimstaden is transforming its residential management processes by integrating OpenAI, achieving a 99% reduction in property image production costs and enhancing overall operational efficiency.",
-            "link": "https://openai.com/index/heimstaden"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793664000000,
-            "date": "2026-11-03",
-            "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
-            "summary_kr": "OpenAI가 우버 출신의 질 헤이즐베이커를 최고 기업 업무 책임자(CCAO)로 영입하여 글로벌 커뮤니케이션 강화 및 AI 신뢰 구축에 나섭니다.",
-            "summary_en": "OpenAI has appointed former Uber executive Jill Hazelbaker as Chief Corporate Affairs Officer to strengthen global communications and build public trust in its AI mission.",
-            "link": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1793662774000,
-            "date": "2026-11-02",
-            "title": "Diagnose Distributed AI Workload Failures with NVIDIA Attribution",
-            "summary_kr": "엔비디아 어트리뷰션(NVIDIA Attribution)은 분산형 AI 작업의 로그, 메트릭, 스케줄러 상태를 분석하여 복합적인 오류의 근본 원인을 자동으로 진단하고 구조화된 정보를 제공합니다.",
-            "summary_en": "NVIDIA Attribution automates the root cause analysis of distributed AI workload failures by correlating logs, metrics, and scheduler states into a structured, deterministic diagnosis.",
-            "link": "https://developer.nvidia.com/blog/diagnose-distributed-ai-workload-failures-with-nvidia-attribution"
         }
     ]
 }
