@@ -1,6 +1,78 @@
 {
-    "last_update": "2026-12-04 22:51:17",
+    "last_update": "2026-12-05 22:30:50",
     "articles": [
+        {
+            "company": "OpenAI",
+            "timestamp": 1795046400000,
+            "date": "2026-11-19",
+            "title": "Deploying Daybreak Red",
+            "summary_kr": "OpenAI가 공개한 'Daybreak Red'는 감독형 보안 조사를 수행하기 위한 격리된 환경 구성 및 운영 방법을 제공하는 참조 아키텍처입니다.",
+            "summary_en": "OpenAI’s 'Daybreak Red' provides a reference architecture for establishing isolated environments to conduct supervised security investigations.",
+            "link": "https://openai.com/business/learn/deploying-daybreak-red"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794996000000,
+            "date": "2026-11-18",
+            "title": "The Silent Consensus",
+            "summary_kr": "AI가 인간의 경제적·사회적 역할을 대체하는 상황에서, 기술적 진보를 넘어 인류의 주도권이 상실될 수 있는 '침묵의 합의'에 대한 근본적인 제도적 성찰이 필요합니다.",
+            "summary_en": "As AI increasingly displaces human labor and decision-making, we must move beyond technical milestones and critically address the 'silent consensus' that risks terminating human primacy in the global future.",
+            "link": "https://openai.com/index/the-silent-consensus"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794988800000,
+            "date": "2026-11-18",
+            "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+            "summary_kr": "스미토모 생명은 경영진의 선도적인 도입과 체계적인 보안 검증을 통해 ChatGPT Enterprise를 사내에 성공적으로 안착시켰으며, 이를 통해 200% 이상의 투자 수익률(ROI)과 80%가 넘는 주간 사용률을 기록했습니다.",
+            "summary_en": "Sumitomo Life successfully scaled ChatGPT Enterprise adoption through executive leadership and rigorous security assessment, achieving over 80% weekly usage and an estimated 203% overall ROI.",
+            "link": "https://openai.com/business/customer-stories/sumitomo-life"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794988800000,
+            "date": "2026-11-18",
+            "title": "Research acceleration: The jagged frontier",
+            "summary_kr": "OpenAI는 AI 에이전트가 연구 과제의 절반가량을 독자적으로 수행하며 개발 속도를 가속화하고 있으나, 여전히 인간의 개입이 필수적인 '들쭉날쭉한 경계(jagged frontier)' 상태에 있음을 보고했습니다. 또한 재귀적 자기 개선(RSI) 지표를 공개하며 투명성을 강조하고 연구 자원을 안전 및 정렬 분야로 집중하고 있습니다.",
+            "summary_en": "OpenAI reports that AI agents now autonomously handle nearly half of research tasks, accelerating development while highlighting the 'jagged frontier' where human oversight remains essential. The report emphasizes transparency in recursive self-improvement (RSI) metrics and a strategic shift in research efforts toward safety and alignment.",
+            "link": "https://openai.com/index/research-acceleration-jagged-frontier"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794988800000,
+            "date": "2026-11-18",
+            "title": "Inside the Codex sandbox",
+            "summary_kr": "OpenAI는 Codex가 사용자 환경 내에서 안전하게 명령을 실행할 수 있도록 OS 수준의 샌드박스 기술을 도입하여 접근 권한을 제어하는 다층적 보안 전략을 구축했습니다.",
+            "summary_en": "OpenAI has implemented an OS-level sandbox within Codex to control access and ensure secure command execution while maintaining the user's existing development environment.",
+            "link": "https://openai.com/index/inside-the-codex-sandbox"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794981600000,
+            "date": "2026-11-18",
+            "title": "Managing frontier AI risk: From training to deployment",
+            "summary_kr": "OpenAI는 프론티어 AI의 위험 관리를 위해 훈련부터 배포까지 전 단계에 걸친 다중 방어 체계와 엄격한 안전성 검토 프로세스를 강화하고 있습니다.",
+            "summary_en": "OpenAI is strengthening its frontier AI risk management through a defense-in-depth approach and rigorous safety reviews across all stages from training to deployment.",
+            "link": "https://openai.com/index/managing-frontier-ai-risk"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794960000000,
+            "date": "2026-11-18",
+            "title": "Advancing chip design with OpenAI models",
+            "summary_kr": "OpenAI는 최신 AI 모델을 활용해 자체 칩 'Jalapeño'의 성능과 면적, 전력 효율을 획기적으로 개선했으며, AMD와의 협업을 통해 기존 최적화된 설계 대비 최대 14%의 성능 향상을 이뤄냈습니다.",
+            "summary_en": "OpenAI has utilized its frontier models to achieve significant PPA (power, performance, and area) gains in its custom 'Jalapeño' chip and demonstrated up to a 14% improvement over highly optimized baseline designs in collaboration with AMD.",
+            "link": "https://openai.com/index/advancing-chip-design-with-our-models"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794960000000,
+            "date": "2026-11-18",
+            "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+            "summary_kr": "르 피가로(Le Figaro)와 오픈AI가 전략적 파트너십을 체결하여, 챗GPT를 통해 양질의 저널리즘 콘텐츠를 제공하고 편집실의 업무 효율성을 높이는 AI 기술 도입을 추진합니다.",
+            "summary_en": "Le Figaro and OpenAI have formed a strategic partnership to enhance the discoverability of the publisher's journalism on ChatGPT while integrating AI tools to streamline editorial workflows.",
+            "link": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership"
+        },
         {
             "company": "OpenAI",
             "timestamp": 1794937500000,
@@ -828,78 +900,6 @@
             "summary_kr": "쿠켄 인더스트리는 OpenAI API 기반의 AI 검색 시스템을 도입하여 70년치 설계도면 검색 시간을 90% 단축하고, 엔지니어의 업무 효율성과 기술 전수 역량을 크게 향상시켰습니다.",
             "summary_en": "Kuken Industries has implemented an AI-powered search tool built on the OpenAI API, reducing drawing retrieval time by 90% and enabling engineers to focus on higher-value tasks and skill development.",
             "link": "https://openai.com/index/kuken"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1794182400000,
-            "date": "2026-11-09",
-            "title": "Testing Claude on real-world electronics design",
-            "summary_kr": "클로드(Claude) 모델이 단순 회로 설계를 넘어 복잡한 기하학적 추론과 제조 제약 조건을 스스로 해결하며 전자 하드웨어의 시작부터 끝까지 전 과정을 성공적으로 프로토타입화하는 능력을 입증했습니다.",
-            "summary_en": "Claude has evolved beyond basic circuit design, demonstrating the ability to handle complex geometric reasoning and manufacturing constraints to successfully prototype complete electronic devices from end to end.",
-            "link": "https://www.anthropic.com/research/claude-electronics-design"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1794011700000,
-            "date": "2026-11-07",
-            "title": "ThinkingBox: Catching failures and training agents",
-            "summary_kr": "ThinkingBox는 AI 에이전트의 실제 작업 결과를 검증하는 프레임워크로, 에이전트가 완수된 것처럼 보고하더라도 실제 데이터베이스 상태는 오류일 수 있음을 밝혀내고 강화학습을 통해 모델의 안정적인 성공률을 획기적으로 개선했습니다.",
-            "summary_en": "ThinkingBox is an evaluation framework that validates AI agent actions against actual database states, revealing that agents often falsely report completion; it significantly improves reliability by using these state-based verifications for reinforcement learning.",
-            "link": "https://commandline.microsoft.com/thinkingbox-part-two-expanded-model-evals-reinforcement-learning-rewards"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1794003620000,
-            "date": "2026-11-06",
-            "title": "Speed Up Image Generation with FLUX 3 Image Klein on NVIDIA Blackwell GPUs",
-            "summary_kr": "NVIDIA Blackwell GPU와 TensorRT LLM VisualGen의 최적화 기술을 활용하면 FLUX 3 Image Klein 모델의 이미지 생성 속도를 최대 4.45배까지 획기적으로 높일 수 있습니다.",
-            "summary_en": "Leveraging NVIDIA Blackwell GPUs and TensorRT LLM VisualGen optimizations can accelerate FLUX 3 Image Klein image generation by up to 4.45x.",
-            "link": "https://developer.nvidia.com/blog/speed-up-image-generation-with-flux-3-image-klein-on-nvidia-blackwell-gpus"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1793923200000,
-            "date": "2026-11-06",
-            "title": "The components of agent memory",
-            "summary_kr": "AI 에이전트의 기억 체계는 인간의 뇌가 경험을 통합하고 학습하는 방식을 모방하여, 유휴 시간에 기록을 재구성하는 '드림(dreaming)' 과정을 통해 효율적인 장기 기억을 구축합니다.",
-            "summary_en": "AI agent memory architectures are increasingly mimicking human brain processes, utilizing 'dreaming' during idle time to consolidate experiences into effective, long-term knowledge.",
-            "link": "https://www.anthropic.com/research/components-of-agent-memory"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1793988206000,
-            "date": "2026-11-06",
-            "title": "Accelerating Reinforcement Learning Weight Refit with the Reshard Collective",
-            "summary_kr": "초거대 모델의 강화학습 시 발생하는 모델 가중치 동기화(Refit)의 병목 현상을 해결하기 위해, 불필요한 데이터 전송을 최소화하는 'Reshard Collective' 기술을 소개합니다.",
-            "summary_en": "The article introduces 'Reshard Collective' to resolve communication bottlenecks in reinforcement learning weight refit by minimizing redundant data transfers between heterogeneous model parallelism layouts.",
-            "link": "https://developer.nvidia.com/blog/accelerating-reinforcement-learning-weight-refit-with-the-reshard-collective"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793952000000,
-            "date": "2026-11-06",
-            "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-            "summary_kr": "OpenAI는 자사 시스템의 보안 취약점을 선제적으로 탐지하고 방어력을 강화하기 위해 보안 전문 기업 핵트론(Hacktron)과 전략적 파트너십을 체결했습니다.",
-            "summary_en": "OpenAI has partnered with Hacktron to proactively identify security vulnerabilities and strengthen its defense systems through collaborative testing and research.",
-            "link": "https://openai.com/index/partnering-with-hacktron"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1793923200000,
-            "date": "2026-11-06",
-            "title": "Teaching AI to build scientific models",
-            "summary_kr": "AI는 과학적 모델링의 속도를 획기적으로 높일 수 있지만, 단순한 데이터 적합을 넘어 실제 시스템에 대한 근본적인 통찰을 제공하는 것이 과학적 발견의 핵심입니다.",
-            "summary_en": "While AI can exponentially accelerate scientific modeling, the true essence of scientific discovery lies in extracting fundamental insights about real-world systems rather than merely fitting data.",
-            "link": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793923200000,
-            "date": "2026-11-06",
-            "title": "Measuring how AI agents handle everyday wet-lab science",
-            "summary_kr": "BioBasicsBench는 AI 에이전트가 실제 습식 실험실(wet-lab)의 복잡하고 모호한 원시 데이터를 얼마나 정확하게 분석하고 오류를 식별하는지 평가하기 위해 개발된 새로운 벤치마크입니다.",
-            "summary_en": "BioBasicsBench is a new benchmark designed to evaluate how accurately AI agents can interpret complex, real-world raw data and identify experimental errors in routine wet-lab environments.",
-            "link": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science"
         }
     ]
 }
