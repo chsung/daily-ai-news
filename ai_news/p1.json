@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-05 11:40:58",
+    "last_update": "2026-12-05 22:14:21",
     "articles": [
+        {
+            "title": "Keep AI under human control or risk extinction, Anthropic investor warns - BBC",
+            "summary_en": "Skype co-founder and Anthropic investor Jaan Tallinn has warned that humanity faces potential extinction unless governments implement a moratorium on AI training to prevent systems from exceeding human control. He argues that AI capabilities are currently accelerating exponentially due to self-improvement loops, necessitating urgent and informed regulatory intervention.",
+            "link": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
+            "timestamp": 1796468380000,
+            "date": "2026-12-05"
+        },
+        {
+            "title": "Anthropic Shares Claude Loss Data to Inform AI Speed Limits - The Defiant",
+            "summary_en": "Although technical access to the specific report was restricted, the article highlights Anthropic's initiative to share internal data regarding Claude’s loss functions to help inform the development of safety standards and AI speed limits.",
+            "link": "https://thedefiant.io/frontier/ai/anthropic-shares-claude-loss-data-to-inform-ai-speed-limits",
+            "timestamp": 1796425416000,
+            "date": "2026-12-04"
+        },
         {
             "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says | TechCrunch - TechCrunch",
             "summary_en": "Apollo Research and other safety organizations are criticizing OpenAI for providing insufficient access to its frontier models, which they argue hinders the ability to credibly evaluate AI alignment. While OpenAI claims the access provided is extensive and sufficient, independent researchers maintain that limited transparency prevents a comprehensive safety assessment.",
@@ -685,20 +699,6 @@
             "summary_en": "Samsung is launching intelligent eyewear in December, starting at $395, featuring a 12MP camera, Gemini integration, and a split-computing system to balance performance with a lightweight design. The devices prioritize privacy with physical recording indicators, automatic face redaction for bystanders, and a policy that prohibits using collected visuals for AI model training.",
             "link": "https://news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world",
             "timestamp": 1794504346000,
-            "date": "2026-11-12"
-        },
-        {
-            "title": "National AI Strategy Committee Holds Emergency Review Meeting Over NVIDIA Leadership Change - 파이낸셜뉴스",
-            "summary_en": "South Korea's National AI Strategy Committee held an emergency meeting to address the risks posed by Nvidia's leadership transition to domestic GPU procurement and ongoing collaborative projects. The committee is now prioritizing the diversification of computing resources and the acceleration of domestically developed AI semiconductors to ensure national infrastructure resilience.",
-            "link": "https://en.fnnews.com/news/202611131510288841",
-            "timestamp": 1794550482000,
-            "date": "2026-11-13"
-        },
-        {
-            "title": "OpenAI, Google, Anthropic hit with lawsuit seeking halt to frontier AI development - Reuters",
-            "summary_en": "A coalition of plaintiffs has filed a lawsuit demanding an immediate halt to the development of frontier AI models, citing systemic legal and safety concerns.",
-            "link": "https://www.reuters.com/business/openai-google-anthropic-hit-with-lawsuit-seeking-halt-frontier-ai-development-2026-11-12",
-            "timestamp": 1794515749000,
             "date": "2026-11-12"
         }
     ]
