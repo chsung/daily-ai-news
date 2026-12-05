@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-04 22:25:16",
+    "last_update": "2026-12-05 11:40:58",
     "articles": [
+        {
+            "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says | TechCrunch - TechCrunch",
+            "summary_en": "Apollo Research and other safety organizations are criticizing OpenAI for providing insufficient access to its frontier models, which they argue hinders the ability to credibly evaluate AI alignment. While OpenAI claims the access provided is extensive and sufficient, independent researchers maintain that limited transparency prevents a comprehensive safety assessment.",
+            "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+            "timestamp": 1796418162000,
+            "date": "2026-12-04"
+        },
+        {
+            "title": "Anthropic (ANT) Joins NSA Quantum Encryption Warning After Research Exposes Future Risks - Yahoo Finance",
+            "summary_en": "Anthropic has joined the NSA in a coordinated warning urging organizations to rapidly migrate to post-quantum cryptography to mitigate future encryption vulnerabilities exposed by AI research. This initiative positions Anthropic as a key player in security compliance, though it also invites increased regulatory scrutiny over the firm's role in AI cryptanalysis.",
+            "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-ant-joins-nsa-quantum-231702343.html",
+            "timestamp": 1796426222000,
+            "date": "2026-12-04"
+        },
+        {
+            "title": "Capital Group Launches AI Connector for Anthropic's Claude to Empower Financial Advisors - FF News",
+            "summary_en": "Capital Group has launched an AI connector integrating Anthropic's Claude into its platform to provide financial advisors with enhanced data analysis and decision-making capabilities. This deployment reflects the growing trend of financial institutions leveraging large language models to streamline advisory workflows.",
+            "link": "https://ffnews.com/news/as-ai-becomes-the-new-front-door-for-advisors-capital-group-brings-its-leading-i-5c9b3c34",
+            "timestamp": 1796407431000,
+            "date": "2026-12-04"
+        },
         {
             "title": "Anthropic Report Details AI Misuse Cases That Could Support Biological Weapons Development - Communications of the ACM",
             "summary_en": "Anthropic has released a report detailing specific use cases where AI systems could be exploited to assist in the development of biological weapons.",
@@ -679,27 +700,6 @@
             "link": "https://www.reuters.com/business/openai-google-anthropic-hit-with-lawsuit-seeking-halt-frontier-ai-development-2026-11-12",
             "timestamp": 1794515749000,
             "date": "2026-11-12"
-        },
-        {
-            "title": "Google and Samsung to release AI smart glasses in December - The Seattle Times",
-            "summary_en": "Google and Samsung are planning a joint launch of AI-powered smart glasses, scheduled to hit the market this December.",
-            "link": "https://www.seattletimes.com/business/google-and-samsung-to-release-ai-smart-glasses-in-december",
-            "timestamp": 1794513026000,
-            "date": "2026-11-12"
-        },
-        {
-            "title": "Anthropic says a key AI safety alarm has been triggered, days before its IPO - Yahoo Finance",
-            "summary_en": "Anthropic has officially triggered a key safety alarm after its AI systems reached a predefined speedup threshold in research and development, necessitating stricter safety measures ahead of its potential $1.4 trillion IPO. The company confirmed that its models are now improving at a rate capable of doubling annual progress, a move independently verified by the nonprofit research group METR.",
-            "link": "https://finance.yahoo.com/markets/article/anthropic-says-a-key-ai-safety-alarm-has-been-triggered-days-before-its-ipo-171519615.html",
-            "timestamp": 1794376800000,
-            "date": "2026-11-11"
-        },
-        {
-            "title": "Microsoft Researchers Show AI Agents Can Be Backdoored by Editing Fewer Than 10 Neurons - The Hacker News",
-            "summary_en": "Microsoft researchers have developed a method called 'Lazarus' that allows attackers to plant backdoors in AI models by modifying fewer than 10 neurons, bypassing the need for full retraining. This technique enables models to execute malicious commands when triggered, posing a significant security risk to any agent-based system where an attacker can alter the underlying model weights.",
-            "link": "https://thehackernews.com/2026/11/microsoft-researchers-show-ai-agents.html",
-            "timestamp": 1794381660000,
-            "date": "2026-11-11"
         }
     ]
 }
