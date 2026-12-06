@@ -1,6 +1,15 @@
 {
-    "last_update": "2026-12-05 22:30:50",
+    "last_update": "2026-12-06 22:30:07",
     "articles": [
+        {
+            "company": "Anthropic",
+            "timestamp": 1792972800000,
+            "date": "2026-10-26",
+            "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+            "summary_kr": "AI 선도 기업 앤스로픽(Anthropic)이 나스닥 상장을 위해 미국 증권거래위원회(SEC)에 S-1 서류를 제출하며 기업공개(IPO) 절차를 본격화했습니다.",
+            "summary_en": "Leading AI firm Anthropic has officially initiated its IPO process by filing a registration statement (Form S-1) with the SEC for a Nasdaq listing.",
+            "link": "https://www.anthropic.com/news/s1-sec"
+        },
         {
             "company": "OpenAI",
             "timestamp": 1796461200000,
@@ -891,15 +900,6 @@
             "summary_kr": "본 영상은 풀 리퀘스트(PR) 워크플로우 내에서 스캔 결과를 검토하는 과정을 시연하며 자동화된 코드 분석 도구의 실전 활용법을 보여줍니다.",
             "summary_en": "This demo illustrates the pull request workflow, showcasing how to effectively review scan results using automated code analysis tools.",
             "link": "https://openai.com/business/learn/pr-scans-demo"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1795046400000,
-            "date": "2026-11-19",
-            "title": "Get started with Daybreak Blue",
-            "summary_kr": "Daybreak Blue의 온보딩 과정과 초기 설정 방법을 안내하는 제품 시연 영상을 공개했습니다.",
-            "summary_en": "The article introduces a product demo video that guides users through the onboarding and setup process for Daybreak Blue.",
-            "link": "https://openai.com/business/learn/daybreak-blue-onboarding-demo"
         }
     ]
 }

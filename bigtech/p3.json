@@ -1,6 +1,15 @@
 {
-    "last_update": "2026-12-05 22:30:50",
+    "last_update": "2026-12-06 22:30:07",
     "articles": [
+        {
+            "company": "OpenAI",
+            "timestamp": 1794211200000,
+            "date": "2026-11-09",
+            "title": "Kuken Industries searches 70 years of drawings in minutes",
+            "summary_kr": "쿠켄 인더스트리는 OpenAI API 기반의 AI 검색 시스템을 도입하여 70년치 설계도면 검색 시간을 90% 단축하고, 엔지니어의 업무 효율성과 기술 전수 역량을 크게 향상시켰습니다.",
+            "summary_en": "Kuken Industries has implemented an AI-powered search tool built on the OpenAI API, reducing drawing retrieval time by 90% and enabling engineers to focus on higher-value tasks and skill development.",
+            "link": "https://openai.com/index/kuken"
+        },
         {
             "company": "Anthropic",
             "timestamp": 1794182400000,
@@ -891,15 +900,6 @@
             "summary_kr": "구글은 USO와 협력해 HP 디멘션 기반의 '구글 빔(Google Beam)'을 전 세계 20개 거점에 도입, 3D 영상 통신 기술로 파병 군인과 가족 간의 물리적 거리를 초월한 몰입형 유대감을 제공하고 있습니다.",
             "summary_en": "Google has partnered with the USO to deploy HP Dimension-powered 'Google Beam' at 20 global locations, using 3D video communication technology to bridge the distance and provide immersive, lifelike connections for military families.",
             "link": "https://blog.google/innovation-and-ai/technology/research/google-beam-uso-docuseries-service-members"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793008800000,
-            "date": "2026-10-26",
-            "title": "ChatGPT’s expanding world of work",
-            "summary_kr": "OpenAI는 전 세계 100여 개국에서 ChatGPT가 어떻게 업무에 활용되는지 분석한 'OpenAI Signals' 데이터를 공개하며, 연구자들이 AI가 노동 시장과 경제에 미치는 영향을 심층적으로 탐구할 수 있는 기반을 마련했습니다.",
-            "summary_en": "OpenAI has released 'OpenAI Signals' data detailing ChatGPT's workplace usage across 100 countries, providing researchers with a standardized framework to analyze AI's evolving impact on global labor and economic activities.",
-            "link": "https://openai.com/index/chatgpt-expanding-world-of-work"
         }
     ]
 }
