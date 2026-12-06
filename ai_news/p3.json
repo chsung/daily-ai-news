@@ -1,6 +1,13 @@
 {
-    "last_update": "2026-12-05 22:14:21",
+    "last_update": "2026-12-06 11:37:34",
     "articles": [
+        {
+            "title": "Anthropic takes on Muse with Claude Duet, its new AI agent - The Verge",
+            "summary_en": "Anthropic has introduced Claude Duet, an AI agent powered by Claude Opus 5.5 capable of managing administrative tasks, building dashboards, and executing complex workflows through connected apps. The tool, currently in research preview for US Pro and Max subscribers, features a specialized safety classifier to protect sensitive user data during autonomous actions.",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1015843/anthropic-claude-duet-ai-agent",
+            "timestamp": 1792612400000,
+            "date": "2026-10-21"
+        },
         {
             "title": "Meta puts Muse agent at heart of AI strategy, plans new stock to power investments - Reuters",
             "summary_en": "Meta is reportedly positioning its Muse AI agent at the center of its long-term development strategy. To support the massive capital requirements for this initiative, the company is planning a new stock issuance.",
@@ -692,13 +699,6 @@
             "summary_en": "Google Research has introduced the 'Retrieve-for-Train' framework, which uses offline reinforcement learning to replace expensive inference-time reasoning with a lightweight, efficient diffusion model. This method enables instant, high-quality search results by pre-compiling complex query-decomposition logic into the model's training process.",
             "link": "https://research.google/blog/bypassing-inference-bottlenecks-accelerating-complex-ai-search-with-retrieve-for-train",
             "timestamp": 1789502472000,
-            "date": "2026-09-15"
-        },
-        {
-            "title": "UNC Lineberger Secures $40M from OpenAI Foundation to Make Cancer Vaccines More Effective | Newsroom - UNC Health",
-            "summary_en": "The OpenAI Foundation has awarded $40 million to the UNC Lineberger Comprehensive Cancer Center to accelerate the development of personalized cancer vaccines through high-quality AI-driven data analysis. This initiative is part of the foundation's 'Public Data for Health' program, aimed at creating open-access datasets to advance global life science research.",
-            "link": "https://news.unchealthcare.org/2026/09/unc-lineberger-secures-40m-from-openai-foundation-to-make-cancer-vaccines-more-effective",
-            "timestamp": 1789473638000,
             "date": "2026-09-15"
         }
     ]

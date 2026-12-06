@@ -1,6 +1,13 @@
 {
-    "last_update": "2026-12-05 22:14:21",
+    "last_update": "2026-12-06 11:37:34",
     "articles": [
+        {
+            "title": "Samsung Announces December Release for Intelligent Eyewear, Bringing a Smarter Way to See the World - samsung.com",
+            "summary_en": "Samsung is launching intelligent eyewear in December, starting at $395, featuring a 12MP camera, Gemini integration, and a split-computing system to balance performance with a lightweight design. The devices prioritize privacy with physical recording indicators, automatic face redaction for bystanders, and a policy that prohibits using collected visuals for AI model training.",
+            "link": "https://news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world",
+            "timestamp": 1794504346000,
+            "date": "2026-11-12"
+        },
         {
             "title": "National AI Strategy Committee Holds Emergency Review Meeting Over NVIDIA Leadership Change - 파이낸셜뉴스",
             "summary_en": "South Korea's National AI Strategy Committee held an emergency meeting to address the risks posed by Nvidia's leadership transition to domestic GPU procurement and ongoing collaborative projects. The committee is now prioritizing the diversification of computing resources and the acceleration of domestically developed AI semiconductors to ensure national infrastructure resilience.",
@@ -693,13 +700,6 @@
             "link": "https://theaiinsider.tech/2026/10/22/google-open-sources-torchtpu-to-challenge-nvidias-grip-on-ai-development",
             "timestamp": 1792686274000,
             "date": "2026-10-22"
-        },
-        {
-            "title": "Anthropic takes on Muse with Claude Duet, its new AI agent - The Verge",
-            "summary_en": "Anthropic has introduced Claude Duet, an AI agent powered by Claude Opus 5.5 capable of managing administrative tasks, building dashboards, and executing complex workflows through connected apps. The tool, currently in research preview for US Pro and Max subscribers, features a specialized safety classifier to protect sensitive user data during autonomous actions.",
-            "link": "https://www.theverge.com/ai-artificial-intelligence/1015843/anthropic-claude-duet-ai-agent",
-            "timestamp": 1792612400000,
-            "date": "2026-10-21"
         }
     ]
 }
