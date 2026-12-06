@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-06 11:37:34",
+    "last_update": "2026-12-06 22:18:57",
     "articles": [
+        {
+            "title": "Xbox boss seemingly champions gen-AI development as she celebrates 25 years of Xbox: \"A small team will be able to build worlds that today demand hundreds of developers\" - Eurogamer.net",
+            "summary_en": "Xbox leader Asha Sharma has signaled a major shift toward generative AI in gaming, suggesting that the technology will eventually allow small teams to build complex worlds that currently require hundreds of developers. Her comments indicate that Microsoft aims to break the traditional resource-heavy constraints of game development to increase production scale and creative ambition.",
+            "link": "https://www.eurogamer.net/microsoft-xbox-gen-ai-asha-sharma-memo",
+            "timestamp": 1794504740000,
+            "date": "2026-11-12"
+        },
+        {
+            "title": "What could happen to AI development and chip production as Huang resigns from Nvidia - CBS News",
+            "summary_en": "Following the announced resignation of CEO Jensen Huang, concerns have emerged regarding the future stability of Nvidia's leadership and its impact on the broader AI development landscape.",
+            "link": "https://www.cbsnews.com/video/what-could-happen-to-ai-development-and-chip-production-as-huang-resigns-from-nvidia",
+            "timestamp": 1794526260000,
+            "date": "2026-11-12"
+        },
         {
             "title": "Samsung Announces December Release for Intelligent Eyewear, Bringing a Smarter Way to See the World - samsung.com",
             "summary_en": "Samsung is launching intelligent eyewear in December, starting at $395, featuring a 12MP camera, Gemini integration, and a split-computing system to balance performance with a lightweight design. The devices prioritize privacy with physical recording indicators, automatic face redaction for bystanders, and a policy that prohibits using collected visuals for AI model training.",
@@ -686,20 +700,6 @@
             "link": "https://www.wiz.io/blog/php2shell-php-rce",
             "timestamp": 1792597553000,
             "date": "2026-10-21"
-        },
-        {
-            "title": "Boehringer Microsoft partner AI-backed clinical development - Boehringer Ingelheim",
-            "summary_en": "Boehringer Ingelheim and Microsoft have entered a strategic partnership to integrate AI technologies into the clinical development process. This collaboration aims to accelerate drug discovery and optimize research workflows by leveraging advanced computational capabilities.",
-            "link": "https://www.boehringer-ingelheim.com/about-us/boehringer-microsoft-partner-ai-backed-clinical-development",
-            "timestamp": 1792675800000,
-            "date": "2026-10-22"
-        },
-        {
-            "title": "Google Open-Sources TorchTPU to Challenge Nvidia’s Grip on AI Development - AI Insider",
-            "summary_en": "Google has open-sourced TorchTPU, a tool designed to allow PyTorch-based AI models to run on Google’s custom Tensor Processing Units without requiring code rewrites. This initiative mirrors Amazon's TorchNeuron, representing a broader industry push to reduce dependence on Nvidia’s dominant GPU hardware ecosystem.",
-            "link": "https://theaiinsider.tech/2026/10/22/google-open-sources-torchtpu-to-challenge-nvidias-grip-on-ai-development",
-            "timestamp": 1792686274000,
-            "date": "2026-10-22"
         }
     ]
 }

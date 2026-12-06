@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-06 11:37:34",
+    "last_update": "2026-12-06 22:18:57",
     "articles": [
+        {
+            "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work - Reuters",
+            "summary_en": "The U.S. National Security Agency is currently evaluating potential regulatory restrictions on research involving AI-powered cryptography. This move reflects growing national security concerns regarding the impact of advanced AI on encryption standards.",
+            "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+            "timestamp": 1796588944000,
+            "date": "2026-12-06"
+        },
+        {
+            "title": "Northeastern University and NVIDIA Announce Colosseum 2.0 AI-Native 6G Research Testbed - CASRAI",
+            "summary_en": "Northeastern University and NVIDIA have partnered to launch 'Colosseum 2.0,' an AI-native 6G testbed powered by Blackwell Ultra GPU clusters. The facility enables up to 3,000 researchers to simulate country-scale wireless networks and develop autonomous, self-adapting communication systems.",
+            "link": "https://casrai.org/news/northeastern-nvidia-colosseum-2-ai-native-6g-research-testbed-2026",
+            "timestamp": 1796551960000,
+            "date": "2026-12-06"
+        },
         {
             "title": "Anthropic (ANT) Joins NSA Quantum Encryption Warning After Research Exposes Future Risks - Yahoo Finance",
             "summary_en": "Anthropic has joined a coordinated NSA advisory urging an immediate migration to post-quantum cryptography to address AI-driven risks to current encryption standards. This strategic alignment positions the firm to capture government and enterprise demand for compliance tools, though it invites heightened regulatory scrutiny over its long-term security practices.",
@@ -686,20 +700,6 @@
             "link": "https://www.wkyt.com/2026/11/13/future-ai-faces-new-questions-after-nvidia-ceo-resigns",
             "timestamp": 1794541500000,
             "date": "2026-11-13"
-        },
-        {
-            "title": "Xbox boss seemingly champions gen-AI development as she celebrates 25 years of Xbox: \"A small team will be able to build worlds that today demand hundreds of developers\" - Eurogamer.net",
-            "summary_en": "Xbox leader Asha Sharma has signaled a major shift toward generative AI in gaming, suggesting that the technology will eventually allow small teams to build complex worlds that currently require hundreds of developers. Her comments indicate that Microsoft aims to break the traditional resource-heavy constraints of game development to increase production scale and creative ambition.",
-            "link": "https://www.eurogamer.net/microsoft-xbox-gen-ai-asha-sharma-memo",
-            "timestamp": 1794504740000,
-            "date": "2026-11-12"
-        },
-        {
-            "title": "What could happen to AI development and chip production as Huang resigns from Nvidia - CBS News",
-            "summary_en": "Following the announced resignation of CEO Jensen Huang, concerns have emerged regarding the future stability of Nvidia's leadership and its impact on the broader AI development landscape.",
-            "link": "https://www.cbsnews.com/video/what-could-happen-to-ai-development-and-chip-production-as-huang-resigns-from-nvidia",
-            "timestamp": 1794526260000,
-            "date": "2026-11-12"
         }
     ]
 }

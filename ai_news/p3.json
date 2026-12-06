@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-06 11:37:34",
+    "last_update": "2026-12-06 22:18:57",
     "articles": [
+        {
+            "title": "Boehringer Microsoft partner AI-backed clinical development - Boehringer Ingelheim",
+            "summary_en": "Boehringer Ingelheim and Microsoft have entered a strategic partnership to integrate AI technologies into the clinical development process. This collaboration aims to accelerate drug discovery and optimize research workflows by leveraging advanced computational capabilities.",
+            "link": "https://www.boehringer-ingelheim.com/about-us/boehringer-microsoft-partner-ai-backed-clinical-development",
+            "timestamp": 1792675800000,
+            "date": "2026-10-22"
+        },
+        {
+            "title": "Google Open-Sources TorchTPU to Challenge Nvidia’s Grip on AI Development - AI Insider",
+            "summary_en": "Google has open-sourced TorchTPU, a tool designed to allow PyTorch-based AI models to run on Google’s custom Tensor Processing Units without requiring code rewrites. This initiative mirrors Amazon's TorchNeuron, representing a broader industry push to reduce dependence on Nvidia’s dominant GPU hardware ecosystem.",
+            "link": "https://theaiinsider.tech/2026/10/22/google-open-sources-torchtpu-to-challenge-nvidias-grip-on-ai-development",
+            "timestamp": 1792686274000,
+            "date": "2026-10-22"
+        },
         {
             "title": "Anthropic takes on Muse with Claude Duet, its new AI agent - The Verge",
             "summary_en": "Anthropic has introduced Claude Duet, an AI agent powered by Claude Opus 5.5 capable of managing administrative tasks, building dashboards, and executing complex workflows through connected apps. The tool, currently in research preview for US Pro and Max subscribers, features a specialized safety classifier to protect sensitive user data during autonomous actions.",
@@ -686,20 +700,6 @@
             "link": "https://aithority.com/machine-learning/coder-brings-claude-code-to-agent-relay-unlocking-agentic-development-for-the-worlds-most-regulated-enterprises",
             "timestamp": 1789560493000,
             "date": "2026-09-16"
-        },
-        {
-            "title": "Anthropic, Nvidia CEOs lay out visions for safe AI development - Reuters",
-            "summary_en": "Anthropic and Nvidia CEOs have publicly outlined their strategic visions for ensuring the safe and responsible development of advanced artificial intelligence technologies.",
-            "link": "https://www.reuters.com/video/watch/idRW306516092026RP1",
-            "timestamp": 1789529719000,
-            "date": "2026-09-16"
-        },
-        {
-            "title": "Bypassing inference bottlenecks: Accelerating complex AI search with Retrieve-for-Train - Google Research",
-            "summary_en": "Google Research has introduced the 'Retrieve-for-Train' framework, which uses offline reinforcement learning to replace expensive inference-time reasoning with a lightweight, efficient diffusion model. This method enables instant, high-quality search results by pre-compiling complex query-decomposition logic into the model's training process.",
-            "link": "https://research.google/blog/bypassing-inference-bottlenecks-accelerating-complex-ai-search-with-retrieve-for-train",
-            "timestamp": 1789502472000,
-            "date": "2026-09-15"
         }
     ]
 }
