@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-06 22:18:57",
+    "last_update": "2026-12-09 01:14:12",
     "articles": [
+        {
+            "title": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier - Meta AI",
+            "summary_en": "Meta's Muse Ember 1.1 achieves a new performance-to-cost benchmark, offering improved agentic, coding, and multimodal capabilities while cutting input and output token prices by 30%. The model’s optimized architecture significantly reduces long-context costs, allowing 256K tokens to be processed at the same expense previously required for 48K tokens.",
+            "link": "https://research.meta.ai/blog/muse-ember-1-1",
+            "timestamp": 1796767006000,
+            "date": "2026-12-08"
+        },
+        {
+            "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption - The Verge",
+            "summary_en": "Anthropic has updated its usage policy to restrict the Claude model family from researching or developing methods to break widely used cryptographic algorithms. This move follows reports that internal AI models discovered potential vulnerabilities in existing security systems, prompting the company to preemptively mitigate risks to internet infrastructure.",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+            "timestamp": 1796765460000,
+            "date": "2026-12-08"
+        },
+        {
+            "title": "Apple targets 2027 release for AI tabletop robot - Crypto Briefing",
+            "summary_en": "Apple is developing a high-end, AI-powered tabletop robot, codenamed J595, with a target release date of 2027 and a projected price tag of around $1,000. Featuring a 9-inch display on a motorized arm for home automation and video calls, the project faces ongoing internal debates regarding software quality and privacy standards.",
+            "link": "https://cryptobriefing.com/apple-ai-tabletop-robot-2027-release",
+            "timestamp": 1796761052000,
+            "date": "2026-12-08"
+        },
         {
             "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work - Reuters",
             "summary_en": "The U.S. National Security Agency is currently evaluating potential regulatory restrictions on research involving AI-powered cryptography. This move reflects growing national security concerns regarding the impact of advanced AI on encryption standards.",
@@ -678,27 +699,6 @@
             "summary_en": "Mirendil, a startup founded by former Google DeepMind and Anthropic researchers, has raised $1 billion to scale its automated AI development platform, Lor. The platform utilizes AI agents to autonomously manage model training and infrastructure, a process demonstrated by successfully developing the 'Mirendil-Base' model with minimal human intervention.",
             "link": "https://siliconangle.com/2026/11/13/mirendil-raises-1b-in-funding-to-speed-up-ai-model-development",
             "timestamp": 1794604920000,
-            "date": "2026-11-13"
-        },
-        {
-            "title": "NVIDIA, AMD and Intel Join Forces for SGLang - igor´sLAB",
-            "summary_en": "NVIDIA, AMD, and Intel have formed the SGLang Consortium under the nonprofit LMSYS to standardize open-source inference software across diverse hardware. This collaboration aims to optimize the efficiency of increasingly complex AI workloads, which are projected to shift significantly toward inference-based computing by 2026.",
-            "link": "https://www.igorslab.de/en/nvidia-amd-intel-establish-sglang-consortium-open-ai-inference",
-            "timestamp": 1794632400000,
-            "date": "2026-11-14"
-        },
-        {
-            "title": "Coalition of Nonprofits Files Landmark Lawsuit to Stop Development of Advanced AI Systems at Anthropic, Google, Meta, OpenAI, and SpaceXSI that Proliferate Bioweapons and Cyberattacks - Benton Institute for Broadband & Society",
-            "summary_en": "A coalition of nonprofits has filed a landmark lawsuit in California seeking to freeze the development of advanced AI models, citing concerns that these systems could facilitate bioweapons and cyberattacks. The plaintiffs argue that current AI safeguards are insufficient and invoke California’s Unfair Competition Law to preemptively address the catastrophic risks posed by uncontrolled AI.",
-            "link": "https://www.benton.org/headlines/coalition-nonprofits-files-landmark-lawsuit-stop-development-advanced-ai-systems-anthropic",
-            "timestamp": 1794570621000,
-            "date": "2026-11-13"
-        },
-        {
-            "title": "Future of AI faces new questions after Nvidia CEO resigns - WKYT",
-            "summary_en": "Nvidia CEO Jensen Huang has resigned amid personal and national security scandals, prompting the company to appoint CFO Colette Kress as interim CEO. While analysts believe the leadership change will not disrupt Nvidia's dominant market supply of AI chips, the event has intensified calls for greater government oversight of the high-stakes AI industry.",
-            "link": "https://www.wkyt.com/2026/11/13/future-ai-faces-new-questions-after-nvidia-ceo-resigns",
-            "timestamp": 1794541500000,
             "date": "2026-11-13"
         }
     ]
