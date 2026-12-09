@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-09 01:14:12",
+    "last_update": "2026-12-09 16:13:55",
     "articles": [
+        {
+            "title": "Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid development - AP News",
+            "summary_en": "Anthropic has implemented restrictions on its Claude AI model regarding cryptographic tasks due to increasing safety concerns surrounding the rapid advancement of the technology.",
+            "link": "https://apnews.com/video/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development-9e84435954d04aa98187d39a83b19d14",
+            "timestamp": 1796823540000,
+            "date": "2026-12-09"
+        },
+        {
+            "title": "Microsoft: Government should be able to block 'dangerous' AI models - Yahoo Finance",
+            "summary_en": "Microsoft is proposing that Congress grant regulators the authority to block or delay the release of high-risk, frontier-scale AI models until mandatory safety requirements and encryption protections are met. The company also suggests implementing 'know your customer' protocols for cloud providers to strictly monitor access to powerful computing infrastructure.",
+            "link": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html",
+            "timestamp": 1796736257000,
+            "date": "2026-12-08"
+        },
+        {
+            "title": "Nvidia to equip open AI-RAN research hub at Yonsei under South Korea government deal - digitimes",
+            "summary_en": "Nvidia is partnering with the South Korean government to provide hardware for an AI-RAN research hub at Yonsei University, enabling smaller firms to access essential infrastructure for developing AI-powered base stations.",
+            "link": "https://www.digitimes.com/news/a20261209VL205/nvidia-government-hardware-equipment-ericsson.html",
+            "timestamp": 1796782093000,
+            "date": "2026-12-09"
+        },
         {
             "title": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier - Meta AI",
             "summary_en": "Meta's Muse Ember 1.1 achieves a new performance-to-cost benchmark, offering improved agentic, coding, and multimodal capabilities while cutting input and output token prices by 30%. The model’s optimized architecture significantly reduces long-context costs, allowing 256K tokens to be processed at the same expense previously required for 48K tokens.",
@@ -679,27 +700,6 @@
             "link": "https://abcnews.com/US/wireStory/nvidia-scandal-heightening-americas-ai-rivalry-china-ahead-138135792",
             "timestamp": 1794635492000,
             "date": "2026-11-14"
-        },
-        {
-            "title": "China invests over $3 billion in Nvidia-powered AI data centers - ET Datacenters",
-            "summary_en": "Despite U.S. export restrictions, Chinese regional governments and state-owned enterprises are actively investing over $3 billion in AI data centers that rely on Nvidia’s restricted H100 and H200 processors. These widespread projects reveal significant gaps in current trade enforcement and a continued, deep-seated reliance on American hardware for China's large-scale AI infrastructure.",
-            "link": "https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/china-invests-over-3-billion-in-nvidia-powered-ai-data-centers/135819127",
-            "timestamp": 1794619805000,
-            "date": "2026-11-14"
-        },
-        {
-            "title": "Anthropic uses AI Claude in cancer drug research: preclinical results and 10-year forecast. - Vietnam.vn",
-            "summary_en": "Anthropic is leveraging its Claude AI to accelerate biomedical research, with recent preclinical trials showing significant breakthroughs in CAR-T cell therapy and drug candidate screening. By utilizing AI to design molecular variants at high speed, researchers have achieved results like a 70% reduction in therapy structure size and a 10-fold increase in immune receptor production.",
-            "link": "https://www.vietnam.vn/en/anthropic-dua-ai-claude-vao-nghien-cuu-thuoc-ung-thu-ket-qua-tien-lam-sang-va-du-bao-10-nam-toi",
-            "timestamp": 1794651877000,
-            "date": "2026-11-14"
-        },
-        {
-            "title": "Mirendil raises $1B in funding to speed up AI model development - SiliconANGLE",
-            "summary_en": "Mirendil, a startup founded by former Google DeepMind and Anthropic researchers, has raised $1 billion to scale its automated AI development platform, Lor. The platform utilizes AI agents to autonomously manage model training and infrastructure, a process demonstrated by successfully developing the 'Mirendil-Base' model with minimal human intervention.",
-            "link": "https://siliconangle.com/2026/11/13/mirendil-raises-1b-in-funding-to-speed-up-ai-model-development",
-            "timestamp": 1794604920000,
-            "date": "2026-11-13"
         }
     ]
 }
