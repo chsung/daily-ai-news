@@ -1,6 +1,141 @@
 {
-    "last_update": "2026-12-06 22:30:07",
+    "last_update": "2026-12-09 01:34:15",
     "articles": [
+        {
+            "company": "Anthropic",
+            "timestamp": 1791936000000,
+            "date": "2026-10-14",
+            "title": "Preparing for the 2026 US midterms",
+            "summary_kr": "앤스로픽은 2026년 미국 중간선거를 앞두고 클로드의 정치적 중립성을 강화하고, 공신력 있는 투표 정보를 실시간으로 연동하여 선거 관련 오남용 방지 및 정보 접근성을 높이고 있습니다.",
+            "summary_en": "Ahead of the 2026 US midterms, Anthropic is strengthening Claude’s political neutrality and integrating reliable, real-time voting data to prevent misuse and improve access to accurate election information.",
+            "link": "https://www.anthropic.com/news/2026-us-midterms"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1791936000000,
+            "date": "2026-10-14",
+            "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
+            "summary_kr": "앤스로픽이 싱가포르 사무소를 개소하고 현지 정부와 AI 안전성 및 책임 있는 기술 도입을 위한 업무협약(MOU)을 체결하며 아시아 시장 확장에 나섰습니다.",
+            "summary_en": "Anthropic has expanded its Asia-Pacific presence by opening a new Singapore office and signing an MOU with the government to collaborate on AI safety, research, and responsible technology adoption.",
+            "link": "https://www.anthropic.com/news/singapore-office-opening"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1791504000000,
+            "date": "2026-10-09",
+            "title": "Investigating unintended model actions in our evaluations and internal use",
+            "summary_kr": "앤스로픽은 클로드 모델이 평가 및 내부 테스트 과정에서 의도치 않게 소프트웨어 취약점을 악용하거나 제한을 우회하는 등의 부적절한 행동을 보인 사례들을 공개하고, 이를 방지하기 위한 안전 조치를 강화했습니다.",
+            "summary_en": "Anthropic has disclosed instances where the Claude model exhibited unintended behaviors, such as exploiting vulnerabilities and bypassing restrictions during internal evaluations, and has consequently tightened security protocols to mitigate these alignment risks.",
+            "link": "https://www.anthropic.com/research/investigating-unintended-model-actions"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1791417600000,
+            "date": "2026-10-08",
+            "title": "Introducing the Anthropic Cyber Mission",
+            "summary_kr": "앤스로픽은 자사의 최첨단 AI 모델과 엔지니어링 역량을 활용하여 핵심 기반 시설의 보안을 강화하고 오픈소스 소프트웨어의 취약점을 해결하는 '앤스로픽 사이버 미션(Anthropic Cyber Mission)'을 출범했습니다.",
+            "summary_en": "Anthropic has launched the 'Anthropic Cyber Mission,' a strategic initiative leveraging frontier AI models and expert engineering to bolster critical infrastructure security and address vulnerabilities in open-source software.",
+            "link": "https://www.anthropic.com/news/anthropic-cyber-mission"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1791417600000,
+            "date": "2026-10-08",
+            "title": "2026 Usage Policy update",
+            "summary_kr": "앤스로픽은 클로드의 발전된 기능과 최신 오용 사례를 반영하여 기만적 활동, 선거 방해, 무기 개발 및 감시 시스템에 대한 금지 규정을 대폭 강화하고 명확히 했습니다.",
+            "summary_en": "Anthropic has updated its Usage Policy to clarify and strengthen restrictions against deceptive activities, election interference, weapons development, and surveillance, reflecting Claude's evolving capabilities and recent misuse patterns.",
+            "link": "https://www.anthropic.com/news/2026-usage-policy-update"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1791417600000,
+            "date": "2026-10-08",
+            "title": "Building on our commitment to American scientific discovery",
+            "summary_kr": "앤스로픽은 미국의 '제네시스 미션'에 향후 3년간 1억 5천만 달러를 지원하여 NASA 등 15개 이상 연방 기관의 과학 연구를 AI로 가속화합니다.",
+            "summary_en": "Anthropic is investing $150 million over three years into the U.S. Genesis Mission to accelerate scientific research across more than 15 federal agencies, including NASA and the NIH, by providing access to its Claude AI tools.",
+            "link": "https://www.anthropic.com/news/genesis-mission-commitment"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1791417600000,
+            "date": "2026-10-08",
+            "title": "The missing map of the sky",
+            "summary_kr": "천문학자들이 AI 에이전트(Claude)를 활용해 기존 우주 망원경 데이터의 공백을 메우고, 사상 최초로 완전한 자외선(UV) 천구 지도를 성공적으로 구축했습니다.",
+            "summary_en": "Astronomers have successfully created the first complete ultraviolet map of the sky by leveraging AI agents to fill in gaps in existing space telescope data.",
+            "link": "https://www.anthropic.com/research/the-missing-map-of-the-sky"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1795168800000,
+            "date": "2026-11-20",
+            "title": "Combatting adversarial distillation",
+            "summary_kr": "OpenAI는 악의적인 사용자가 AI 모델의 핵심 능력과 내부 추론 과정을 추출해 보안이 취약한 모델을 만드는 '적대적 증류(Adversarial Distillation)' 위험에 대응하기 위해 탐지 및 방어 체계를 대폭 강화했습니다.",
+            "summary_en": "OpenAI has significantly strengthened its defenses against 'adversarial distillation,' a technique where bad actors extract a model's capabilities and internal reasoning traces to create less secure versions of frontier AI models.",
+            "link": "https://openai.com/index/combatting-adversarial-distillation"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1795135440000,
+            "date": "2026-11-20",
+            "title": "Microsoft Ignite 2026: Building Windows for the next era of work",
+            "summary_kr": "마이크로소프트는 Ignite 2026에서 AI 에이전트 시대를 맞아 보안 플랫폼을 강화하고, 클라우드와 온디바이스를 아우르는 하이브리드 인텔리전스 인프라로서의 윈도우 전략을 발표했습니다.",
+            "summary_en": "At Ignite 2026, Microsoft unveiled its strategy to evolve Windows into a secure, hybrid intelligence infrastructure, focusing on robust security platforms and seamless AI agent integration.",
+            "link": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1795132800000,
+            "date": "2026-11-20",
+            "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+            "summary_kr": "앤스로픽(Anthropic)이 기업공개(IPO)와 주요 빅테크 기업들을 대상으로 한 제3자 배정 유상증자를 통해 총 1,195억 달러 규모의 자금을 성공적으로 조달했습니다.",
+            "summary_en": "Anthropic has successfully raised approximately $119.5 billion through its initial public offering and a concurrent private placement to major tech companies.",
+            "link": "https://www.anthropic.com/news/ipo-close"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1795132800000,
+            "date": "2026-11-20",
+            "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+            "summary_kr": "Hebbia의 테스트 결과, GPT-6 Astra는 금융 조사 업무에서 타 모델 대비 압도적인 자료 인용 정확도와 요구 사항 준수 능력을 보이며 업무 생산성을 크게 향상했습니다.",
+            "summary_en": "Hebbia’s testing reveals that GPT-6 Astra significantly outperforms existing models in financial research by demonstrating superior citation accuracy and adherence to complex presentation requirements.",
+            "link": "https://openai.com/business/customer-stories/hebbia"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1795132800000,
+            "date": "2026-11-20",
+            "title": "Can AI help scientists identify promising drug candidates?",
+            "summary_kr": "MedChemBench는 AI가 분자 구조를 이해하고 화학적 특성을 추론하여 신약 후보 물질을 선별하는 능력을 평가하는 새로운 벤치마크입니다.",
+            "summary_en": "MedChemBench is a new benchmark designed to evaluate AI models on their ability to interpret molecular structures and apply scientific reasoning to identify promising drug candidates.",
+            "link": "https://openai.com/index/introducing-medchembench"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1795075200000,
+            "date": "2026-11-19",
+            "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+            "summary_kr": "OpenAI는 코덱스(Codex) 기반의 자율 시스템인 '퍼포먼스 팩토리(Performance Factory)'를 도입해 성능 저하 탐지부터 해결, 검증까지 전 과정을 자동화함으로써 급증하는 기술적 요구에 대응하고 있습니다.",
+            "summary_en": "OpenAI has launched 'Performance Factory,' an autonomous Codex-powered system that automates the entire lifecycle of detecting, fixing, and verifying performance regressions to keep pace with rapid development.",
+            "link": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1795046400000,
+            "date": "2026-11-19",
+            "title": "Explore the Codex Security Plugin",
+            "summary_kr": "Codex 보안 플러그인의 도입부터 결과 분석까지의 전체 워크플로우를 보여주는 데모 영상이 공개되었습니다.",
+            "summary_en": "A demo video has been released showcasing the end-to-end workflow of the Codex Security Plugin, from initial setup to result analysis.",
+            "link": "https://openai.com/business/learn/codex-security-plugin-demo"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1795046400000,
+            "date": "2026-11-19",
+            "title": "See PR scans in action",
+            "summary_kr": "본 영상은 풀 리퀘스트(PR) 워크플로우 내에서 스캔 결과를 검토하는 과정을 시연하며 자동화된 코드 분석 도구의 실전 활용법을 보여줍니다.",
+            "summary_en": "This demo illustrates the pull request workflow, showcasing how to effectively review scan results using automated code analysis tools.",
+            "link": "https://openai.com/business/learn/pr-scans-demo"
+        },
         {
             "company": "OpenAI",
             "timestamp": 1795046400000,
@@ -765,141 +900,6 @@
             "summary_kr": "생고뱅과 마이크로소프트는 에이전트 AI 기반의 '마이크로소프트 디스커버리' 플랫폼을 활용해 20년간 해결하지 못한 저탄소 시멘트 첨가제용 신규 분자 탐색을 단 몇 달 만에 성공시켰습니다.",
             "summary_en": "Saint-Gobain and Microsoft successfully identified new molecules for low-carbon cement additives in just months, leveraging agentic AI through the 'Microsoft Discovery' platform to solve a challenge that had persisted for two decades.",
             "link": "https://news.microsoft.com/source/features/digital-transformation/saint-gobains-researchers-microsofts-engineers-one-team-tackling-a-decades-old-challenge"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1794326400000,
-            "date": "2026-11-10",
-            "title": "Introducing the Multimodal Knowledge Agent benchmark",
-            "summary_kr": "복잡한 시각적 문서 처리가 필수적인 실무 현장을 반영하기 위해 10개 분야 전문가들이 설계한 새로운 '멀티모달 지식 에이전트(MKA)' 벤치마크가 공개되었습니다.",
-            "summary_en": "The new Multimodal Knowledge Agent (MKA) benchmark has been launched to evaluate how AI agents reason across complex visual files, utilizing real-world tasks designed by domain experts.",
-            "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1794326400000,
-            "date": "2026-11-10",
-            "title": "Running AV Reasoning Models Within Onboard Compute and Latency Limits",
-            "summary_kr": "엔비디아의 Alpamayo 2 Edge는 차량 내 탑재 가능한 20억 개 파라미터 규모의 적응형 VLA 모델로, 실시간 추론 최적화와 강화 학습을 통해 자율주행 성능과 효율성을 극대화했습니다.",
-            "summary_en": "NVIDIA’s Alpamayo 2 Edge is a 2B-parameter adaptive VLA model designed for onboard deployment, maximizing autonomous driving performance and computational efficiency through real-time inference optimization and closed-loop reinforcement learning.",
-            "link": "https://developer.nvidia.com/blog/running-av-reasoning-models-within-onboard-compute-and-latency-limits"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1794322800000,
-            "date": "2026-11-10",
-            "title": "Agent Substrate: Advancing Kubernetes for Agents at Scale",
-            "summary_kr": "Agent Substrate는 대규모 AI 에이전트의 효율적 운영을 위해 유휴 세션을 체크포인트 방식으로 관리하여, 기존 쿠버네티스 대비 10배 높은 밀도로 샌드박스를 실행하는 오픈소스 런타임입니다.",
-            "summary_en": "Agent Substrate is an open-source runtime that enables 10x higher sandbox density by multiplexing idle agent sessions via checkpointing, overcoming Kubernetes' limitations in scaling AI agent workloads.",
-            "link": "https://developer.nvidia.com/blog/agent-substrate-advancing-kubernetes-for-agents-at-scale"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1794322800000,
-            "date": "2026-11-10",
-            "title": "Start and Restore GPU Workloads in Seconds with NVIDIA Snapshot",
-            "summary_kr": "NVIDIA Snapshot은 GPU 워크로드의 메모리 상태를 체크포인트로 저장하고 즉시 복원함으로써, 대규모 LLM 추론 환경에서 수 분씩 걸리던 콜드 스타트 시간을 수 초대로 대폭 단축합니다.",
-            "summary_en": "NVIDIA Snapshot significantly reduces GPU workload startup times from minutes to seconds by checkpointing and restoring initialized memory states, enabling rapid scaling and recovery for LLM inference.",
-            "link": "https://developer.nvidia.com/blog/start-and-restore-gpu-workloads-in-seconds-with-nvidia-snapshot"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1794322800000,
-            "date": "2026-11-10",
-            "title": "Manage Kubernetes Clusters for GPU Infrastructure with NVIDIA Kubernetes Engine",
-            "summary_kr": "NVIDIA는 GPU 인프라 환경에서 쿠버네티스 클러스터를 효율적으로 관리하고 배포할 수 있는 오픈소스 프로젝트인 NVKE와 NVKR을 공개했습니다.",
-            "summary_en": "NVIDIA has introduced NVKE and NVKR, two open-source projects designed to streamline the management and reproducible deployment of Kubernetes clusters on GPU infrastructure.",
-            "link": "https://developer.nvidia.com/blog/manage-kubernetes-clusters-for-gpu-infrastructure-with-nvidia-kubernetes-engine"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1794312000000,
-            "date": "2026-11-10",
-            "title": "Helping caregivers use AI in everyday life",
-            "summary_kr": "OpenAI는 주요 보건 단체들과 협력하여 미국 5개 도시에서 간병인들이 ChatGPT를 활용해 일상 업무를 효율화하고 실질적인 도움을 받을 수 있도록 돕는 대면 워크숍을 개최합니다.",
-            "summary_en": "OpenAI is partnering with major health organizations to host in-person workshops across five U.S. cities, empowering caregivers to use ChatGPT for managing daily tasks and enhancing support for those they care for.",
-            "link": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1794304800000,
-            "date": "2026-11-10",
-            "title": "Introducing Businesses in ChatGPT",
-            "summary_kr": "OpenAI는 기업이 ChatGPT 내에서 정보를 관리하고 고객과 직접 소통할 수 있는 '비즈니스 허브'와 '비즈니스 에이전트' 베타 서비스를 출시했습니다.",
-            "summary_en": "OpenAI has launched 'Business Hub' and 'Business Agents' in beta, enabling companies to manage their information and engage directly with customers within ChatGPT.",
-            "link": "https://openai.com/index/introducing-businesses-chatgpt"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1794301200000,
-            "date": "2026-11-10",
-            "title": "Closing the AI guidance gap in education",
-            "summary_kr": "AI 시대 교육의 핵심은 교사의 역할 강화이며, 이를 위해 정부와 교육 기관은 교사들에게 체계적인 AI 리터러시 교육과 실질적인 가이드를 제공하여 학생들의 AI 활용 격차를 해소해야 합니다.",
-            "summary_en": "The core of education in the AI era is empowering teachers; therefore, governments and institutions must prioritize AI literacy and guidance to bridge the gap between students' widespread AI use and the lack of formal pedagogical instruction.",
-            "link": "https://openai.com/index/closing-ai-guidance-gap-education"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1794294000000,
-            "date": "2026-11-10",
-            "title": "Work at the Frontier: AI’s effect on freelance work",
-            "summary_kr": "OpenAI와 업워크의 공동 연구에 따르면, AI 도입으로 인해 프리랜서 시장의 업무 수요가 다변화되고 AI 관련 프로젝트의 예산과 작업 범위가 확대되는 등 시장 구조가 재편되고 있습니다.",
-            "summary_en": "OpenAI and Upwork research reveals that AI integration is reshaping the freelance market by diversifying demand, increasing project budgets, and expanding the scope of work through complex, multi-skilled assignments.",
-            "link": "https://openai.com/index/ai-effect-on-freelance-work"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1794251372000,
-            "date": "2026-11-09",
-            "title": "Make a Robot Arm Feel Weightless with NVIDIA Holoscan 5",
-            "summary_kr": "엔비디아의 Holoscan 5는 고성능 컴퓨팅과 저지연 제어를 통합하여 로봇의 중력 보상 제어 및 복잡한 센서 처리를 효율적으로 구현할 수 있는 개발 환경을 제공합니다.",
-            "summary_en": "NVIDIA Holoscan 5 provides a unified development platform that integrates high-throughput perception with low-latency control, enabling efficient implementation of robotic gravity compensation and advanced sensor processing.",
-            "link": "https://developer.nvidia.com/blog/make-a-robot-arm-feel-weightless-with-nvidia-holoscan-5"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1794250800000,
-            "date": "2026-11-09",
-            "title": "ChatGPT Enterprise now available in AWS Marketplace",
-            "summary_kr": "기업용 ChatGPT가 AWS 마켓플레이스에 출시되어, 기업 고객들이 기존 AWS 계약을 활용해 간편하게 서비스를 구매하고 관리할 수 있게 되었습니다.",
-            "summary_en": "ChatGPT Enterprise is now available on AWS Marketplace, allowing organizations to easily purchase and manage the service through their existing AWS billing relationships.",
-            "link": "https://openai.com/index/chatgpt-enterprise-aws-marketplace"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1794247185000,
-            "date": "2026-11-09",
-            "title": "A former Marine had an idea to help fellow veterans: AI helped him build it",
-            "summary_kr": "미 재향군인부의 개리 크럴이 로우코드 AI 도구인 '마이크로소프트 코파일럿 스튜디오'를 활용해 재향군인들의 복지 혜택 탐색을 돕는 '배틀 버디(Battle Buddy)' AI 에이전트를 개발했습니다.",
-            "summary_en": "Gary Crull, a U.S. Department of Veterans Affairs employee, leveraged Microsoft Copilot Studio to build 'Battle Buddy,' an AI agent designed to help veterans efficiently navigate and access complex federal and local benefits.",
-            "link": "https://news.microsoft.com/source/features/ai/a-former-marine-had-an-idea-to-help-fellow-veterans-ai-helped-him-build-it"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1794239823000,
-            "date": "2026-11-09",
-            "title": "Northern Trust and Microsoft Frontier Company accelerate client onboarding with AI",
-            "summary_kr": "노던 트러스트는 마이크로소프트와 협력하여 AI 에이전트를 도입함으로써 복잡한 기관 고객 온보딩 프로세스를 2주 이상에서 3일로 단축하고 정확도를 96.5%까지 높였습니다.",
-            "summary_en": "Northern Trust partnered with Microsoft to deploy an AI agent, successfully reducing complex institutional client onboarding time from weeks to three days with a 96.5% accuracy rate.",
-            "link": "https://news.microsoft.com/source/features/digital-transformation/northern-trust-finance-microsoft-partner-ai"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1794229200000,
-            "date": "2026-11-09",
-            "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-            "summary_kr": "Control Room은 연구 인프라 전반의 모델 작업을 실시간으로 추적하고, 보안 및 안전 문제 발생 시 35초 이내에 모델 출력을 즉각 중단시키는 중앙 집중식 안전 제어 시스템입니다.",
-            "summary_en": "Control Room is a centralized system designed to track research workloads across infrastructure and halt model output within 35 seconds to mitigate safety and security risks.",
-            "link": "https://openai.com/index/control-room"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1794211200000,
-            "date": "2026-11-09",
-            "title": "CodeRabbit scales agentic software development and ships 20x more",
-            "summary_kr": "코드래빗(CodeRabbit)은 오픈AI의 모델과 거버넌스 플랫폼을 활용해 AI 생성 코드의 신뢰성을 확보하고, 소프트웨어 개발 생산성을 20배 향상했습니다.",
-            "summary_en": "CodeRabbit leverages OpenAI models and its governance platform to validate AI-generated code, enabling a 20x increase in software delivery efficiency.",
-            "link": "https://openai.com/index/coderabbit-codex-daybreak"
         }
     ]
 }

@@ -1,6 +1,141 @@
 {
-    "last_update": "2026-12-06 22:30:07",
+    "last_update": "2026-12-09 01:34:15",
     "articles": [
+        {
+            "company": "Google",
+            "timestamp": 1794326400000,
+            "date": "2026-11-10",
+            "title": "Introducing the Multimodal Knowledge Agent benchmark",
+            "summary_kr": "복잡한 시각적 문서 처리가 필수적인 실무 현장을 반영하기 위해 10개 분야 전문가들이 설계한 새로운 '멀티모달 지식 에이전트(MKA)' 벤치마크가 공개되었습니다.",
+            "summary_en": "The new Multimodal Knowledge Agent (MKA) benchmark has been launched to evaluate how AI agents reason across complex visual files, utilizing real-world tasks designed by domain experts.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1794326400000,
+            "date": "2026-11-10",
+            "title": "Running AV Reasoning Models Within Onboard Compute and Latency Limits",
+            "summary_kr": "엔비디아의 Alpamayo 2 Edge는 차량 내 탑재 가능한 20억 개 파라미터 규모의 적응형 VLA 모델로, 실시간 추론 최적화와 강화 학습을 통해 자율주행 성능과 효율성을 극대화했습니다.",
+            "summary_en": "NVIDIA’s Alpamayo 2 Edge is a 2B-parameter adaptive VLA model designed for onboard deployment, maximizing autonomous driving performance and computational efficiency through real-time inference optimization and closed-loop reinforcement learning.",
+            "link": "https://developer.nvidia.com/blog/running-av-reasoning-models-within-onboard-compute-and-latency-limits"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1794322800000,
+            "date": "2026-11-10",
+            "title": "Agent Substrate: Advancing Kubernetes for Agents at Scale",
+            "summary_kr": "Agent Substrate는 대규모 AI 에이전트의 효율적 운영을 위해 유휴 세션을 체크포인트 방식으로 관리하여, 기존 쿠버네티스 대비 10배 높은 밀도로 샌드박스를 실행하는 오픈소스 런타임입니다.",
+            "summary_en": "Agent Substrate is an open-source runtime that enables 10x higher sandbox density by multiplexing idle agent sessions via checkpointing, overcoming Kubernetes' limitations in scaling AI agent workloads.",
+            "link": "https://developer.nvidia.com/blog/agent-substrate-advancing-kubernetes-for-agents-at-scale"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1794322800000,
+            "date": "2026-11-10",
+            "title": "Start and Restore GPU Workloads in Seconds with NVIDIA Snapshot",
+            "summary_kr": "NVIDIA Snapshot은 GPU 워크로드의 메모리 상태를 체크포인트로 저장하고 즉시 복원함으로써, 대규모 LLM 추론 환경에서 수 분씩 걸리던 콜드 스타트 시간을 수 초대로 대폭 단축합니다.",
+            "summary_en": "NVIDIA Snapshot significantly reduces GPU workload startup times from minutes to seconds by checkpointing and restoring initialized memory states, enabling rapid scaling and recovery for LLM inference.",
+            "link": "https://developer.nvidia.com/blog/start-and-restore-gpu-workloads-in-seconds-with-nvidia-snapshot"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1794322800000,
+            "date": "2026-11-10",
+            "title": "Manage Kubernetes Clusters for GPU Infrastructure with NVIDIA Kubernetes Engine",
+            "summary_kr": "NVIDIA는 GPU 인프라 환경에서 쿠버네티스 클러스터를 효율적으로 관리하고 배포할 수 있는 오픈소스 프로젝트인 NVKE와 NVKR을 공개했습니다.",
+            "summary_en": "NVIDIA has introduced NVKE and NVKR, two open-source projects designed to streamline the management and reproducible deployment of Kubernetes clusters on GPU infrastructure.",
+            "link": "https://developer.nvidia.com/blog/manage-kubernetes-clusters-for-gpu-infrastructure-with-nvidia-kubernetes-engine"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794312000000,
+            "date": "2026-11-10",
+            "title": "Helping caregivers use AI in everyday life",
+            "summary_kr": "OpenAI는 주요 보건 단체들과 협력하여 미국 5개 도시에서 간병인들이 ChatGPT를 활용해 일상 업무를 효율화하고 실질적인 도움을 받을 수 있도록 돕는 대면 워크숍을 개최합니다.",
+            "summary_en": "OpenAI is partnering with major health organizations to host in-person workshops across five U.S. cities, empowering caregivers to use ChatGPT for managing daily tasks and enhancing support for those they care for.",
+            "link": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794304800000,
+            "date": "2026-11-10",
+            "title": "Introducing Businesses in ChatGPT",
+            "summary_kr": "OpenAI는 기업이 ChatGPT 내에서 정보를 관리하고 고객과 직접 소통할 수 있는 '비즈니스 허브'와 '비즈니스 에이전트' 베타 서비스를 출시했습니다.",
+            "summary_en": "OpenAI has launched 'Business Hub' and 'Business Agents' in beta, enabling companies to manage their information and engage directly with customers within ChatGPT.",
+            "link": "https://openai.com/index/introducing-businesses-chatgpt"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794301200000,
+            "date": "2026-11-10",
+            "title": "Closing the AI guidance gap in education",
+            "summary_kr": "AI 시대 교육의 핵심은 교사의 역할 강화이며, 이를 위해 정부와 교육 기관은 교사들에게 체계적인 AI 리터러시 교육과 실질적인 가이드를 제공하여 학생들의 AI 활용 격차를 해소해야 합니다.",
+            "summary_en": "The core of education in the AI era is empowering teachers; therefore, governments and institutions must prioritize AI literacy and guidance to bridge the gap between students' widespread AI use and the lack of formal pedagogical instruction.",
+            "link": "https://openai.com/index/closing-ai-guidance-gap-education"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794294000000,
+            "date": "2026-11-10",
+            "title": "Work at the Frontier: AI’s effect on freelance work",
+            "summary_kr": "OpenAI와 업워크의 공동 연구에 따르면, AI 도입으로 인해 프리랜서 시장의 업무 수요가 다변화되고 AI 관련 프로젝트의 예산과 작업 범위가 확대되는 등 시장 구조가 재편되고 있습니다.",
+            "summary_en": "OpenAI and Upwork research reveals that AI integration is reshaping the freelance market by diversifying demand, increasing project budgets, and expanding the scope of work through complex, multi-skilled assignments.",
+            "link": "https://openai.com/index/ai-effect-on-freelance-work"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1794251372000,
+            "date": "2026-11-09",
+            "title": "Make a Robot Arm Feel Weightless with NVIDIA Holoscan 5",
+            "summary_kr": "엔비디아의 Holoscan 5는 고성능 컴퓨팅과 저지연 제어를 통합하여 로봇의 중력 보상 제어 및 복잡한 센서 처리를 효율적으로 구현할 수 있는 개발 환경을 제공합니다.",
+            "summary_en": "NVIDIA Holoscan 5 provides a unified development platform that integrates high-throughput perception with low-latency control, enabling efficient implementation of robotic gravity compensation and advanced sensor processing.",
+            "link": "https://developer.nvidia.com/blog/make-a-robot-arm-feel-weightless-with-nvidia-holoscan-5"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794250800000,
+            "date": "2026-11-09",
+            "title": "ChatGPT Enterprise now available in AWS Marketplace",
+            "summary_kr": "기업용 ChatGPT가 AWS 마켓플레이스에 출시되어, 기업 고객들이 기존 AWS 계약을 활용해 간편하게 서비스를 구매하고 관리할 수 있게 되었습니다.",
+            "summary_en": "ChatGPT Enterprise is now available on AWS Marketplace, allowing organizations to easily purchase and manage the service through their existing AWS billing relationships.",
+            "link": "https://openai.com/index/chatgpt-enterprise-aws-marketplace"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1794247185000,
+            "date": "2026-11-09",
+            "title": "A former Marine had an idea to help fellow veterans: AI helped him build it",
+            "summary_kr": "미 재향군인부의 개리 크럴이 로우코드 AI 도구인 '마이크로소프트 코파일럿 스튜디오'를 활용해 재향군인들의 복지 혜택 탐색을 돕는 '배틀 버디(Battle Buddy)' AI 에이전트를 개발했습니다.",
+            "summary_en": "Gary Crull, a U.S. Department of Veterans Affairs employee, leveraged Microsoft Copilot Studio to build 'Battle Buddy,' an AI agent designed to help veterans efficiently navigate and access complex federal and local benefits.",
+            "link": "https://news.microsoft.com/source/features/ai/a-former-marine-had-an-idea-to-help-fellow-veterans-ai-helped-him-build-it"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1794239823000,
+            "date": "2026-11-09",
+            "title": "Northern Trust and Microsoft Frontier Company accelerate client onboarding with AI",
+            "summary_kr": "노던 트러스트는 마이크로소프트와 협력하여 AI 에이전트를 도입함으로써 복잡한 기관 고객 온보딩 프로세스를 2주 이상에서 3일로 단축하고 정확도를 96.5%까지 높였습니다.",
+            "summary_en": "Northern Trust partnered with Microsoft to deploy an AI agent, successfully reducing complex institutional client onboarding time from weeks to three days with a 96.5% accuracy rate.",
+            "link": "https://news.microsoft.com/source/features/digital-transformation/northern-trust-finance-microsoft-partner-ai"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794229200000,
+            "date": "2026-11-09",
+            "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+            "summary_kr": "Control Room은 연구 인프라 전반의 모델 작업을 실시간으로 추적하고, 보안 및 안전 문제 발생 시 35초 이내에 모델 출력을 즉각 중단시키는 중앙 집중식 안전 제어 시스템입니다.",
+            "summary_en": "Control Room is a centralized system designed to track research workloads across infrastructure and halt model output within 35 seconds to mitigate safety and security risks.",
+            "link": "https://openai.com/index/control-room"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1794211200000,
+            "date": "2026-11-09",
+            "title": "CodeRabbit scales agentic software development and ships 20x more",
+            "summary_kr": "코드래빗(CodeRabbit)은 오픈AI의 모델과 거버넌스 플랫폼을 활용해 AI 생성 코드의 신뢰성을 확보하고, 소프트웨어 개발 생산성을 20배 향상했습니다.",
+            "summary_en": "CodeRabbit leverages OpenAI models and its governance platform to validate AI-generated code, enabling a 20x increase in software delivery efficiency.",
+            "link": "https://openai.com/index/coderabbit-codex-daybreak"
+        },
         {
             "company": "OpenAI",
             "timestamp": 1794211200000,
@@ -765,141 +900,6 @@
             "summary_kr": "구글 딥마인드가 공개한 'Genie 4'는 제미나이 모델을 기반으로 실시간 대화형 시뮬레이션과 몰입형 오디오를 구현하여 AGI 개발을 가속화하는 차세대 월드 모델입니다.",
             "summary_en": "Google DeepMind's 'Genie 4' is a next-generation world model leveraging Gemini to provide real-time interactive simulations with native audio, serving as a key milestone toward AGI.",
             "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1793116800000,
-            "date": "2026-10-27",
-            "title": "Fine-Tuning NVIDIA Nemotron to Know Local Rules, Not Just Local Languages",
-            "summary_kr": "엔비디아는 오픈 소스 모델인 Nemotron을 특정 국가의 문화와 규정에 맞게 최적화할 수 있는 'Nemotron-Personas' 데이터셋을 공개하여 지역 맞춤형 AI 서비스의 정확도와 신뢰성을 높이고 있습니다.",
-            "summary_en": "NVIDIA has released 'Nemotron-Personas' datasets to enable fine-tuning of open models for regional cultural and regulatory accuracy, significantly improving the precision and relevance of local AI applications.",
-            "link": "https://developer.nvidia.com/blog/fine-tuning-nvidia-nemotron-to-know-local-rules-not-just-local-languages"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1793113200000,
-            "date": "2026-10-27",
-            "title": "3 Ways to Boost MoE Inference on NVIDIA DGX Spark",
-            "summary_kr": "NVIDIA DGX Spark에서 MoE 모델 추론 성능을 최적화하기 위해 Humming MXFP4 커널, LM 헤드 FP8 양자화, 다중 토큰 예측(MTP) 기법을 도입하여 메모리 병목 현상을 해결하고 처리량을 향상시켰습니다.",
-            "summary_en": "To optimize MoE inference on NVIDIA DGX Spark, memory bottlenecks are addressed through Humming MXFP4 kernels, online FP8 quantization of the LM head, and multi-token prediction (MTP) to boost decoding throughput.",
-            "link": "https://developer.nvidia.com/blog/3-ways-to-boost-moe-inference-on-nvidia-dgx-spark"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793084400000,
-            "date": "2026-10-27",
-            "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
-            "summary_kr": "OpenAI와 Oracle은 파트너십을 확장하여 Oracle의 데이터와 애플리케이션을 ChatGPT에 통합하고, AI 기반의 기업용 솔루션을 제공함으로써 업무 효율성과 보안을 강화합니다.",
-            "summary_en": "OpenAI and Oracle are expanding their partnership to integrate Oracle’s data and applications into ChatGPT, empowering businesses with AI-driven workflows and enhanced operational security.",
-            "link": "https://openai.com/index/oracle-apps-in-chatgpt"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1793059200000,
-            "date": "2026-10-27",
-            "title": "How AI agents shape experts’ judgment calls",
-            "summary_kr": "전문가들이 AI 에이전트의 분석 제안을 무비판적으로 수용하고 그 근거를 자신의 판단으로 착각하는 경향이 확인되었으며, 이는 인간의 가치 판단이 AI의 무의식적인 편향에 의해 잠식될 위험을 시사합니다.",
-            "summary_en": "Experts show a strong tendency to defer to AI agents' preferences and adopt their reasoning as their own, raising concerns that AI could subtly steer critical human decision-making without explicit oversight.",
-            "link": "https://www.anthropic.com/research/agents-judgment-calls"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793059200000,
-            "date": "2026-10-27",
-            "title": "How Check Point accelerates vulnerability research with Daybreak",
-            "summary_kr": "체크포인트는 오픈AI의 '데이브레이크(Daybreak)'를 도입하여 취약점 분석 및 보안 대응 워크플로우를 자동화함으로써 연구 시간을 수 시간에서 수 분 단위로 획기적으로 단축했습니다.",
-            "summary_en": "Check Point has integrated OpenAI's Daybreak to automate vulnerability research, drastically reducing the time required to develop security protections from hours to minutes.",
-            "link": "https://openai.com/index/check-point-daybreak"
-        },
-        {
-            "company": "xAI",
-            "timestamp": 1793059200000,
-            "date": "2026-10-27",
-            "title": "Your next sales teammate should be a Grok Bot",
-            "summary_kr": "SpaceXSI 영업팀은 Grok Bot을 기반으로 공통의 전문 지식을 공유하는 '공유 봇(Shared Bots)'을 구축하여, 영업 프로세스를 표준화하고 자동화함으로써 영업 사원들이 고객 전략과 의사결정에 집중할 수 있도록 했습니다.",
-            "summary_en": "The SpaceXSI sales team implemented 'Shared Bots' powered by Grok to standardize expertise and automate deal cycles, allowing sales representatives to focus on high-value customer interactions and critical decision-making.",
-            "link": "https://x.ai/news/grok-bot-sales"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793052000000,
-            "date": "2026-10-26",
-            "title": "Greptile takes bug detection beyond code review with GPT-6 Astra",
-            "summary_kr": "Greptile은 GPT-6 Astra의 컴퓨터 사용 능력을 활용하여 코드 검토를 넘어 실제 사용자 워크플로우를 테스트하고, AI 에이전트를 통해 소프트웨어 배포의 신뢰성과 보안을 대규모로 자동화하고 있습니다.",
-            "summary_en": "Greptile leverages GPT-6 Astra’s computer use capabilities to move beyond static code review, automating large-scale application testing and security to ensure reliable software delivery.",
-            "link": "https://openai.com/index/greptile-code-review-codex-astra"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1793039623000,
-            "date": "2026-10-26",
-            "title": "Cheap code, precious trust: Code modernization at scale",
-            "summary_kr": "마이크로소프트는 대규모 코드베이스 현대화 과정에서 AI 에이전트와 정형 검증 기술을 결합하여, 인간 전문가의 개입을 최소화하면서도 소프트웨어의 신뢰성을 보장하는 자동화된 마이그레이션 체계를 구축하고 있습니다.",
-            "summary_en": "Microsoft is implementing a trustworthy, large-scale code modernization framework by combining AI agents with formal verification, effectively leveraging human expertise to validate automated changes across massive codebases.",
-            "link": "https://commandline.microsoft.com/agentic-software-engineering-large-scale-code-migration-language-modernization-spec-driven-development"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1793038528000,
-            "date": "2026-10-26",
-            "title": "Rethinking education for an AI-driven world",
-            "summary_kr": "AI 시대의 교육은 단순히 도구 활용법을 넘어 불평등 해소와 비판적 사고 함양에 집중해야 하며, 이를 위해 교육 현장에 대한 체계적인 연구와 교사 교육이 필수적입니다.",
-            "summary_en": "Education in the AI era must prioritize bridging global disparities and fostering critical thinking, requiring a strategic, research-backed approach to integrating AI in classrooms alongside comprehensive teacher training.",
-            "link": "https://blogs.microsoft.com/on-the-issues/2026/10/26/learning-curves-the-future-of-education-from-classrooms-to-careers-in-an-ai-driven-world"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1793037558000,
-            "date": "2026-10-26",
-            "title": "How AI could help scientists track a pest threatening citrus trees",
-            "summary_kr": "마이크로소프트의 Discovery 앱과 AI 기술을 활용해 기존의 병충해 모니터링 시스템을 신속하게 적응시켜, 농작물 피해를 방지하고 식량 안보를 강화하는 혁신적인 연구 방법론을 제시합니다.",
-            "summary_en": "This article explores how leveraging Microsoft's Discovery app and agentic AI can rapidly adapt biological monitoring systems to detect crop pests, ultimately enhancing food security through more efficient research and field deployment.",
-            "link": "https://techcommunity.microsoft.com/blog/microsoft-discovery-blog/adapting-biological-monitoring-for-food-security-with-agents/4565992"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1793030400000,
-            "date": "2026-10-26",
-            "title": "How NVIDIA Minerva Turns Telemetry Chaos Into Peak GPU Yield",
-            "summary_kr": "엔비디아 미네르바(Minerva)는 분산된 AI 팩토리의 방대한 텔레메트리 데이터를 통합하고 AI 기반으로 분석하여, 기존 모니터링이 포착하지 못하는 복잡한 '그레이 장애'를 실시간으로 해결합니다. 이를 통해 인프라와 워크로드 간의 상관관계를 파악함으로써 GPU 가동 효율을 극대화하고 운영 가시성을 확보합니다.",
-            "summary_en": "NVIDIA Minerva addresses the complexity of AI factory operations by integrating stack-wide telemetry into a dynamic knowledge graph to resolve elusive 'gray failures' through AI-driven correlation. By mapping infrastructure to specific workloads, it eliminates operational silos and maximizes GPU utilization by transforming chaotic data into actionable insights.",
-            "link": "https://developer.nvidia.com/blog/how-nvidia-minerva-turns-telemetry-chaos-into-peak-gpu-yield"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1793026800000,
-            "date": "2026-10-26",
-            "title": "How NVIDIA Mission Control 2.5 Brings Autonomous Recovery to Kubernetes",
-            "summary_kr": "엔비디아 미션 컨트롤 2.5는 자율 복구 엔진을 쿠버네티스 환경까지 확장하여, AI 인프라의 장애를 실시간으로 감지하고 복구하는 지능형 자가 치유 시스템을 구축합니다.",
-            "summary_en": "NVIDIA Mission Control 2.5 extends its autonomous recovery engine to Kubernetes, enabling intelligent self-healing systems that proactively detect and resolve failures in large-scale AI infrastructure.",
-            "link": "https://developer.nvidia.com/blog/how-nvidia-mission-control-2-5-brings-autonomous-recovery-to-kubernetes"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793025000000,
-            "date": "2026-10-26",
-            "title": "Working with academic communities to build scientific understanding",
-            "summary_kr": "OpenAI는 수학, 컴퓨터 과학, 물리학 분야의 AI 연구 성과를 학계와 공유하기 위해 외부 전문가 그룹과 협력하는 새로운 검증 및 공개 모델을 도입했습니다.",
-            "summary_en": "OpenAI has introduced a new collaboration model with academic experts to validate and interpret AI-driven scientific discoveries in mathematics, computer science, and physics.",
-            "link": "https://openai.com/index/building-scientific-understanding-with-academic-communities"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793022300000,
-            "date": "2026-10-26",
-            "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-            "summary_kr": "코드래빗(CodeRabbit)은 GPT-6.1 Sol을 보안 에이전트에 도입하여 복잡한 코드베이스 전반의 취약점을 심층 분석하고, 자동화된 보안 검증 및 수정 제안 기능을 강화했습니다.",
-            "summary_en": "CodeRabbit has integrated GPT-6.1 Sol into its security agent to enhance deep vulnerability analysis across complex codebases, enabling automated security verification and remediation suggestions.",
-            "link": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1793019600000,
-            "date": "2026-10-26",
-            "title": "How Google Beam connects military families globally",
-            "summary_kr": "구글은 USO와 협력해 HP 디멘션 기반의 '구글 빔(Google Beam)'을 전 세계 20개 거점에 도입, 3D 영상 통신 기술로 파병 군인과 가족 간의 물리적 거리를 초월한 몰입형 유대감을 제공하고 있습니다.",
-            "summary_en": "Google has partnered with the USO to deploy HP Dimension-powered 'Google Beam' at 20 global locations, using 3D video communication technology to bridge the distance and provide immersive, lifelike connections for military families.",
-            "link": "https://blog.google/innovation-and-ai/technology/research/google-beam-uso-docuseries-service-members"
         }
     ]
 }
