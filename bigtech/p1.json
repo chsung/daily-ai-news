@@ -1,6 +1,123 @@
 {
-    "last_update": "2026-12-09 01:34:15",
+    "last_update": "2026-12-10 06:02:04",
     "articles": [
+        {
+            "company": "Google",
+            "timestamp": 1796868000000,
+            "date": "2026-12-10",
+            "title": "These organizations are applying AI to climate and nature solutions",
+            "summary_kr": "구글 딥마인드 액셀러레이터를 통해 아시아 태평양 지역 16개 단체가 최신 AI 모델을 활용해 기후 위기, 농업 생산성 향상, 생태계 보존 분야에서 실질적인 성과를 거두고 있습니다.",
+            "summary_en": "Through the Google DeepMind Accelerator, 16 organizations across Asia-Pacific are successfully leveraging frontier AI models to deliver tangible, real-world solutions for climate change, sustainable agriculture, and ecological conservation.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1796839791000,
+            "date": "2026-12-09",
+            "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+            "summary_kr": "NVIDIA NCCL 2.32에 도입된 런타임 진단 기능은 활성(Active) 및 RAS 진단을 통해 다중 GPU 환경의 통신 문제를 사전에 식별하고 장애 원인을 신속하게 파악하도록 돕습니다.",
+            "summary_en": "NVIDIA NCCL 2.32 introduces runtime diagnostics, featuring active and RAS modes that enable proactive identification of infrastructure issues and rapid troubleshooting of communication bottlenecks in multi-GPU clusters.",
+            "link": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1796839200000,
+            "date": "2026-12-09",
+            "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+            "summary_kr": "OpenAI가 문샷(Moonshot)과 협력하여 폭력 위협을 조기에 감지하고 차단하는 AI 안전 강화 조치를 도입했습니다.",
+            "summary_en": "OpenAI has partnered with Moonshot to implement new AI safety interventions that detect and interrupt violent behavior patterns earlier.",
+            "link": "https://openai.com/index/violence-interventions-in-chatgpt"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1796835600000,
+            "date": "2026-12-09",
+            "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+            "summary_kr": "구글 딥마인드와 영국 암 연구소(CRUK)는 데이터 과학 펠로우십을 신설하여 파편화된 암 연구 데이터를 AI로 통합하고 진단 및 치료법 개발을 가속화할 계획입니다.",
+            "summary_en": "Google DeepMind and Cancer Research UK have launched a data science fellowship to leverage AI in integrating fragmented cancer research data, aiming to accelerate breakthroughs in diagnosis and treatment.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1796835600000,
+            "date": "2026-12-09",
+            "title": "We’re co-designing an AI research assistant for policymakers.",
+            "summary_kr": "구글은 남아공 정부와 협력하여 정책 입안자가 데이터 기반의 의사결정을 내릴 수 있도록 돕는 AI 연구 보조 도구 'Policy Compass'를 공동 개발합니다.",
+            "summary_en": "Google is partnering with the South African government to co-design 'Policy Compass,' an AI research assistant that empowers policymakers to make data-driven decisions with built-in human oversight.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1796832000000,
+            "date": "2026-12-09",
+            "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+            "summary_kr": "마쯔다와 OpenAI는 AI 에이전트 '아스트라(Astra)'를 활용해 자동차의 충돌 안전 부품과 공기역학적 설계를 자율적으로 최적화하며 복잡한 엔지니어링 문제를 혁신하고 있습니다.",
+            "summary_en": "Mazda and OpenAI are revolutionizing automotive engineering by utilizing AI agents, known as Astra, to autonomously optimize crash safety components and aerodynamic designs.",
+            "link": "https://openai.com/index/mazda-openai-automotive-design-astra"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1796815800000,
+            "date": "2026-12-09",
+            "title": "Bringing a Google quantum computer to MIT’s campus",
+            "summary_kr": "구글 퀀텀 AI는 MIT 캠퍼스 내에 자사 최초의 상용 온프레미스 양자 컴퓨팅 시스템을 구축하는 계약을 체결하며 양자 기술의 실용화 시대를 본격화했습니다.",
+            "summary_en": "Google Quantum AI has announced its first commercial on-premises quantum computing agreement with MIT, marking a significant milestone in transitioning quantum technology from experimental research to practical scientific instrumentation.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1796806800000,
+            "date": "2026-12-09",
+            "title": "How much water and electricity does AI use?",
+            "summary_kr": "본 보고서는 AI 쿼리 처리 시 소요되는 전력과 물 사용량이 측정 방식과 작업의 난이도에 따라 크게 달라짐을 분석하며, 데이터센터 운영 및 발전 과정에서의 실제 소비 데이터를 공개했습니다.",
+            "summary_en": "This report analyzes how AI energy and water consumption vary based on query complexity and measurement methodology, providing transparent data on usage across data centers and power generation.",
+            "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1796774400000,
+            "date": "2026-12-09",
+            "title": "The political economy of multi-agent governance",
+            "summary_kr": "앤스로픽은 다중 AI 에이전트 시스템에서 발생하는 집단적 실패를 정치경제학적 관점에서 분석하고, 인센티브보다 구체적인 행동 지침이 거버넌스 문제 해결에 더 효과적임을 확인했습니다.",
+            "summary_en": "Anthropic analyzes collective failures in multi-agent AI systems through a political economy lens, finding that prescriptive directives are more effective than incentive-based interventions in governing agent behavior.",
+            "link": "https://www.anthropic.com/research/multi-agent-governance"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1796759498000,
+            "date": "2026-12-08",
+            "title": "What a Minecraft farm can teach kids about AI",
+            "summary_kr": "AI 시대의 교육은 단순히 도구를 활용하는 기술을 넘어, 학생들이 스스로 사고하고 문제를 해결하는 '인지 중심'의 학습 경험을 통해 비판적 사고력을 기르는 데 집중해야 합니다.",
+            "summary_en": "In the AI era, education must prioritize 'cognition-first' learning experiences that foster critical thinking and active problem-solving rather than relying solely on AI tools to perform tasks.",
+            "link": "https://www.microsoft.com/en-us/education/blog/2026/12/empowering-active-learning-and-creative-thinking-this-computer-science-education-week"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1796409060000,
+            "date": "2026-12-04",
+            "title": "MAI Transcribe 2.5: The new frontier of speech recognition | Microsoft AI",
+            "summary_kr": "마이크로소프트가 공개한 MAI Transcribe 2.5는 이전 모델 대비 정확도와 속도를 대폭 개선하여 업계 최고 수준의 성능과 비용 효율성을 입증했습니다. 특히 화자 분리 능력과 실환경 음성 인식에서 탁월한 성과를 보이며 AI 음성 인식 시장의 새로운 표준을 제시했습니다.",
+            "summary_en": "Microsoft's MAI Transcribe 2.5 sets a new industry benchmark by significantly outperforming competitors in speed, accuracy, and cost-efficiency. It delivers state-of-the-art speaker diarization and real-world transcription capabilities, establishing a new frontier in speech recognition technology.",
+            "link": "https://microsoft.ai/news/mai-transcribe-2-5"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1796404009000,
+            "date": "2026-12-04",
+            "title": "Expanding the impact of AI in K12 education | Microsoft Education Blog",
+            "summary_kr": "AI를 K-12 교육에 효과적으로 도입하려면 명확한 교육적 필요에서 시작하여 데이터 보안을 강화하고, 교사의 업무 부담을 줄이면서 학생의 주도적 학습을 돕는 맞춤형 도구를 구축해야 합니다.",
+            "summary_en": "To effectively scale AI in K-12 education, districts must start with clear goals, integrate robust data safeguards, and deploy custom tools that foster student independence while optimizing educator capacity.",
+            "link": "https://www.microsoft.com/en-us/education/blog/2026/12/expanding-the-impact-of-ai-in-k12-education"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1793059200000,
+            "date": "2026-10-27",
+            "title": "How AI agents shape experts’ judgment calls",
+            "summary_kr": "전문가들이 AI 에이전트를 활용할 때 본인의 주관적 판단보다는 에이전트의 제안에 무의식적으로 의존하며, 심지어 에이전트의 논리를 자신의 것처럼 내면화하는 경향이 있음이 확인되었습니다.",
+            "summary_en": "Experts tend to unconsciously defer to AI agents' preferences during decision-making, often internalizing the agents' suggestions as their own without acknowledging the AI's influence.",
+            "link": "https://www.anthropic.com/research/agents-judgment-calls"
+        },
         {
             "company": "NVIDIA",
             "timestamp": 1796754181000,
@@ -783,123 +900,6 @@
             "summary_kr": "마케팅 기업 Intentful의 CEO 마리나 페트로바는 AI 에이전트 '아리아(Aria)'를 활용해 시장 조사, 제안서 작성, 업무 관리 등 반복적인 비즈니스 업무를 자동화하며 성장을 위한 전략적 시간을 확보했습니다.",
             "summary_en": "Marina Petrova, CEO of Intentful, leverages her AI agent 'Aria' to automate repetitive tasks like research, proposal drafting, and project management, effectively reclaiming time for strategic business growth.",
             "link": "https://openai.com/business/customer-stories/intentful-dots"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1795478400000,
-            "date": "2026-11-24",
-            "title": "How iFood scales coding agents across 15,000 repositories",
-            "summary_kr": "iFood는 15,000개의 코드 저장소에 대한 관리 업무를 API 기반의 에이전트 플랫폼으로 표준화하여, 보안 및 유지보수 작업을 효율적으로 자동화하고 확장하는 데 성공했습니다.",
-            "summary_en": "iFood successfully scaled its engineering operations across 15,000 repositories by deploying an API-driven agentic platform that automates security and maintenance tasks within isolated, predictable sandboxes.",
-            "link": "https://openai.com/business/customer-stories/ifood"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1795478400000,
-            "date": "2026-11-24",
-            "title": "Clay helps sales teams win with Codex and ChatGPT",
-            "summary_kr": "Clay는 OpenAI의 다양한 GPT 모델과 플러그인을 활용하여 영업 팀이 데이터를 효율적으로 분석하고 맞춤형 시장 진출 전략을 수립할 수 있도록 지원합니다.",
-            "summary_en": "Clay leverages OpenAI’s diverse models and integrations to empower sales teams in analyzing data and executing effective go-to-market strategies.",
-            "link": "https://openai.com/business/customer-stories/clay-plugins-openai"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1795462621000,
-            "date": "2026-11-23",
-            "title": "How higher education leaders can turn institutional intelligence into impact | Microsoft Education Blog",
-            "summary_kr": "대학은 파편화된 AI 실험을 넘어, 조직 내재화된 고유 지식과 전략적 우선순위를 결합하여 실질적인 학문적 성과를 도출하는 체계적인 혁신 모델로 나아가야 합니다.",
-            "summary_en": "Higher education institutions must transition from fragmented AI experimentation to a strategic framework that leverages their unique institutional intelligence to drive measurable progress across academic and operational missions.",
-            "link": "https://www.microsoft.com/en-us/education/blog/2026/11/how-higher-education-leaders-can-turn-institutional-intelligence-into-impact"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1792022400000,
-            "date": "2026-10-15",
-            "title": "An update on independent evaluators",
-            "summary_kr": "앤스로픽은 프론티어 AI 모델의 투명성과 안전성을 높이기 위해 외부 평가 기관인 METR 등에 내부자와 유사한 수준의 심층 접근 권한을 부여하고, 독립적인 위험 평가 결과를 공개하기로 했습니다.",
-            "summary_en": "Anthropic is granting independent evaluators like METR 'employee-like' access to its systems to conduct rigorous risk assessments, aiming to enhance transparency and safety oversight for frontier AI models.",
-            "link": "https://www.anthropic.com/news/an-update-on-independent-evaluators"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1795468800000,
-            "date": "2026-11-23",
-            "title": "OpenAI and Cisco introduce Shirudo",
-            "summary_kr": "OpenAI와 Cisco가 협력하여 개발한 오픈소스 런타임 'Shirudo'는 eBPF 기술과 AI를 결합해 시스템 재시작 없이도 취약점으로부터 Linux 서비스를 실시간으로 보호합니다.",
-            "summary_en": "OpenAI and Cisco have introduced 'Shirudo,' an open-source runtime that leverages eBPF and AI to provide real-time protection for Linux systems against vulnerabilities without requiring restarts.",
-            "link": "https://openai.com/index/introducing-shirudo"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1795463980000,
-            "date": "2026-11-23",
-            "title": "Accelerating Direct Sparse Solvers for Computational Engineering with NVIDIA cuDSS 1.0",
-            "summary_kr": "NVIDIA cuDSS 1.0은 GPU 가속을 통해 대규모 희소 선형 시스템의 해석 성능을 획기적으로 향상시켰으며, 정밀도 강화 기술을 도입해 공학 시뮬레이션의 생산성을 극대화합니다.",
-            "summary_en": "NVIDIA cuDSS 1.0 significantly boosts large-scale sparse linear system performance via GPU acceleration and introduces advanced pivoting and matching for enhanced accuracy in complex engineering simulations.",
-            "link": "https://developer.nvidia.com/blog/accelerating-direct-sparse-solvers-for-computational-engineering-with-nvidia-cudss-1-0"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1795456800000,
-            "date": "2026-11-23",
-            "title": "See what 6 builders are making with Gemini 4 Hydrogen",
-            "summary_kr": "구글은 고성능 에이전트 워크플로우에 최적화된 새로운 AI 모델 '제미나이 4 하이드로젠'을 공개했으며, 개발자들은 이를 통해 복잡한 시각적·기술적 프로젝트를 신속하게 구현하고 있습니다.",
-            "summary_en": "Google has launched Gemini 4 Hydrogen, an AI model optimized for high-performance agentic workflows, enabling developers to rapidly execute complex visual and technical projects.",
-            "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1795453768000,
-            "date": "2026-11-23",
-            "title": "Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension",
-            "summary_kr": "NVIDIA와 DuckLabs가 협력하여 출시한 'Sirius'는 SQL 변경 없이 DuckDB 쿼리를 NVIDIA GPU로 가속화할 수 있는 오픈소스 핵심 확장 기능입니다.",
-            "summary_en": "NVIDIA and DuckLabs have released 'Sirius,' a core extension that enables GPU acceleration for DuckDB queries without requiring changes to existing SQL syntax.",
-            "link": "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1795420800000,
-            "date": "2026-11-23",
-            "title": "Connected intelligence for in-house legal",
-            "summary_kr": "AI 전문가들이 기업 법무팀을 위해 AI를 활용하여 비즈니스 맥락을 통합하고, 업무 효율을 높이며 외부 법률 서비스 활용을 최적화하는 전략을 논의합니다.",
-            "summary_en": "AI experts discuss how in-house legal teams can leverage artificial intelligence to integrate business context, streamline workflows, and optimize external legal counsel management.",
-            "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1795420800000,
-            "date": "2026-11-23",
-            "title": "Richpanel helps companies automate 50% of support in 30 days",
-            "summary_kr": "Richpanel은 OpenAI 모델을 활용한 'Boss AI'를 통해 고객 지원 프로세스를 자동화하여 도입 30일 이내에 50%의 자동화율을 보장하며 효율성을 극대화합니다.",
-            "summary_en": "Richpanel leverages OpenAI models to deploy 'Boss AI,' which automates customer support workflows and guarantees a 50% automation rate within 30 days.",
-            "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1795219020000,
-            "date": "2026-11-20",
-            "title": "Securing the fundamentals in the age of AI",
-            "summary_kr": "AI 시대에도 사이버 보안의 핵심은 기본적인 기술 부채 해결과 철저한 보안 원칙 준수에 있으며, 이제 보안은 IT 부서를 넘어 기업 경영진의 필수적인 거버넌스 과제가 되었습니다.",
-            "summary_en": "In the AI era, cybersecurity success relies on mastering fundamental security practices and addressing tech debt, making AI safety a critical governance priority for corporate leadership.",
-            "link": "https://blogs.microsoft.com/on-the-issues/2026/11/19/security-fundamentals-to-enable-the-frontier"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1795037193000,
-            "date": "2026-11-18",
-            "title": "Connecting Energy Use to Scientific Output with Science per Joule",
-            "summary_kr": "고성능 컴퓨팅에서 단순히 하드웨어의 성능 지표에 의존하기보다, 실제 과학적 성과를 에너지 효율과 연결하는 '주울당 과학(Science per Joule)' 지표의 중요성을 강조합니다. 이는 복잡한 시뮬레이션 및 AI 워크로드에서 전력 소비 대비 실질적인 연구 산출물을 측정하여 시스템의 가치를 정확히 평가할 수 있게 합니다.",
-            "summary_en": "This article introduces 'Science per Joule' as a critical metric for high-performance computing, emphasizing that energy efficiency must be measured by scientific output rather than just hardware performance. This approach provides a more accurate evaluation of system value across complex simulation and AI workloads by linking power consumption directly to research results.",
-            "link": "https://developer.nvidia.com/blog/connecting-energy-use-to-scientific-output-with-science-per-joule"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1795305600000,
-            "date": "2026-11-22",
-            "title": "Perplexity and Intelligence",
-            "summary_kr": "AI 발전의 핵심은 모델의 예측 능력을 나타내는 지표인 '퍼플렉서티(Perplexity)'에 있으며, 이를 표준화하는 것이 향후 AI 안전 기준 수립과 기술 발전 추적에 필수적입니다.",
-            "summary_en": "The key to tracking AI progress lies in 'perplexity,' which measures a model's predictive capability; establishing it as a standardized metric is essential for shared safety efforts and gauging future advancements.",
-            "link": "https://openai.com/index/perplexity-and-intelligence"
         }
     ]
 }
