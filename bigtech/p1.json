@@ -1,6 +1,132 @@
 {
-    "last_update": "2026-12-10 06:02:04",
+    "last_update": "2026-12-11 07:59:49",
     "articles": [
+        {
+            "company": "Microsoft",
+            "timestamp": 1796954419000,
+            "date": "2026-12-11",
+            "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026 - Microsoft Research",
+            "summary_kr": "마이크로소프트는 NeurIPS 2026에서 175편의 연구를 발표하며 AI의 추론 능력, 시각적 이해 및 실용적 효율성을 강화해 신뢰할 수 있는 미래 AI 기술을 선도하고 있습니다.",
+            "summary_en": "Microsoft presented 175 research papers at NeurIPS 2026, focusing on advancing AI's reasoning, visual perception, and practical efficiency to build more capable and trustworthy intelligent systems.",
+            "link": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1796922000000,
+            "date": "2026-12-10",
+            "title": "Accurate, robust transcription for real-world audio",
+            "summary_kr": "구글이 실시간 스트리밍에 최적화된 'Gemini Transcribe Live 1'과 대용량 배치 처리를 위한 'Gemini Transcribe 1'을 출시하며 음성 인식 정확도와 현장 대응력을 대폭 강화했습니다.",
+            "summary_en": "Google has launched 'Gemini Transcribe Live 1' for real-time streaming and 'Gemini Transcribe 1' for long-form batch processing, significantly improving transcription accuracy and robustness across diverse, real-world audio environments.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1796922000000,
+            "date": "2026-12-10",
+            "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+            "summary_kr": "엔비디아의 MockOptix 툴킷은 Google Mock을 활용하여 OptiX API 호출을 모의 테스트함으로써, AI 코딩 에이전트를 활용한 리팩토링 및 기능 개발 과정에서 안정성을 높이고 오류를 사전에 검증할 수 있게 합니다.",
+            "summary_en": "NVIDIA’s MockOptix toolkit leverages Google Mock to enable unit testing of OptiX API calls, allowing developers to safely refactor and build features with AI coding agents while catching potential errors early.",
+            "link": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1796922000000,
+            "date": "2026-12-10",
+            "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
+            "summary_kr": "NVIDIA Halos SAFE는 시나리오 생성, VLM 기반의 위험 분석, 데이터 과학적 통계 모델링을 통해 자율주행차의 안전성 검증 효율을 극대화하는 통합 프레임워크입니다.",
+            "summary_en": "NVIDIA Halos SAFE is an integrated framework that accelerates autonomous vehicle safety validation by combining scenario generation, VLM-based behavioral analysis, and statistical data science methods.",
+            "link": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1796914800000,
+            "date": "2026-12-10",
+            "title": "Investing in San Francisco",
+            "summary_kr": "오픈AI는 샌프란시스코의 주택난 해소를 위해 'SF 하우징 촉매 기금'에 최대 1억 달러를 투자하며, 지역 사회 내 주택 건설 가속화 및 주민 대상 디지털 교육 지원을 강화합니다.",
+            "summary_en": "OpenAI is committing up to $100 million to the SF Housing Catalyst Fund to accelerate local housing construction while continuing to support digital skills training and small businesses in San Francisco.",
+            "link": "https://openai.com/index/investing-in-san-francisco-housing"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1796912982000,
+            "date": "2026-12-10",
+            "title": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake - Source EMEA",
+            "summary_kr": "네덜란드 국립 오페라·발레단이 마이크로소프트와 협력해 AI 기반 실시간 음성 해설 기술을 도입함으로써, 시각장애인들이 대사 없는 발레 공연의 서사를 깊이 있게 이해할 수 있도록 접근성을 혁신하고 있습니다.",
+            "summary_en": "Dutch National Opera & Ballet is partnering with Microsoft to introduce AI-powered real-time audio descriptions, enhancing accessibility for visually impaired audiences to better follow the narrative of wordless ballet performances.",
+            "link": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1796911200000,
+            "date": "2026-12-10",
+            "title": "Honoring human rights defenders",
+            "summary_kr": "OpenAI는 세계 인권의 날을 맞아 인권 옹호자들이 AI를 안전하고 효과적으로 활용해 권익 보호 활동을 수행할 수 있도록 전용 기술 자원과 보안 가이드를 제공합니다.",
+            "summary_en": "In observance of Human Rights Day, OpenAI is providing human rights defenders with tailored resources, security guidance, and advanced tools to safely leverage AI in their advocacy and protection efforts.",
+            "link": "https://openai.com/index/honoring-human-rights-defenders"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1796904000000,
+            "date": "2026-12-10",
+            "title": "Additional information for Australian users",
+            "summary_kr": "본 서비스는 호주 개인정보 보호법에 따라 계정 관리, 보안 조치, 서비스 개인화 및 규정 준수를 위해 사용자 데이터를 활용하는 방식에 대한 투명성을 제공합니다.",
+            "summary_en": "To ensure compliance with Australian privacy law, the company provides transparency on how user data is utilized for account management, security enforcement, service personalization, and regulatory adherence.",
+            "link": "https://openai.com/policies/au-privacy-information"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1796889600000,
+            "date": "2026-12-10",
+            "title": "Reconstructing molecular structures with AI",
+            "summary_kr": "GPT-6.2 Astra는 복잡한 극저온 전자현미경(cryo-EM) 데이터를 분석해 분자 구조를 전문가 수준으로 재구성함으로써, 신약 개발의 핵심인 구조 생물학 연구 속도를 획기적으로 높일 것으로 기대됩니다.",
+            "summary_en": "GPT-6.2 Astra demonstrates expert-level proficiency in reconstructing molecular structures from cryo-EM data, significantly accelerating biological research and drug discovery processes.",
+            "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1796860800000,
+            "date": "2026-12-10",
+            "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+            "summary_kr": "최신 모델의 성능 향상과 보안 한계로 인해 정렬 위험은 '낮음' 수준이 유지되나 불확실성이 증가했고, AI 자동화 연구 개발 위험은 '낮음'에서 '불확실' 단계로 상향 조정되었습니다.",
+            "summary_en": "Due to increased model capabilities and persistent security limitations, the risk of misalignment has become less certain, while the risk from automated AI R&D has been downgraded from 'low' to 'uncertain'.",
+            "link": "https://www.anthropic.com/news/risk-report-updates"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1796860800000,
+            "date": "2026-12-10",
+            "title": "Understanding the acceleration in AI capabilities",
+            "summary_kr": "본 연구는 AI가 스스로 차세대 모델을 구축하는 재귀적 자기 개선(RSI)을 통해 AI 발전 속도가 비약적으로 가속화될 가능성이 높으며, 인류가 기술적 특이점의 초입에 진입했을 수 있음을 시사합니다.",
+            "summary_en": "The research suggests that humanity may be approaching a technological singularity as recursive self-improvement enables AI to autonomously accelerate the pace of its own capabilities, potentially leading to a dramatic shift in technological progress.",
+            "link": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1793145600000,
+            "date": "2026-10-28",
+            "title": "AI for Science expands to foundations and research institutions",
+            "summary_kr": "Anthropic은 AI for Science 프로그램을 주요 과학 재단 및 연구 기관으로 확대하여, AI 기술을 통해 복잡한 연구를 가속화하고 오픈 소스 기반의 공공 연구 성과를 창출하도록 지원합니다.",
+            "summary_en": "Anthropic is expanding its 'AI for Science' program by partnering with global research institutions and foundations to accelerate high-impact scientific discoveries through AI and the creation of public research assets.",
+            "link": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1793059200000,
+            "date": "2026-10-27",
+            "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+            "summary_kr": "앤스로픽은 GSA와의 파트너십을 확장하여 미국 전역의 정부 기관에 클로드(Claude) 제품군을 40% 할인된 가격으로 제공하고, 공공 부문의 AI 도입 가속화를 지원합니다.",
+            "summary_en": "Anthropic is expanding its partnership with the GSA to offer U.S. government agencies a 40% discount on Claude products, aiming to accelerate AI adoption and efficiency across the public sector.",
+            "link": "https://www.anthropic.com/news/expanding-partnership-gsa"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1793059200000,
+            "date": "2026-10-27",
+            "title": "Early progress on accelerating drug development with Claude",
+            "summary_kr": "앤스로픽은 신약 개발의 전 과정에 AI를 통합하기 위해 주요 바이오 기업들과 협력하고 자체 연구를 추진하며, 클로드(Claude)의 실질적인 치료제 개발 효용성을 입증하고 있습니다.",
+            "summary_en": "Anthropic is accelerating drug discovery by integrating Claude across the entire development lifecycle through strategic partnerships and internal research, demonstrating the model's potential to deliver tangible medical breakthroughs.",
+            "link": "https://www.anthropic.com/research/early-progress-drug-development"
+        },
         {
             "company": "Google",
             "timestamp": 1796868000000,
@@ -774,132 +900,6 @@
             "summary_kr": "앤스로픽은 회사 성장에 연동하여 지분율이 확대되는 '앤스로픽 공익 펀드'를 설립해, AI가 가져올 경제적 변화와 사회적 문제를 해결하기 위한 지속 가능한 공익 재원을 마련합니다.",
             "summary_en": "Anthropic has launched the Anthropic Public Benefit Fund, a scalable initiative that ties a growing percentage of company equity to public good, ensuring sustainable funding to address the societal impacts of AI.",
             "link": "https://www.anthropic.com/news/public-benefit-fund"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1792108800000,
-            "date": "2026-10-16",
-            "title": "Working at the frontier shapes expectations for the future",
-            "summary_kr": "앤스로픽은 AI 에이전트 도입으로 인한 생산성 향상과 채용 구조 변화를 통해 노동의 미래를 선제적으로 보여주며, 기술 최전선에서 AI를 직접 경험하는 내부자와 일반 대중 간의 미래 전망 격차를 입증했습니다.",
-            "summary_en": "Anthropic’s internal shift toward AI agents demonstrates a transformative model for labor and productivity, revealing that direct exposure to frontier AI leads to significantly more optimistic forecasts about its future impact compared to public expectations.",
-            "link": "https://www.anthropic.com/research/expectations-for-the-future"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1792108800000,
-            "date": "2026-10-16",
-            "title": "How employment is changing at Anthropic",
-            "summary_kr": "앤스로픽은 AI 에이전트의 활용이 급증함에 따라 주니어 기술직 채용을 줄이고 생산성을 비약적으로 높였으며, 인재 채용 시 기술적 전문성보다 자율성과 판단력을 더 중요하게 평가하는 방향으로 변화하고 있습니다.",
-            "summary_en": "As AI agent usage at Anthropic surged, the company reduced junior technical hiring and significantly boosted productivity, shifting its recruitment focus from technical expertise to autonomy and judgment.",
-            "link": "https://www.anthropic.com/research/employment-at-anthropic"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1792108800000,
-            "date": "2026-10-16",
-            "title": "The AI expectations gap",
-            "summary_kr": "일반 대중과 AI 전문가(Anthropic 직원)는 현재의 AI 역량에는 동의하지만, 향후 기술 발전 속도와 업무 자동화 범위에 대해서는 전문가들이 훨씬 더 낙관적이고 급진적인 전망을 보이고 있습니다.",
-            "summary_en": "While the general public and AI experts agree on current capabilities, experts at Anthropic anticipate a significantly faster pace of technological advancement and widespread job automation compared to the broader US workforce.",
-            "link": "https://www.anthropic.com/research/ai-expectations-gap"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1792108800000,
-            "date": "2026-10-16",
-            "title": "Designing more efficient quantum circuits with Claude",
-            "summary_kr": "AI 모델 Claude가 양자 회로 설계를 최적화하여 양자 알고리즘에 필요한 자원을 획기적으로 줄임으로써, 기존 하드웨어 개선 없이도 양자 컴퓨팅의 효율성을 크게 향상시켰습니다.",
-            "summary_en": "Claude has demonstrated the ability to optimize quantum circuit designs, significantly reducing resource requirements and enhancing quantum computing efficiency without the need for hardware improvements.",
-            "link": "https://www.anthropic.com/research/designing-efficient-quantum-circuits"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1795548600000,
-            "date": "2026-11-24",
-            "title": "We’re launching Humanity’s First Exam and a Kaggle hackathon to test LLM reliability.",
-            "summary_kr": "AI 모델의 일상적 질문에 대한 일관된 답변 능력을 평가하기 위해 새로운 벤치마크인 'Humanity’s First Exam(HFE)'이 출시되었으며, 이를 고도화하기 위한 캐글 해커톤이 진행됩니다.",
-            "summary_en": "The 'Humanity’s First Exam' (HFE) benchmark has been launched on Kaggle to evaluate the consistency of LLMs in answering everyday questions, accompanied by a community-driven hackathon to enhance the dataset.",
-            "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1795545845000,
-            "date": "2026-11-24",
-            "title": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
-            "summary_kr": "NVIDIA Cosmos 3 Nano를 12GB VRAM 환경에서도 구동할 수 있도록, Hugging Face Diffusers의 스트리밍 어댑터를 활용해 모델 가중치를 시스템 RAM에 분산 저장하고 연산 시에만 GPU로 전송하는 최적화 기법을 소개합니다.",
-            "summary_en": "This guide demonstrates how to run NVIDIA Cosmos 3 Nano on 12GB VRAM GPUs by using a Hugging Face Diffusers streaming adapter to offload model weights to system RAM, dynamically transferring them to the GPU during inference.",
-            "link": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1795539600000,
-            "date": "2026-11-24",
-            "title": "Prepare Market Data for Forecasting with NVIDIA Megatron Core",
-            "summary_kr": "NVIDIA Megatron Core를 활용해 정형화된 시장 데이터를 효과적으로 전처리하고, 이를 Transformer 모델 학습에 적용하여 수익률 및 거래량을 예측하는 파이프라인을 구축할 수 있습니다.",
-            "summary_en": "NVIDIA Megatron Core provides a scalable framework to preprocess market data into model-ready tensors, enabling the training of Transformer models for multi-horizon return and trading volume forecasting.",
-            "link": "https://developer.nvidia.com/blog/prepare-market-data-for-forecasting-with-nvidia-megatron-core"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1795539600000,
-            "date": "2026-11-24",
-            "title": "What’s New for Game Developers: AI Animation and RTX Tools",
-            "summary_kr": "엔비디아는 DLSS 5, 언리얼 엔진용 AI 애니메이션 모델 'Kimodo', 그리고 개선된 추론 SDK를 통해 게임 개발자들에게 고품질 그래픽과 창의적 제어 기능을 제공합니다.",
-            "summary_en": "NVIDIA is empowering game developers with advanced tools including DLSS 5, the new AI-driven 'Kimodo' animation framework for Unreal Engine, and updated inference SDKs to enhance graphical fidelity and creative workflow.",
-            "link": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1795536000000,
-            "date": "2026-11-24",
-            "title": "See what 5 builders are making with Gemini 4 Neon",
-            "summary_kr": "Gemini 4 Neon은 고도의 추론 능력과 효율성을 바탕으로 복잡한 소프트웨어 엔지니어링 및 3D 그래픽 작업을 가속화하며, 개발자들은 다양한 플랫폼을 통해 이를 즉시 활용할 수 있습니다.",
-            "summary_en": "Gemini 4 Neon leverages frontier-level intelligence to accelerate complex software engineering and 3D visualization tasks, now accessible to developers via Google's ecosystem.",
-            "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1795528800000,
-            "date": "2026-11-24",
-            "title": "Independent filmmakers in India bring big-screen stories to life with Google Flow.",
-            "summary_kr": "구글은 'WIF India × Google Flow 필마톤'을 통해 인도 독립 영화 제작자들에게 AI 도구를 제공하여 창의적인 스토리텔링의 문턱을 낮추고 차세대 인재를 발굴했습니다.",
-            "summary_en": "Google partnered with WIF India for the 'Filmathon' initiative, empowering independent filmmakers to create and showcase original short films using its AI-powered Google Flow studio.",
-            "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/women-in-film-india-google-flow"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1795528800000,
-            "date": "2026-11-24",
-            "title": "Q&A: How Everstone Brings Where Winds Meet to Life with NVIDIA DLSS 5",
-            "summary_kr": "에버스톤 스튜디오는 'Where Winds Meet'의 예술적 분위기를 유지하면서, 엔비디아 DLSS 5를 통해 조명과 재질의 디테일을 극대화하여 몰입감 넘치는 무협 세계를 구현했습니다.",
-            "summary_en": "Everstone Studio has integrated NVIDIA DLSS 5 into 'Where Winds Meet' to enhance lighting and material fidelity while carefully balancing visual fidelity with the game's original artistic atmosphere.",
-            "link": "https://developer.nvidia.com/blog/qa-how-everstone-brings-where-winds-meet-to-life-with-nvidia-dlss-5"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1795525200000,
-            "date": "2026-11-24",
-            "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-            "summary_kr": "GPT-6 모델이 전문 생물학 모델의 도움 없이 추론과 코드만으로 새로운 단백질 구조와 서열을 설계하는 범용 기초 모델로서의 능력을 입증했습니다.",
-            "summary_en": "GPT-6 models have demonstrated the capability to function as universal foundation models, designing novel protein structures and sequences through reasoning and code without relying on specialized biological tools.",
-            "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1795518000000,
-            "date": "2026-11-24",
-            "title": "Searching for distant planets with Astra",
-            "summary_kr": "아마추어 천문학자들이 AI 모델인 Codex와 Astra를 활용해 방대한 망원경 데이터를 분석함으로써, 기존에 발견되지 않았던 새로운 외계행성 후보들을 성공적으로 찾아냈습니다.",
-            "summary_en": "Amateur astronomers have successfully identified new exoplanet candidates by leveraging AI models, Codex and Astra, to analyze vast amounts of public telescope data.",
-            "link": "https://openai.com/index/searching-for-distant-planets-with-astra"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1795478400000,
-            "date": "2026-11-24",
-            "title": "How Intentful uses dots to make more time for growth",
-            "summary_kr": "마케팅 기업 Intentful의 CEO 마리나 페트로바는 AI 에이전트 '아리아(Aria)'를 활용해 시장 조사, 제안서 작성, 업무 관리 등 반복적인 비즈니스 업무를 자동화하며 성장을 위한 전략적 시간을 확보했습니다.",
-            "summary_en": "Marina Petrova, CEO of Intentful, leverages her AI agent 'Aria' to automate repetitive tasks like research, proposal drafting, and project management, effectively reclaiming time for strategic business growth.",
-            "link": "https://openai.com/business/customer-stories/intentful-dots"
         }
     ]
 }
