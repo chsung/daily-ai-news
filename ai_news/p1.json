@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-11 19:12:20",
+    "last_update": "2026-12-12 17:54:56",
     "articles": [
+        {
+            "title": "Anthropic's Claude Duet AI agent for work leaves research preview and drops its waitlist - SiliconANGLE",
+            "summary_en": "Anthropic has launched its proactive AI agent, Claude Duet, out of research preview, enabling it to autonomously manage business tasks using over 15,000 connectors and a remote browser. The agent now requires 33% fewer human approvals for routine operations and is available to subscribers across more than 150 countries.",
+            "link": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist",
+            "timestamp": 1796943000000,
+            "date": "2026-12-10"
+        },
+        {
+            "title": "Google Unveils Groundbreaking New AlphaFold Model: 50-Year Nobel Laureate Yeast Research Breakthrough Transforms AI Protein Structure Prediction Testbed - 36Kr",
+            "summary_en": "Google DeepMind has unveiled AlphaFold Kinome, a new model built on AlphaFold 3 that maps cellular signal pathways by predicting which kinases regulate specific protein phosphorylation sites. By releasing 150 million predictions for six species, the tool aims to accelerate drug discovery and move closer to the development of a fully simulated 'virtual cell'.",
+            "link": "https://eu.36kr.com/en/p/4108462954857988",
+            "timestamp": 1797040478000,
+            "date": "2026-12-12"
+        },
         {
             "title": "Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid development - AP News",
             "summary_en": "Anthropic has implemented restrictions on its Claude AI model regarding cryptographic tasks due to increasing safety concerns surrounding the rapid advancement of the technology.",
@@ -686,20 +700,6 @@
             "link": "https://finance.biggo.com/news/05eab6fe-5051-48d3-b64c-143eb5694ded",
             "timestamp": 1794711300000,
             "date": "2026-11-15"
-        },
-        {
-            "title": "EXCLUSIVE: Amazon’s plan to own the world’s product data and fight AI shopping agents - Reuters",
-            "summary_en": "Amazon is reportedly implementing a strategic plan to secure control over global product data to counter the rising influence of external AI-powered shopping agents.",
-            "link": "https://www.reuters.com/business/media-telecom/amazons-plan-own-worlds-product-data-fight-ai-shopping-agents-2026-11-13",
-            "timestamp": 1794590937000,
-            "date": "2026-11-13"
-        },
-        {
-            "title": "The Nvidia scandal is heightening America's AI rivalry with China ahead of Trump's visit - Breaking News, Latest News and Videos",
-            "summary_en": "The resignation of Nvidia CEO Jensen Huang following a personal scandal involving a suspected foreign spy is fueling bipartisan pressure in the U.S. Congress to tighten export controls on advanced AI chips to China. Lawmakers are now leveraging the incident to demand stricter oversight of technology licenses and prevent the diversion of sensitive hardware to Chinese entities.",
-            "link": "https://abcnews.com/US/wireStory/nvidia-scandal-heightening-americas-ai-rivalry-china-ahead-138135792",
-            "timestamp": 1794635492000,
-            "date": "2026-11-14"
         }
     ]
 }
