@@ -1,6 +1,42 @@
 {
-    "last_update": "2026-12-11 07:59:49",
+    "last_update": "2026-12-12 07:54:52",
     "articles": [
+        {
+            "company": "NVIDIA",
+            "timestamp": 1797028556000,
+            "date": "2026-12-11",
+            "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+            "summary_kr": "엔비디아는 소매업체가 자체 AI 쇼핑 어시스턴트의 추론 비용을 최적화하고 고객 서비스 효율을 극대화할 수 있도록 지원하는 'Nemotron' 기반의 AI 청사진을 공개했습니다.",
+            "summary_en": "NVIDIA has introduced an AI Blueprint leveraging Nemotron to help retailers optimize inference costs and maximize scalability for their proprietary AI shopping assistants.",
+            "link": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797015600000,
+            "date": "2026-12-11",
+            "title": "Introducing GPT‑6.3 Astra",
+            "summary_kr": "GPT-6.3 Astra는 향상된 코딩, 공학적 역량과 실시간 시청각 인지 능력을 갖춘 최상위 모델로, 비용 효율성과 처리 속도를 대폭 개선했습니다.",
+            "summary_en": "GPT-6.3 Astra is a new flagship model featuring superior coding and engineering capabilities, alongside direct audio-visual processing, delivering higher performance at a lower cost.",
+            "link": "https://openai.com/index/introducing-gpt-6-3-astra"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1797004803000,
+            "date": "2026-12-11",
+            "title": "7 Big Questions for 2027",
+            "summary_kr": "AI 에이전트의 활용이 확산됨에 따라, 단순한 신뢰를 넘어 실시간으로 에이전트의 행동을 감시하고 제어할 수 있는 보안 환경을 구축하는 것이 2027년의 핵심 과제가 될 것입니다.",
+            "summary_en": "As AI agent adoption grows, the critical challenge for 2027 lies in moving beyond inherent trust toward creating secure environments that continuously monitor and control agent behavior in real-time.",
+            "link": "https://news.microsoft.com/source/features/innovation/7-big-questions-for-2027"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1796947200000,
+            "date": "2026-12-11",
+            "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+            "summary_kr": "모질라는 GPT-6 Cyber 기반의 에이전트 워크플로우를 도입하여 3주 만에 146개의 파이어폭스 보안 취약점을 발견하고 해결 효율을 8배 향상시켰습니다.",
+            "summary_en": "Mozilla leveraged an agentic GPT-6 Cyber workflow to identify 146 Firefox vulnerabilities in three weeks, resulting in an eightfold increase in its security patching capacity.",
+            "link": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+        },
         {
             "company": "Microsoft",
             "timestamp": 1796954419000,
@@ -864,42 +900,6 @@
             "summary_kr": "SageAttention3는 레지스터 재활용과 2단계 스케일링 기법을 통해 NVIDIA RTX Blackwell(SM120) 아키텍처에서 NVFP4 기반의 연산 효율을 극대화하고 텐서 코어의 유휴 시간을 획기적으로 줄였습니다.",
             "summary_en": "SageAttention3 maximizes NVFP4 performance on the NVIDIA RTX Blackwell (SM120) architecture by utilizing register recycling and two-level scaling to minimize Tensor Core idle time and boost throughput.",
             "link": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1795564800000,
-            "date": "2026-11-25",
-            "title": "Migrating our Messages API to Rust",
-            "summary_kr": "Anthropic은 프로덕션 Messages API를 Python에서 Rust로 마이그레이션하면서, 라이브 트래픽 자체를 검증 도구로 활용해 서비스 중단 없이 성능을 70% 개선했습니다.",
-            "summary_en": "Anthropic migrated its Messages API from Python to Rust by using live production traffic as a verification tool, achieving a 70% reduction in CPU usage without service downtime.",
-            "link": "https://www.anthropic.com/research/migrating-api-to-rust"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1795462333000,
-            "date": "2026-11-23",
-            "title": "Three Things You Should Know About Microsoft Discovery",
-            "summary_kr": "마이크로소프트 디스커버리는 과학적 추론, 실험 데이터의 체계적 보존, 그리고 능동적인 데이터 조작 기능을 결합하여 과학 및 공학 연구의 전 과정을 가속화하는 전문 AI 플랫폼입니다.",
-            "summary_en": "Microsoft Discovery is a purpose-built AI platform that accelerates scientific and engineering research by integrating AI reasoning, the systematic preservation of experimental insights, and interactive tools for active data manipulation.",
-            "link": "https://techcommunity.microsoft.com/blog/microsoft-discovery-blog/three-things-you-should-know-about-microsoft-discovery/4574970"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1795125750000,
-            "date": "2026-11-19",
-            "title": "Manage Liquid-Cooled AI Factories with NVIDIA Mission Control",
-            "summary_kr": "NVIDIA Mission Control은 수랭식 AI 데이터센터 운영의 핵심인 IT와 OT 시스템을 통합하여, 누수 대응 및 인프라 관리를 위한 실시간 모니터링과 자동화된 정책 실행을 지원합니다.",
-            "summary_en": "NVIDIA Mission Control integrates IT and OT systems to streamline liquid-cooled AI infrastructure management, enabling coordinated leak responses and unified monitoring of compute and facility operations.",
-            "link": "https://developer.nvidia.com/blog/manage-liquid-cooled-ai-factories-with-nvidia-mission-control"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1792281600000,
-            "date": "2026-10-18",
-            "title": "Investing in the public benefit",
-            "summary_kr": "앤스로픽은 회사 성장에 연동하여 지분율이 확대되는 '앤스로픽 공익 펀드'를 설립해, AI가 가져올 경제적 변화와 사회적 문제를 해결하기 위한 지속 가능한 공익 재원을 마련합니다.",
-            "summary_en": "Anthropic has launched the Anthropic Public Benefit Fund, a scalable initiative that ties a growing percentage of company equity to public good, ensuring sustainable funding to address the societal impacts of AI.",
-            "link": "https://www.anthropic.com/news/public-benefit-fund"
         }
     ]
 }
