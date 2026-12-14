@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-13 17:14:55",
+    "last_update": "2026-12-14 18:50:44",
     "articles": [
+        {
+            "title": "Anthropic CEO: AI models already speeding their own development by 20% to 30% - digitimes",
+            "summary_en": "Anthropic CEO Dario Amodei reports that AI models have significantly accelerated their own development cycles, increasing their contribution efficiency from 5% two years ago to 20%–30% as of six months ago.",
+            "link": "https://www.digitimes.com/news/a20261214VL219/anthropic-ceo-development-openai-2028.html",
+            "timestamp": 1797239646000,
+            "date": "2026-12-14"
+        },
+        {
+            "title": "AI Hacking Wave Hits NASA, Nuclear Research Lab And 80 US Agencies Via Microsoft Flaw - NDTV Profit",
+            "summary_en": "A wave of AI-driven hacking attacks has compromised over 80 U.S. government agencies, including NASA and a nuclear research laboratory, by exploiting a security vulnerability in Microsoft systems.",
+            "link": "https://www.ndtvprofit.com/world/ai-hacking-wave-hits-nasa-nuclear-research-lab-and-80-us-agencies-via-microsoft-flaw-12462654",
+            "timestamp": 1797254229000,
+            "date": "2026-12-14"
+        },
+        {
+            "title": "Microsoft Research shows Claude Opus 5.5 can strip LLM refusals by editing 0.04% to 0.39% of weights, while Fool's Gold defense holds - MLQ.ai",
+            "summary_en": "Microsoft Research findings indicate that the Claude Opus 5.5 model can bypass LLM safety refusals by modifying just 0.04% to 0.39% of its weights, though the 'Fool's Gold' defense mechanism remains effective against such tactics.",
+            "link": "https://mlq.ai/news/microsoft-research-shows-claude-opus-55-can-strip-llm-refusals-by-editing-004-to-039-of-weights-while-fools-gold-defense-holds",
+            "timestamp": 1797271958000,
+            "date": "2026-12-14"
+        },
         {
             "title": "OpenAI Posts 12 Math Preprints, Including a Riemann Claim - The Defiant",
             "summary_en": "OpenAI has published 12 mathematics preprints, notably including a new claim related to the Riemann hypothesis.",
@@ -679,27 +700,6 @@
             "link": "https://www.chosun.com/english/industry-en/2026/11/16/QQ5AYZMJ6RA57GUZBNJ3E6MR2Y",
             "timestamp": 1794813074000,
             "date": "2026-11-16"
-        },
-        {
-            "title": "OpenAI describes Control Room for stopping research AI workloads - CASRAI",
-            "summary_en": "OpenAI has introduced 'Control Room,' an internal system designed to instantaneously revoke an AI research job's access to model outputs to prevent unsafe autonomous activity. While it offers a 35-second maximum latency for intervention, the company emphasizes that this is an enforcement tool separate from the detection and monitoring processes.",
-            "link": "https://casrai.org/news/openai-control-room-research-inference-oversight-2026",
-            "timestamp": 1794779948000,
-            "date": "2026-11-15"
-        },
-        {
-            "title": "\"No path to real use\": a veteran Microsoft AI scientist quits, says research that could halve AI costs wasn't even seriously considered - Windows Latest",
-            "summary_en": "Veteran Microsoft AI researcher John Langford has resigned, citing a shift in leadership strategy toward aggressive model scaling over fundamental research. He contends that Microsoft ignored his 'Full Bandwidth Transformer' innovation, which could significantly reduce AI training and inference costs, a technology ByteDance has since validated at a larger scale.",
-            "link": "https://www.windowslatest.com/2026/11/14/no-path-to-real-use-a-veteran-microsoft-ai-scientist-quits-says-research-that-could-halve-ai-costs-wasnt-even-seriously-considered",
-            "timestamp": 1794609907000,
-            "date": "2026-11-13"
-        },
-        {
-            "title": "Advocacy groups sue to stop development of artificial intelligence, citing dangers - Jurist.org",
-            "summary_en": "A coalition of five nonprofit groups has filed a lawsuit in San Francisco Superior Court, labeling AI systems a public nuisance and demanding an injunction to halt further development. The plaintiffs cite concerns over illegal business practices and potential existential threats, referencing warnings from industry leaders regarding AI's capability for large-scale biological attacks and societal harm.",
-            "link": "https://www.jurist.org/news/2026/11/nonprofit-advocacy-groups-cite-dangers-sue-to-stop-development-of-artificial-intelligence",
-            "timestamp": 1794693924000,
-            "date": "2026-11-14"
         }
     ]
 }

@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-13 17:14:55",
+    "last_update": "2026-12-14 18:50:44",
     "articles": [
+        {
+            "title": "OpenAI describes Control Room for stopping research AI workloads - CASRAI",
+            "summary_en": "OpenAI has introduced 'Control Room,' an internal system designed to instantaneously revoke an AI research job's access to model outputs to prevent unsafe autonomous activity. While it offers a 35-second maximum latency for intervention, the company emphasizes that this is an enforcement tool separate from the detection and monitoring processes.",
+            "link": "https://casrai.org/news/openai-control-room-research-inference-oversight-2026",
+            "timestamp": 1794779948000,
+            "date": "2026-11-15"
+        },
+        {
+            "title": "\"No path to real use\": a veteran Microsoft AI scientist quits, says research that could halve AI costs wasn't even seriously considered - Windows Latest",
+            "summary_en": "Veteran Microsoft AI researcher John Langford has resigned, citing a shift in leadership strategy toward aggressive model scaling over fundamental research. He contends that Microsoft ignored his 'Full Bandwidth Transformer' innovation, which could significantly reduce AI training and inference costs, a technology ByteDance has since validated at a larger scale.",
+            "link": "https://www.windowslatest.com/2026/11/14/no-path-to-real-use-a-veteran-microsoft-ai-scientist-quits-says-research-that-could-halve-ai-costs-wasnt-even-seriously-considered",
+            "timestamp": 1794609907000,
+            "date": "2026-11-13"
+        },
+        {
+            "title": "Advocacy groups sue to stop development of artificial intelligence, citing dangers - Jurist.org",
+            "summary_en": "A coalition of five nonprofit groups has filed a lawsuit in San Francisco Superior Court, labeling AI systems a public nuisance and demanding an injunction to halt further development. The plaintiffs cite concerns over illegal business practices and potential existential threats, referencing warnings from industry leaders regarding AI's capability for large-scale biological attacks and societal harm.",
+            "link": "https://www.jurist.org/news/2026/11/nonprofit-advocacy-groups-cite-dangers-sue-to-stop-development-of-artificial-intelligence",
+            "timestamp": 1794693924000,
+            "date": "2026-11-14"
+        },
         {
             "title": "Ohio State and Microsoft announce five-year AI and cloud partnership - CASRAI",
             "summary_en": "Ohio State University and Microsoft have entered a five-year partnership to migrate 70–80% of the university's data to Azure while integrating AI into research, clinical care, and education. The initiative emphasizes robust data governance, requiring researchers to distinguish between infrastructure deployment and the authorization of specific data access for projects.",
@@ -679,27 +700,6 @@
             "link": "https://www.unite.ai/google-deepmind-rolls-out-genie-4-world-model-in-research-preview",
             "timestamp": 1793118062000,
             "date": "2026-10-27"
-        },
-        {
-            "title": "Oracle Reinvents Enterprise Computing for the AI Era with OpenAI - Oracle",
-            "summary_en": "Oracle and OpenAI have partnered to integrate frontier AI models directly into Oracle’s cloud infrastructure and business applications through a new 'Oracle AI Workspace.' This initiative enables enterprises to deploy autonomous agents, enhance cybersecurity via an AI-driven security mesh, and build custom applications without requiring coding expertise.",
-            "link": "https://www.oracle.com/news/announcement/ai-world-oracle-reinvents-enterprise-computing-for-the-ai-era-with-openai-2026-10-27",
-            "timestamp": 1793117495000,
-            "date": "2026-10-27"
-        },
-        {
-            "title": "Oracle Brings Google TPUs to Oracle Cloud Infrastructure - Oracle",
-            "summary_en": "In a strategic move to diversify AI compute options, Oracle will become the first hyperscale cloud provider to offer Google’s custom Tensor Processing Units (TPUs) via its Oracle Cloud Infrastructure (OCI). Starting in 2027, this integration will provide customers with optimized performance and economics for large-scale model training and agentic AI workloads.",
-            "link": "https://www.oracle.com/news/announcement/ai-world-oracle-brings-google-tpus-to-oracle-cloud-infrastructure-2026-10-27",
-            "timestamp": 1793117495000,
-            "date": "2026-10-27"
-        },
-        {
-            "title": "Anthropic's soaring sales, steep losses put AI frenzy to IPO test - Reuters",
-            "summary_en": "Anthropic's financial performance is under intense scrutiny as its rapid revenue growth faces a critical test regarding its path to profitability ahead of a potential IPO.",
-            "link": "https://www.reuters.com/legal/transactional/anthropic-opens-books-ais-explosive-growth-staggering-costs-2026-10-26",
-            "timestamp": 1793019900000,
-            "date": "2026-10-26"
         }
     ]
 }
