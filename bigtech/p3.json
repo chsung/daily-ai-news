@@ -1,6 +1,132 @@
 {
-    "last_update": "2026-12-12 07:54:52",
+    "last_update": "2026-12-15 12:18:19",
     "articles": [
+        {
+            "company": "Anthropic",
+            "timestamp": 1794873600000,
+            "date": "2026-11-17",
+            "title": "Claude solves two open problems in the physics of black holes",
+            "summary_kr": "AI 모델 클로드(Claude)가 20년 넘게 풀리지 않았던 블랙홀 물리학 난제들을 해결하며 양자 중력 이론 연구의 새로운 돌파구를 마련했습니다.",
+            "summary_en": "AI model Claude has solved long-standing challenges in black hole physics, marking a significant breakthrough in the pursuit of a unified theory of quantum gravity.",
+            "link": "https://www.anthropic.com/research/claude-black-hole-physics"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1794863189000,
+            "date": "2026-11-16",
+            "title": "What AI at work really costs | Microsoft Copilot Blog",
+            "summary_kr": "마이크로소프트가 의뢰한 연구에 따르면, Copilot은 ChatGPT Enterprise 및 Claude Enterprise와 유사한 업무 품질을 유지하면서도 실제 사용량 기반 비용을 고려할 때 일반 및 고급 사용자 모두에게 가장 낮은 총소유비용(TCO)을 제공하는 것으로 나타났습니다.",
+            "summary_en": "A Microsoft-commissioned study reveals that Copilot offers the lowest total cost of ownership (TCO) for both everyday and advanced users compared to ChatGPT Enterprise and Claude Enterprise, while maintaining comparable output quality across identical workloads.",
+            "link": "https://www.microsoft.com/en-us/copilot/blog/2026/11/16/what-ai-at-work-really-costs"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1791244800000,
+            "date": "2026-10-06",
+            "title": "Expanding the Cyber Verification Program",
+            "summary_kr": "사이버 보안 전문가들에게 자사의 고성능 AI 모델에 대한 맞춤형 접근 권한을 제공하는 '사이버 검증 프로그램(CVP)'을 3단계 접근 체계로 확대 개편했습니다.",
+            "summary_en": "The Cyber Verification Program (CVP) has been expanded into a three-tier access system, providing qualified security professionals with tailored access to advanced AI models for defensive and adversarial operations.",
+            "link": "https://www.anthropic.com/news/cyber-verification-program"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1794952800000,
+            "date": "2026-11-17",
+            "title": "How genome mapping can help researchers better understand disease",
+            "summary_kr": "구글 딥마인드의 AlphaGenome은 90억 개의 DNA 변이 영향을 예측하는 AlphaGenome Atlas를 통해 유전 질환의 원인 규명 및 치료제 개발을 가속화하고 있습니다.",
+            "summary_en": "Google DeepMind's AlphaGenome accelerates the identification of disease-causing genetic variants and drug discovery by providing predictive impact scores through its comprehensive AlphaGenome Atlas.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1794939016000,
+            "date": "2026-11-17",
+            "title": "Microsoft and Salesforce Announce Copilotforce Partnership at Ignite",
+            "summary_kr": "마이크로소프트와 세일즈포스가 파트너십을 통해 세일즈포스의 데이터와 업무 프로세스를 마이크로소프트 코파일럿 환경에 통합하여 엔터프라이즈 생산성을 극대화합니다.",
+            "summary_en": "Microsoft and Salesforce have partnered to integrate Salesforce data and business processes into Microsoft Copilot, enabling seamless enterprise productivity and AI-driven decision-making.",
+            "link": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1794938424000,
+            "date": "2026-11-17",
+            "title": "Apollo Hospitals and Microsoft build AI-powered DTH agent to transform patient safety reviews",
+            "summary_kr": "아폴로 병원과 마이크로소프트는 환자 안전 검토 과정을 자동화하는 AI 에이전트를 도입하여, 데이터 분석 시간을 대폭 단축하고 의료진이 고위험 사례 관리에 집중할 수 있는 환경을 구축했습니다.",
+            "summary_en": "Apollo Hospitals and Microsoft have developed an AI-powered agent to automate patient safety reviews, significantly reducing data analysis time and allowing clinicians to focus on complex, high-priority medical cases.",
+            "link": "https://news.microsoft.com/source/features/digital-transformation/at-apollo-hospitals-clinicians-use-a-continuous-learning-ai-system-to-improve-patient-safety-reviews"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1794936600000,
+            "date": "2026-11-17",
+            "title": "Co-Designing Sparse Attention for Efficient Long-Context Inference",
+            "summary_kr": "긴 문맥 처리 시 발생하는 연산 비용을 줄이기 위해 핵심 토큰만 선택적으로 참조하는 '희소 어텐션(Sparse Attention)'의 하드웨어 친화적 설계 전략과 최적화 가이드를 제시합니다.",
+            "summary_en": "This article provides a hardware-aware design guide and strategies for implementing sparse attention to mitigate the computational burden of processing long-context sequences in LLMs.",
+            "link": "https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1794934800000,
+            "date": "2026-11-17",
+            "title": "Integrating QPUs into Supercomputing Centers Using Slurm HRES Plugins",
+            "summary_kr": "Slurm 26.11에 도입된 Hierarchical Resources(HRES) 플러그인은 양자 프로세서(QPU)를 HPC 클러스터의 네이티브 리소스로 통합하여, 파편화된 기존의 복잡한 스케줄링 문제를 해결하고 양자-고전 하이브리드 슈퍼컴퓨팅의 표준화를 앞당기고 있습니다.",
+            "summary_en": "The introduction of Hierarchical Resources (HRES) plugins in Slurm 26.11 enables native, cluster-level scheduling of QPUs, resolving existing integration fragmentation and accelerating the standardization of hybrid quantum-classical supercomputing.",
+            "link": "https://developer.nvidia.com/blog/integrating-qpus-into-supercomputing-centers-using-slurm-hres-plugins"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1794934337000,
+            "date": "2026-11-17",
+            "title": "Can AI help build a healthier future? - Microsoft Research",
+            "summary_kr": "마이크로소프트 리서치의 전문가들이 모여 AI가 의료 분야에서 미치는 혁신적 영향력을 분석하고, 향후 기술 발전과 실제 임상 적용을 위한 과제 및 미래 청사진을 논의합니다.",
+            "summary_en": "Microsoft Research experts explore the transformative potential of AI in medicine, discussing future breakthroughs in healthcare and the critical steps needed to bridge the gap between research and clinical application.",
+            "link": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1794863189000,
+            "date": "2026-11-16",
+            "title": "What drives the cost of AI at work - Source",
+            "summary_kr": "제공된 텍스트는 마이크로소프트의 기업 웹사이트 내비게이션 및 카테고리 정보일 뿐, AI 비용의 동인에 대한 구체적인 분석 내용을 담고 있지 않습니다.",
+            "summary_en": "The provided text contains only website navigation and category information for Microsoft, lacking any substantive analysis regarding the drivers of AI costs.",
+            "link": "https://news.microsoft.com/source/2026/11/16/what-ai-at-work-really-costs"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1790899200000,
+            "date": "2026-10-02",
+            "title": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
+            "summary_kr": "앤스로픽은 기업 내 AI 도입의 핵심인 기술 인력 부족 문제를 해결하기 위해 1억 달러를 투자하여 2027년까지 1만 명의 '프론티어 배포 엔지니어'를 양성할 계획입니다.",
+            "summary_en": "Anthropic is investing $100 million to train 10,000 'Frontier Deployed Engineers' by 2027, aiming to bridge the critical AI talent gap within global enterprises.",
+            "link": "https://www.anthropic.com/news/claude-frontier-academy"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1794868200000,
+            "date": "2026-11-16",
+            "title": "Accelerate Molecular Dynamics Simulations with Accurate, Flexible Primitives Using NVIDIA cuPotential",
+            "summary_kr": "NVIDIA cuPotential은 모듈형 라이브러리와 C API를 통해 분자 동역학 시뮬레이션의 계산 병목 현상을 해결하고, OpenMM과 같은 기존 엔진에 원활하게 통합되어 고성능 가속을 제공합니다.",
+            "summary_en": "NVIDIA cuPotential addresses computational bottlenecks in molecular dynamics by providing modular primitives and a C API that integrate seamlessly into engines like OpenMM for high-performance acceleration.",
+            "link": "https://developer.nvidia.com/blog/accelerate-molecular-dynamics-simulations-with-accurate-flexible-primitives-using-nvidia-cupotential"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1794848495000,
+            "date": "2026-11-16",
+            "title": "Helping AI coding agents work smarter, for less",
+            "summary_kr": "TokenEconomizer는 AI 코딩 에이전트의 이전 작업 데이터를 학습하여 불필요한 토큰 소비를 줄이는 오픈소스 플러그인으로, 에이전트 수정 없이도 비용을 최대 30.9% 절감합니다.",
+            "summary_en": "TokenEconomizer is an open-source plugin that leverages past repository sessions to optimize AI coding agent performance, reducing operational costs by up to 30.9% without modifying the underlying models.",
+            "link": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1794844800000,
+            "date": "2026-11-16",
+            "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+            "summary_kr": "엔비디아는 과학 연구의 정확도와 효율성을 높이기 위해 전문 모델인 'Nemotron for Science'를 출시하고, 연구자가 특정 도메인에 맞춰 모델을 최적화할 수 있는 사후 학습 가이드를 제공합니다.",
+            "summary_en": "NVIDIA has introduced 'Nemotron for Science' to enhance scientific research accuracy and efficiency, providing a practical framework for researchers to post-train and customize models for specific domain use cases.",
+            "link": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain"
+        },
         {
             "company": "NVIDIA",
             "timestamp": 1794844800000,
@@ -774,132 +900,6 @@
             "summary_kr": "OpenAI는 자사 AI 모델을 활용해 보안 시스템을 강화하는 '보안 스프린트'를 확대하고, 버그 바운티 보상을 대폭 인상하며 외부 협력을 통해 사이버 방어 역량을 고도화합니다.",
             "summary_en": "OpenAI is scaling its security sprints to leverage AI for proactive defense, increasing bug bounty rewards, and fostering cross-industry collaboration to harden its infrastructure against emerging cyber threats.",
             "link": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793633400000,
-            "date": "2026-11-02",
-            "title": "Scaling Git at OpenAI",
-            "summary_kr": "OpenAI는 폭발적으로 증가하는 모노레포 수요를 감당하기 위해 기존 Git 프로토콜과 호환되면서 쓰기 및 읽기 성능을 획기적으로 개선한 새로운 Git 백엔드 시스템 'Pando'를 개발했습니다.",
-            "summary_en": "OpenAI has developed 'Pando,' a new Git backend that achieves horizontal scalability and superior read/write performance while maintaining full compatibility with the existing Git ecosystem.",
-            "link": "https://openai.com/index/scaling-git-at-openai"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1793577600000,
-            "date": "2026-11-02",
-            "title": "Progress on provable inference for large language models",
-            "summary_kr": "앤스로픽은 AI 모델의 응답이 특정 모델에서 생성되었음을 수학적으로 보장하는 'FlashProve' 시스템을 공개하며, zkSNARK 기술을 통해 기존보다 월등히 빠른 검증 성능을 구현했습니다.",
-            "summary_en": "Anthropic has introduced 'FlashProve,' a system leveraging zkSNARKs to provide cryptographic proof that AI responses originate from a specific model, achieving significantly faster verification than prior methods.",
-            "link": "https://www.anthropic.com/research/provable-inference"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793577600000,
-            "date": "2026-11-02",
-            "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
-            "summary_kr": "OpenAI는 전 미 육군 장관 댄 드리스콜을 국가 안보 현대화 담당 수석 고문으로 영입하여 민주적 가치에 기반한 AI 기술의 안보 협력 및 정책 고도화를 추진합니다.",
-            "summary_en": "OpenAI has appointed former U.S. Army Secretary Dan Driscoll as Senior Counselor for National Security Modernization to advance the responsible integration of AI into global security strategies and democratic institutions.",
-            "link": "https://openai.com/index/dan-driscoll-joins-openai"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1789689600000,
-            "date": "2026-09-18",
-            "title": "Partnering with Accenture on embedded evaluation",
-            "summary_kr": "앤스로픽은 액센츄어와 협력하여 AI 모델 개발 과정에 외부 평가자를 직접 참여시키는 '임베디드 평가' 모델을 도입하며, 이를 위해 향후 5년간 10억 달러 이상을 투자할 계획입니다.",
-            "summary_en": "Anthropic is partnering with Accenture to pioneer 'embedded evaluation,' integrating independent evaluators directly into its AI development process, with a commitment to invest over $1 billion in this initiative over the next five years.",
-            "link": "https://www.anthropic.com/news/accenture-embedded-evaluation"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1793659385000,
-            "date": "2026-11-02",
-            "title": "Keep Distributed Training Running with Automated Workload Recovery",
-            "summary_kr": "NVIDIA Recovery는 AI 분산 학습 시 발생하는 하드웨어 및 소프트웨어 장애를 자동 감지하고 복구하여, 수동 개입을 최소화하고 학습 효율성과 생산성을 극대화하는 클러스터 수준의 자동화 서비스입니다.",
-            "summary_en": "NVIDIA Recovery is a cluster-level automated service that detects and restores distributed AI training jobs from interruptions, minimizing manual intervention to maximize compute efficiency and training throughput.",
-            "link": "https://developer.nvidia.com/blog/keep-distributed-training-running-with-automated-workload-recovery"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1793656105000,
-            "date": "2026-11-02",
-            "title": "Lessons from building Copilot Cowork",
-            "summary_kr": "마이크로소프트는 AI 에이전트를 활용해 4.5개월 만에 'Copilot Cowork'를 개발했으며, 명확한 명세 작성과 좁은 범위의 에이전트 운용이라는 핵심 원칙을 통해 개발 효율성과 안정성을 동시에 확보했습니다.",
-            "summary_en": "Microsoft developed 'Copilot Cowork' in just 4.5 months by leveraging AI agents, establishing a high-velocity development model centered on precise technical specifications and narrow, bounded agent tasks.",
-            "link": "https://commandline.microsoft.com/how-we-built-copilot-cowork-python-to-rust-migration"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1793642400000,
-            "date": "2026-11-02",
-            "title": "Making Kubernetes AI-Ready for NVIDIA Vera Rubin on Day One",
-            "summary_kr": "엔비디아의 'AI 클러스터 런타임(AICR)'은 복잡한 설정 과정을 자동화하여 차세대 Vera Rubin GPU 아키텍처를 쿠버네티스 환경에서 즉시 안정적으로 운영할 수 있도록 지원합니다.",
-            "summary_en": "NVIDIA’s AI Cluster Runtime (AICR) simplifies complex configurations, enabling seamless Day 1 deployment and optimization of the next-generation Vera Rubin GPU architecture within Kubernetes environments.",
-            "link": "https://developer.nvidia.com/blog/making-kubernetes-ai-ready-for-nvidia-vera-rubin-on-day-one"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1793641500000,
-            "date": "2026-11-02",
-            "title": "The latest AI news we announced in October 2026",
-            "summary_kr": "구글은 2026년 10월, 최신 AI 모델인 Gemini 4 시리즈(Argon·Carbon)와 실시간 시뮬레이션 Genie 4를 공개하며 혁신을 가속화했습니다. 또한 SynthID 탐지기 확대와 안드로이드 보안 강화 등 AI 안전성과 활용성을 높이는 다양한 기술적 성과를 발표했습니다.",
-            "summary_en": "Google accelerated AI innovation in October 2026 by launching the Gemini 4 series and Genie 4 for real-time simulation while bolstering ecosystem safety through expanded SynthID detection and advanced Android scam protection.",
-            "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1793638800000,
-            "date": "2026-11-02",
-            "title": "Build World Models for Interactive Simulation with NVIDIA Cosmos",
-            "summary_kr": "NVIDIA Cosmos는 물리 AI 개발을 위한 세계 모델 플랫폼으로, 학습부터 추론, 배포까지 전 과정을 지원하는 모듈형 프레임워크와 NIM 마이크로서비스를 제공합니다.",
-            "summary_en": "NVIDIA Cosmos is a world foundation model platform that provides a modular framework and NIM microservices to streamline the development, training, and deployment of physical AI applications.",
-            "link": "https://developer.nvidia.com/blog/build-world-models-for-interactive-simulation-with-nvidia-cosmos"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1793635200000,
-            "date": "2026-11-02",
-            "title": "Support New AI Frameworks Faster Using NVIDIA Workload Map",
-            "summary_kr": "NVIDIA Workload Map은 다양한 쿠버네티스 워크로드에 대한 공통된 추상화 계층을 제공하여, 프레임워크별 어댑터 개발 없이도 효율적인 AI 인프라 운영과 스케줄링을 가능하게 합니다.",
-            "summary_en": "NVIDIA Workload Map provides a unified abstraction for Kubernetes workloads, enabling seamless integration and scaling across various AI frameworks without the need for custom, framework-specific adapters.",
-            "link": "https://developer.nvidia.com/blog/support-new-ai-frameworks-faster-using-nvidia-workload-map"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793631600000,
-            "date": "2026-11-02",
-            "title": "Introducing the Grid Protectors Program",
-            "summary_kr": "AI 데이터 센터의 급증하는 전력 수요에 대응하여, 전력망 과부하 시 유연하게 전력 소비를 줄이고 인프라 비용을 분담하는 '그리드 프로텍터스(Grid Protectors)' 프로그램을 도입합니다.",
-            "summary_en": "The 'Grid Protectors Program' was launched to manage the rising electricity demand of AI data centers by implementing flexible power consumption and sharing infrastructure costs to ensure grid reliability for local communities.",
-            "link": "https://openai.com/index/grid-protectors-program"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793610000000,
-            "date": "2026-11-02",
-            "title": "LifeVal",
-            "summary_kr": "OpenAI는 ChatGPT를 단순한 대화형 도구를 넘어 실생활 업무를 실제로 수행하는 '에이전트형 개인 비서'로 발전시키기 위해, 일상 과업 수행 능력을 평가하는 'LifeVal' 지표를 도입했습니다.",
-            "summary_en": "OpenAI has introduced 'LifeVal' to measure and improve model performance on practical daily tasks, aiming to evolve ChatGPT from a chatbot into a truly agentic personal assistant capable of executing real-world actions.",
-            "link": "https://openai.com/index/lifeval"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1793577600000,
-            "date": "2026-11-02",
-            "title": "Qodo builds context into AI code review with Codex",
-            "summary_kr": "Qodo는 OpenAI의 Codex와 결합하여 조직의 코드베이스 문맥과 표준을 AI 코딩 에이전트에 제공함으로써 복잡한 종속성을 파악하고 치명적인 버그를 사전에 방지합니다.",
-            "summary_en": "Qodo integrates organizational context and codebase standards into OpenAI's Codex, enabling AI agents to proactively identify dependencies and prevent critical bugs across complex repositories.",
-            "link": "https://openai.com/index/qodo-codex-plugin"
-        },
-        {
-            "company": "xAI",
-            "timestamp": 1793577600000,
-            "date": "2026-11-02",
-            "title": "Giving every team a data scientist with Grok Bot",
-            "summary_kr": "SpaceXSI는 데이터 과학 팀의 전문 지식을 학습한 AI 에이전트 'Data Bot'을 개발하여, 모든 조직원이 실시간으로 전문적인 데이터 분석을 수행하고 업무 효율을 높일 수 있도록 지원합니다.",
-            "summary_en": "SpaceXSI developed 'Data Bot,' an AI agent trained with the data science team's expertise, enabling all employees to conduct professional-grade data analysis and receive insights in real-time.",
-            "link": "https://x.ai/news/data-bot"
         }
     ]
 }

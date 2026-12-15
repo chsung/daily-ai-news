@@ -1,6 +1,132 @@
 {
-    "last_update": "2026-12-12 07:54:52",
+    "last_update": "2026-12-15 12:18:19",
     "articles": [
+        {
+            "company": "Anthropic",
+            "timestamp": 1797292800000,
+            "date": "2026-12-15",
+            "title": "Anthropic Economic Index data release: December 2026",
+            "summary_kr": "앤스로픽은 경제 지표 분석의 정밀도를 높이기 위해 데이터 파이프라인을 개편하고, 12월부터 클로드 이용 현황을 매달 공개하는 월간 보고 체계로 전환했습니다.",
+            "summary_en": "Anthropic has overhauled its data pipelines to provide higher-precision economic analysis and transitioned to a monthly release cycle for Claude usage data starting in December 2026.",
+            "link": "https://www.anthropic.com/research/economic-index-data-release-december-2026"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1797292800000,
+            "date": "2026-12-15",
+            "title": "Anthropic Economic Index report: Undercurrents",
+            "summary_kr": "앤스로픽의 보고서에 따르면 AI 도입도가 높은 산업에서 노동 생산성이 가속화되고 있으나, 아직 고용이나 임금에는 유의미한 변화가 나타나지 않았습니다. 다만 직무 내용의 변화와 대학 내 관련 전공 선호도 하락 등 경제 전반으로 기술적 전환의 조짐이 포착되고 있습니다.",
+            "summary_en": "Anthropic's report finds that while labor productivity is accelerating in AI-exposed industries, there has been no significant impact on unemployment or wages yet. However, evolving work tasks and shifting educational trends signal that AI-driven economic transformation is unfolding beneath the surface.",
+            "link": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1797280504000,
+            "date": "2026-12-14",
+            "title": "Small models, real-time frames: Bringing streaming super resolution to Windows 11 PCs",
+            "summary_kr": "마이크로소프트는 Windows 11 PC에서 실시간 영상 스트리밍과 게임의 화질을 높일 수 있는 경량 초해상도 AI 모델을 공개했습니다. 이 모델은 NPU, GPU, CPU 등 다양한 하드웨어 환경에서 초저지연 성능을 발휘하도록 최적화되었습니다.",
+            "summary_en": "Microsoft has introduced lightweight super resolution AI models designed to enhance live video streaming and gaming on Windows 11 PCs with real-time performance. These models are optimized to run efficiently across diverse hardware, including NPUs, GPUs, and CPUs, while meeting strict frame budget constraints.",
+            "link": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797278400000,
+            "date": "2026-12-14",
+            "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+            "summary_kr": "OpenAI와 NORAD가 협업하여 챗GPT 기반의 '노라드 홀리데이 워크샵'을 통해 엘프 꾸미기, 장난감 디자인, 이야기 창작 등 가족을 위한 창의적인 크리스마스 체험 활동을 제공합니다.",
+            "summary_en": "OpenAI and NORAD have partnered to offer creative holiday activities via ChatGPT, allowing families to design elf outfits, customize toys, and craft personalized stories to enhance the 'NORAD Tracks Santa' tradition.",
+            "link": "https://openai.com/index/norad-tracks-santa-2026"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797271200000,
+            "date": "2026-12-14",
+            "title": "Meet Skydive",
+            "summary_kr": "Skydive는 GPT-6 모델 기반의 새로운 컴퓨터 인터페이스로, 사용자의 음성이나 텍스트 명령을 실시간으로 수행하며 기존 대비 10배 이상 빠른 작업 속도를 제공합니다. macOS용 ChatGPT 앱을 통해 제공되는 이 서비스는 사용자와 AI가 협업하여 복잡한 PC 작업을 즉각적으로 실행할 수 있도록 지원합니다.",
+            "summary_en": "Skydive is a new GPT-6-powered interface for macOS that enables AI to execute computer tasks via voice or text at speeds 10x faster than previous capabilities. It offers real-time, highly accurate human-AI collaboration, allowing users to delegate complex desktop workflows to the model.",
+            "link": "https://openai.com/index/meet-skydive"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797271200000,
+            "date": "2026-12-14",
+            "title": "Is insurance the answer?",
+            "summary_kr": "프론티어 AI의 안전한 개발과 혁신 사이의 균형을 맞추기 위해, 정부의 직접 규제나 형식적인 자문 모델 대신 보험 제도를 도입해 시장 원리에 기반한 실질적인 리스크 평가와 가격 책정 메커니즘을 구축해야 합니다.",
+            "summary_en": "To balance AI innovation and safety, insurance should be introduced as a market-based mechanism that uses risk-based pricing to replace inefficient top-down regulation or toothless advisory assessments.",
+            "link": "https://openai.com/index/is-insurance-the-answer"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1797267663000,
+            "date": "2026-12-14",
+            "title": "A deeper AI defense holds even when refusal is removed.",
+            "summary_kr": "마이크로소프트 연구진은 AI 모델의 거부 반응을 제거하는 최신 공격 기법이 등장했음에도 불구하고, 'Fool's Gold'와 같은 내재적 보안 방어 체계가 여전히 유해한 응답을 차단할 수 있음을 입증했습니다.",
+            "summary_en": "Microsoft researchers demonstrated that despite new, highly targeted attacks capable of removing refusal behaviors in AI models, intrinsic safety defenses like 'Fool's Gold' remain effective at subverting harmful outputs.",
+            "link": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1797267600000,
+            "date": "2026-12-14",
+            "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+            "summary_kr": "엔비디아의 TensorRT LLM이 차세대 Vera Rubin 아키텍처를 기반으로 MLPerf v6.1 강화학습 벤치마크에서 최고 속도의 학습 성능을 달성하며 대규모 에이전트 AI 훈련의 효율성을 입증했습니다.",
+            "summary_en": "NVIDIA's TensorRT LLM achieved record-breaking training speeds in the MLPerf v6.1 reinforcement learning benchmark using the Vera Rubin architecture, demonstrating superior efficiency for large-scale agentic AI training.",
+            "link": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1797267600000,
+            "date": "2026-12-14",
+            "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+            "summary_kr": "NVIDIA cuOpt의 'cuopt-mip-algorithm-discovery' 기술은 코딩 에이전트를 활용해 혼합 정수 계획법(MIP) 문제를 최적화하는 알고리즘을 자율적으로 개발하고 검증함으로써 최적화 성능을 획기적으로 향상합니다.",
+            "summary_en": "NVIDIA's 'cuopt-mip-algorithm-discovery' skill enables coding agents to autonomously develop and refine reusable algorithms for mixed-integer programming (MIP) problems, significantly improving optimization efficiency.",
+            "link": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797249600000,
+            "date": "2026-12-14",
+            "title": "Preserving human understanding in the age of superintelligence",
+            "summary_kr": "초지능 시대에 AI에 대한 과도한 의존은 인간의 주체적 판단력을 약화시킬 위험이 있으므로, 기술적 발전과 병행하여 인간이 세상을 이해하고 통제할 수 있는 역량을 보존하는 것을 명시적인 목표로 삼아야 합니다.",
+            "summary_en": "As AI delegation threatens human agency, we must prioritize preserving our capacity to understand and direct technological progress alongside material advancement, ensuring that we remain the architects of our own future.",
+            "link": "https://openai.com/index/preserving-human-understanding"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797206400000,
+            "date": "2026-12-14",
+            "title": "How teams across MIXI build software with Codex",
+            "summary_kr": "일본의 IT 기업 MIXI는 Codex를 도입해 QA 테스트 자동화와 비개발 직군의 소프트웨어 프로토타이핑을 지원함으로써 사내 생산성과 업무 효율을 획기적으로 혁신하고 있습니다.",
+            "summary_en": "Japanese tech firm MIXI has transformed its operations by integrating Codex, enabling automated game QA testing and empowering non-technical employees to develop software prototypes efficiently.",
+            "link": "https://openai.com/business/customer-stories/mixi-codex"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797206400000,
+            "date": "2026-12-14",
+            "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+            "summary_kr": "코드래빗의 프로덕트 디자이너 이자벨라 왕은 AI 도구인 코덱스(Codex)를 활용하여 엔지니어의 도움 없이 디자인부터 소프트웨어 구현 및 배포까지 전 과정을 직접 수행하며 업무 효율을 획기적으로 높였습니다.",
+            "summary_en": "CodeRabbit product designer Isabella Wang leverages Codex to independently transform designs into production-ready software, significantly streamlining the development workflow by eliminating the need for traditional engineering handoffs.",
+            "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797206400000,
+            "date": "2026-12-14",
+            "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+            "summary_kr": "Ollive AI는 Decisions API와 Codex를 활용해 AI 에이전트의 규정 준수 여부를 실시간으로 감시하고, 오류를 식별 및 수정하는 보험 성격의 안전망 플랫폼을 구축했습니다.",
+            "summary_en": "Ollive AI has built an insurance-like liability layer that utilizes the Decisions API and Codex to monitor AI agents for regulatory compliance, identify violations, and automate error remediation.",
+            "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1797039060000,
+            "date": "2026-12-12",
+            "title": "Microsoft at NeurIPS 2026 - Microsoft Research",
+            "summary_kr": "마이크로소프트가 NeurIPS 2026에서 150편 이상의 논문을 발표하며, 차세대 AI 모델링 및 평가 방법론을 포함한 자사의 핵심 연구 역량을 과시했습니다.",
+            "summary_en": "Microsoft showcases its research leadership at NeurIPS 2026 with over 150 accepted papers, highlighting key advancements in AI modeling and evaluation methodologies.",
+            "link": "https://www.microsoft.com/en-us/research/event/neurips-2026"
+        },
         {
             "company": "NVIDIA",
             "timestamp": 1797028556000,
@@ -774,132 +900,6 @@
             "summary_kr": "NVIDIA는 에이전트 보안을 위한 의사결정 모델의 지연 시간을 획기적으로 줄이기 위해 Vera Rubin 플랫폼에 Groq 3 LPX를 도입하여, 기존 하드웨어 대비 20배 빠른 보안 검증 성능을 구현했습니다.",
             "summary_en": "NVIDIA has integrated the Groq 3 LPX into its Vera Rubin platform to minimize latency in agentic security, delivering up to 20x faster decision-model processing compared to standard industry hardware.",
             "link": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1796154000000,
-            "date": "2026-12-01",
-            "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
-            "summary_kr": "엔비디아는 우주 데이터 센터를 위한 고성능 컴퓨팅 플랫폼 'Kyber Galaxy'와 지리공간 AI 에이전트 도구 'GeoNeMo'를 출시하여 궤도 상의 AI 추론 및 데이터 처리 능력을 혁신합니다.",
-            "summary_en": "NVIDIA is transforming orbital AI with 'Kyber Galaxy', a space-qualified high-performance computing platform, and 'GeoNeMo', a geospatial AI toolkit, to accelerate satellite data-to-insight workflows.",
-            "link": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1796151600000,
-            "date": "2026-12-01",
-            "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
-            "summary_kr": "엔비디아의 'Aerial Sense'는 AI와 GPU 가속을 활용해 5G 무선 네트워크를 고정밀 객체 감지 플랫폼으로 전환하여, 별도의 전용 감지 하드웨어 없이도 산업용 감지 및 공간 인식 서비스를 구현할 수 있게 합니다.",
-            "summary_en": "NVIDIA’s 'Aerial Sense' platform leverages AI and GPU-accelerated signal processing to transform 5G networks into high-fidelity sensing systems, enabling spatial awareness and industrial applications without the need for dedicated sensing hardware.",
-            "link": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1796151600000,
-            "date": "2026-12-01",
-            "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
-            "summary_kr": "엔비디아는 에이전트 기반 AI 워크로드의 데이터 처리 병목 현상을 해결하기 위해 스토리지 및 연산 트래픽을 스케일아웃 네트워크로 통합하여 대역폭을 극대화하는 새로운 레퍼런스 아키텍처를 발표했습니다.",
-            "summary_en": "NVIDIA has introduced a new reference architecture that optimizes agentic AI workloads by routing both storage and compute traffic through a scale-out network, effectively overcoming traditional data bandwidth bottlenecks.",
-            "link": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1796144400000,
-            "date": "2026-12-01",
-            "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-            "summary_kr": "구글 딥마인드의 'CellGemma'는 경량화된 오픈 파운데이션 모델로, 약물 및 유전자 치료에 대한 세포 반응을 가상으로 시뮬레이션하여 암 연구의 속도와 효율성을 획기적으로 높입니다.",
-            "summary_en": "Google DeepMind’s CellGemma is a lightweight open foundation model that accelerates cancer research by virtually predicting cellular responses to drugs and genetic interventions with high efficiency.",
-            "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796142600000,
-            "date": "2026-12-01",
-            "title": "OpenAI and AWS expand partnership at re:Invent",
-            "summary_kr": "OpenAI와 AWS가 파트너십을 대폭 확대하여 Amazon Bedrock 내 사이버 보안 모델 강화, 공동 엔지니어링 지원, 크레딧 제공을 통해 기업들의 AI 도입과 실무 적용을 가속화합니다.",
-            "summary_en": "OpenAI and AWS have significantly expanded their partnership to accelerate enterprise AI adoption by integrating advanced cyber models into Amazon Bedrock, providing joint engineering support, and offering deployment credits.",
-            "link": "https://openai.com/index/openai-aws-reinvent-2026"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1792454400000,
-            "date": "2026-10-20",
-            "title": "How Claude designed protein binders against scorpion neurotoxins",
-            "summary_kr": "앤스로픽은 클로드(Claude)를 활용해 전갈 독소에 결합하는 단백질 바인더 17개를 성공적으로 설계했으며, 이는 AI가 소외된 질병의 치료제 개발 속도를 획기적으로 높일 수 있음을 시사합니다.",
-            "summary_en": "Anthropic successfully used Claude to design 17 protein binders against scorpion neurotoxins, demonstrating that AI can significantly accelerate the discovery process for neglected diseases.",
-            "link": "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1796058054000,
-            "date": "2026-11-30",
-            "title": "AI models told to forget can still be made to remember",
-            "summary_kr": "AI 모델의 '망각' 성능을 측정하는 현재의 표준 평가 방식은 적대적 프롬프트 공격에 취약하며, 망각된 정보조차 전략적 질문을 통해 쉽게 복구될 수 있음이 밝혀졌습니다.",
-            "summary_en": "Current standard evaluation methods for AI 'unlearning' provide a false sense of security, as supposedly forgotten information remains highly recoverable through adversarial prompting.",
-            "link": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1796058000000,
-            "date": "2026-11-30",
-            "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
-            "summary_kr": "엔비디아의 Nemotron 3.5 Super VL, NeMo Gym, NeMo RL을 활용하여 특정 업무 워크플로우에 최적화된 컴퓨터 사용 에이전트를 학습시키고 성과를 측정하는 체계적인 방법을 제시합니다.",
-            "summary_en": "This guide demonstrates how to optimize computer-use agents for specific workflows by leveraging NVIDIA Nemotron 3.5 Super VL, NeMo Gym, and NeMo RL to perform post-training reinforcement learning with verifiable rewards.",
-            "link": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796025600000,
-            "date": "2026-11-30",
-            "title": "Netomi unlocks the agentic web for the enterprise",
-            "summary_kr": "넷토미(Netomi)의 ADX 스튜디오는 오픈AI의 최신 AI 모델을 활용해 기업의 디지털 경험을 고객별로 실시간 최적화하며, 전체 비즈니스 목표를 통합적으로 고려하는 지능형 고객 관계 관리 시스템을 구현합니다.",
-            "summary_en": "Netomi’s ADX Studio leverages OpenAI’s frontier models to transform static digital channels into dynamic, agentic experiences that continuously adapt to individual customers while balancing enterprise-wide business objectives in real time.",
-            "link": "https://openai.com/business/customer-stories/netomi-2026"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1795996800000,
-            "date": "2026-11-30",
-            "title": "People must remain in control of the future",
-            "summary_kr": "AI는 인간의 주도권을 유지하는 방향으로 발전해야 하며, 이를 위해 기술적 한계 설정과 공동의 안전 기준 수립이 필수적입니다.",
-            "summary_en": "AI development must prioritize human agency and control, necessitating the establishment of shared safety standards and clear limitations on superintelligence capabilities.",
-            "link": "https://openai.com/index/people-must-remain-in-control-of-the-future"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1795996800000,
-            "date": "2026-11-30",
-            "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-            "summary_kr": "Smart Biz iT는 AI 에이전트인 '닷(dot)'을 비서처럼 활용해 업무 효율을 극대화하고, 이를 통해 소규모 기업을 위한 맞춤형 보안 코칭 솔루션 'SecuriNav'를 성공적으로 개발했습니다.",
-            "summary_en": "Smart Biz iT leverages AI 'dots' as personal assistants to streamline operations, enabling the successful development of SecuriNav, a cybersecurity coaching platform tailored for small businesses.",
-            "link": "https://openai.com/business/customer-stories/smart-biz-it-dots"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1791849600000,
-            "date": "2026-10-13",
-            "title": "Redesigning source control at Anthropic",
-            "summary_kr": "앤스로픽은 AI 에이전트의 폭발적인 코드 생성 속도를 기존 Git 기반 인프라가 감당하지 못하게 되자, 상시 온라인 환경에 최적화된 독자적인 버전 관리 시스템 'Scion'을 구축했습니다.",
-            "summary_en": "As AI-driven code generation outpaced traditional Git-based infrastructure, Anthropic developed 'Scion', a proprietary version control system optimized for the always-online nature of AI agents.",
-            "link": "https://www.anthropic.com/research/redesigning-source-control"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1791763200000,
-            "date": "2026-10-12",
-            "title": "Strengthening our defenses against distillation attacks",
-            "summary_kr": "앤스로픽은 무단 모델 복제(증류 공격)를 방어하기 위해 사고 과정 데이터 접근을 제한하는 새로운 기술을 도입했으며, 이를 통해 공격자의 데이터 수집 효율을 최대 99%까지 성공적으로 차단했습니다.",
-            "summary_en": "Anthropic has implemented advanced defensive measures to restrict access to model reasoning data, successfully reducing unauthorized distillation attacks by 90-99% to prevent the illicit replication of frontier AI capabilities.",
-            "link": "https://www.anthropic.com/news/distillation-defenses"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1795635000000,
-            "date": "2026-11-25",
-            "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
-            "summary_kr": "SageAttention3는 레지스터 재활용과 2단계 스케일링 기법을 통해 NVIDIA RTX Blackwell(SM120) 아키텍처에서 NVFP4 기반의 연산 효율을 극대화하고 텐서 코어의 유휴 시간을 획기적으로 줄였습니다.",
-            "summary_en": "SageAttention3 maximizes NVFP4 performance on the NVIDIA RTX Blackwell (SM120) architecture by utilizing register recycling and two-level scaling to minimize Tensor Core idle time and boost throughput.",
-            "link": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling"
         }
     ]
 }
