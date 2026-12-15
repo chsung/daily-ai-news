@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-14 18:50:44",
+    "last_update": "2026-12-15 22:51:06",
     "articles": [
+        {
+            "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say - Reuters",
+            "summary_en": "Nvidia has reportedly halted shipments of specific AI chips to China that were previously compliant with U.S. export regulations.",
+            "link": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15",
+            "timestamp": 1797343049000,
+            "date": "2026-12-15"
+        },
+        {
+            "title": "Altman wants safety rules to follow AI models from the start - Politico",
+            "summary_en": "OpenAI CEO Sam Altman is advocating for the implementation of safety regulations to be integrated into artificial intelligence models from the earliest stages of their development.",
+            "link": "https://www.politico.com/news/2026/12/15/sam-altman-says-federal-ai-safety-plan-should-target-model-development-01211674",
+            "timestamp": 1797357240000,
+            "date": "2026-12-15"
+        },
+        {
+            "title": "OpenAI's Skydive offers high-speed voice-controlled computer use | TechCrunch - TechCrunch",
+            "summary_en": "OpenAI’s new 'Skydive' desktop feature enables high-speed, voice-controlled computer navigation that is 17 times faster than its previous voice offerings. Due to its significant compute intensity, the feature is limited to Pro users with specific token allowances and utilizes a real-time, two-stage safety system to monitor potential misbehavior.",
+            "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+            "timestamp": 1797277091000,
+            "date": "2026-12-14"
+        },
         {
             "title": "Anthropic CEO: AI models already speeding their own development by 20% to 30% - digitimes",
             "summary_en": "Anthropic CEO Dario Amodei reports that AI models have significantly accelerated their own development cycles, increasing their contribution efficiency from 5% two years ago to 20%–30% as of six months ago.",
@@ -678,27 +699,6 @@
             "summary_en": "Google’s latest report highlights that hackers are increasingly using LLM-driven pipelines to reverse-engineer software patches and weaponize n-day vulnerabilities. By leveraging frameworks like Agent Zero, threat actors are compressing the window between patch disclosure and exploitation, while simultaneously profiting from 'LLMJacking' to resell compromised cloud resources.",
             "link": "https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html",
             "timestamp": 1794837600000,
-            "date": "2026-11-16"
-        },
-        {
-            "title": "OpenAI reportedly folds robotics team into core research - The Rundown AI",
-            "summary_en": "OpenAI has reportedly integrated its robotics team into its core research division, signaling a strategic shift toward utilizing general-purpose models like GPT-6 Astra to control robotic systems. While internal staff have disputed reports of a formal reorganization, the move highlights an industry-wide effort to determine if foundation models can replace specialized hardware-focused AI.",
-            "link": "https://www.therundown.ai/news/openai-robotics-team-core-research-general-models",
-            "timestamp": 1794840318000,
-            "date": "2026-11-16"
-        },
-        {
-            "title": "Apple launches research study to explore the use of AI for health - Apple",
-            "summary_en": "Apple has launched a research study with OpenEvidence to investigate how users interact with conversational health AI, aiming to improve the responsible design of future tools. The study, involving up to 200,000 participants, will analyze trust and comprehension while strictly prohibiting the use of collected data for model training.",
-            "link": "https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health",
-            "timestamp": 1794792268000,
-            "date": "2026-11-16"
-        },
-        {
-            "title": "Apple to Unveil AI Glasses, Joining Meta and Samsung in Market Battle - 조선일보",
-            "summary_en": "Apple is reportedly developing AI glasses, codenamed 'N50,' for a potential 2027 release to challenge market leaders like Meta and Samsung. The device is expected to rely on Siri and camera-based object recognition rather than an AR display, focusing on deep integration with the existing iPhone app ecosystem.",
-            "link": "https://www.chosun.com/english/industry-en/2026/11/16/QQ5AYZMJ6RA57GUZBNJ3E6MR2Y",
-            "timestamp": 1794813074000,
             "date": "2026-11-16"
         }
     ]

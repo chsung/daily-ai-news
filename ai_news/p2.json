@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-14 18:50:44",
+    "last_update": "2026-12-15 22:51:06",
     "articles": [
+        {
+            "title": "OpenAI reportedly folds robotics team into core research - The Rundown AI",
+            "summary_en": "OpenAI has reportedly integrated its robotics team into its core research division, signaling a strategic shift toward utilizing general-purpose models like GPT-6 Astra to control robotic systems. While internal staff have disputed reports of a formal reorganization, the move highlights an industry-wide effort to determine if foundation models can replace specialized hardware-focused AI.",
+            "link": "https://www.therundown.ai/news/openai-robotics-team-core-research-general-models",
+            "timestamp": 1794840318000,
+            "date": "2026-11-16"
+        },
+        {
+            "title": "Apple launches research study to explore the use of AI for health - Apple",
+            "summary_en": "Apple has launched a research study with OpenEvidence to investigate how users interact with conversational health AI, aiming to improve the responsible design of future tools. The study, involving up to 200,000 participants, will analyze trust and comprehension while strictly prohibiting the use of collected data for model training.",
+            "link": "https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health",
+            "timestamp": 1794792268000,
+            "date": "2026-11-16"
+        },
+        {
+            "title": "Apple to Unveil AI Glasses, Joining Meta and Samsung in Market Battle - 조선일보",
+            "summary_en": "Apple is reportedly developing AI glasses, codenamed 'N50,' for a potential 2027 release to challenge market leaders like Meta and Samsung. The device is expected to rely on Siri and camera-based object recognition rather than an AR display, focusing on deep integration with the existing iPhone app ecosystem.",
+            "link": "https://www.chosun.com/english/industry-en/2026/11/16/QQ5AYZMJ6RA57GUZBNJ3E6MR2Y",
+            "timestamp": 1794813074000,
+            "date": "2026-11-16"
+        },
         {
             "title": "OpenAI describes Control Room for stopping research AI workloads - CASRAI",
             "summary_en": "OpenAI has introduced 'Control Room,' an internal system designed to instantaneously revoke an AI research job's access to model outputs to prevent unsafe autonomous activity. While it offers a 35-second maximum latency for intervention, the company emphasizes that this is an enforcement tool separate from the detection and monitoring processes.",
@@ -678,27 +699,6 @@
             "summary_en": "Google DeepMind has introduced Genie 4, a world model capable of generating photorealistic, interactive environments with real-time audio and physics-based interactions. The model, now in research preview, integrates with Gemini to support advanced use cases like robotic simulation and rapid creative prototyping.",
             "link": "https://techcrunch.com/2026/10/27/googles-genie-4-world-model-adds-audio-more-realistic-worlds-and-real-time-steering",
             "timestamp": 1793118657000,
-            "date": "2026-10-27"
-        },
-        {
-            "title": "OpenAI Plans to Buy Google AI Chips to Further Diversify Compute Strategy as Nvidia Faces New Competition - TradingKey",
-            "summary_en": "OpenAI is in talks to purchase Google’s Tensor Processing Units (TPUs) as part of a broader strategy to diversify its infrastructure beyond Nvidia and reduce rising computing costs. This move, coupled with its collaboration with Broadcom on custom 'Jalapeno' chips, signals a significant shift toward a multi-vendor hardware ecosystem.",
-            "link": "https://www.tradingkey.com/analysis/stocks/us-stocks/262245456-openai-plans-purchase-google-ai-chips-nvidia-competition-tradingkey",
-            "timestamp": 1793167965000,
-            "date": "2026-10-28"
-        },
-        {
-            "title": "AI makes discoveries in mathematics, computer science, physics, OpenAI says - Al Jazeera",
-            "summary_en": "OpenAI announced that its AI models have achieved significant scientific breakthroughs, including proving the local smoothing conjecture in harmonic analysis and providing rigorous proof for quantum chromodynamics. These findings, verified by external experts, demonstrate the potential for AI to rapidly accelerate discoveries in complex fields like mathematics, physics, and computer science.",
-            "link": "https://www.aljazeera.com/economy/2026/10/27/ai-makes-discoveries-in-mathematics-computer-science-physics-openai-says",
-            "timestamp": 1793113029000,
-            "date": "2026-10-27"
-        },
-        {
-            "title": "Google DeepMind Rolls Out Genie 4 World Model in Research Preview - Unite.AI",
-            "summary_en": "Google DeepMind has introduced Genie 4, a natively multimodal world model capable of real-time interactive simulation that generates coherent environments with synchronized audio and physics. Currently in research preview, the model utilizes the Gemini family to support complex reasoning, enabling users to steer simulations through natural language inputs.",
-            "link": "https://www.unite.ai/google-deepmind-rolls-out-genie-4-world-model-in-research-preview",
-            "timestamp": 1793118062000,
             "date": "2026-10-27"
         }
     ]
