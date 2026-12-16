@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-15 22:51:06",
+    "last_update": "2026-12-16 14:06:30",
     "articles": [
+        {
+            "title": "California sues OpenAI, alleging AI development lacked adequate safeguards - Breaking News, Latest News and Videos",
+            "summary_en": "The California Attorney General’s office has filed a lawsuit against OpenAI, alleging that the company failed to implement adequate safeguards during the development of its advanced AI models. The suit claims that these oversights have endangered the public, marking a significant legal challenge regarding AI responsibility.",
+            "link": "https://abcnews.com/Business/california-sues-openai-alleging-ai-development-lacked-adequate/story?id=138187223",
+            "timestamp": 1794859378000,
+            "date": "2026-11-16"
+        },
+        {
+            "title": "Google Finds Hackers Using AI Agents to Build and Run Exploits From Software Patches - The Hacker News",
+            "summary_en": "Google’s latest report highlights that hackers are increasingly using LLM-driven pipelines to reverse-engineer software patches and weaponize n-day vulnerabilities. By leveraging frameworks like Agent Zero, threat actors are compressing the window between patch disclosure and exploitation, while simultaneously profiting from 'LLMJacking' to resell compromised cloud resources.",
+            "link": "https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html",
+            "timestamp": 1794837600000,
+            "date": "2026-11-16"
+        },
         {
             "title": "OpenAI reportedly folds robotics team into core research - The Rundown AI",
             "summary_en": "OpenAI has reportedly integrated its robotics team into its core research division, signaling a strategic shift toward utilizing general-purpose models like GPT-6 Astra to control robotic systems. While internal staff have disputed reports of a formal reorganization, the move highlights an industry-wide effort to determine if foundation models can replace specialized hardware-focused AI.",
@@ -685,20 +699,6 @@
             "summary_en": "Amazon engineering leadership has updated its software developer guidelines to embrace the 'Renaissance Developer' model, which integrates AI tools with human judgment. While the company acknowledges that AI is fundamentally shifting engineering practices, it emphasizes that long-term outcomes and customer impact remain the core metrics for success.",
             "link": "https://www.aboutamazon.com/news/company-news/amazon-software-engineer-role-guideline-ai",
             "timestamp": 1793123814000,
-            "date": "2026-10-27"
-        },
-        {
-            "title": "Anthropic lays out drug R&D ambitions, risks in mammoth IPO filing - Fierce Biotech",
-            "summary_en": "In its recent IPO filing, Anthropic announced plans to pivot beyond software by building its own molecular biology lab and deploying AI agents to operate laboratory equipment. The company aims to leverage its 'Powerful AI' to accelerate drug discovery, though it acknowledges significant scientific and operational risks in this strategic expansion.",
-            "link": "https://www.fiercebiotech.com/biotech/anthropic-extols-ais-drug-rd-potential-including-risks-mammoth-ipo-filing",
-            "timestamp": 1793029474000,
-            "date": "2026-10-26"
-        },
-        {
-            "title": "Google’s Genie 4 world model adds audio, more realistic worlds, and real-time steering | TechCrunch - TechCrunch",
-            "summary_en": "Google DeepMind has introduced Genie 4, a world model capable of generating photorealistic, interactive environments with real-time audio and physics-based interactions. The model, now in research preview, integrates with Gemini to support advanced use cases like robotic simulation and rapid creative prototyping.",
-            "link": "https://techcrunch.com/2026/10/27/googles-genie-4-world-model-adds-audio-more-realistic-worlds-and-real-time-steering",
-            "timestamp": 1793118657000,
             "date": "2026-10-27"
         }
     ]

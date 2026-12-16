@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-15 22:51:06",
+    "last_update": "2026-12-16 14:06:30",
     "articles": [
+        {
+            "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development - Axios",
+            "summary_en": "A coalition of states has filed lawsuits against major AI labs, including OpenAI and Anthropic, seeking to halt the development of frontier artificial intelligence technologies.",
+            "link": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+            "timestamp": 1797422506000,
+            "date": "2026-12-16"
+        },
+        {
+            "title": "Apple is delaying its new AI listening features for Apple Watch over privacy concerns - Axios",
+            "summary_en": "Apple is postponing the release of new AI-powered listening features for the Apple Watch due to unresolved privacy and security considerations.",
+            "link": "https://www.axios.com/2026/12/14/apple-watch-siri-ai-features",
+            "timestamp": 1797332687000,
+            "date": "2026-12-15"
+        },
         {
             "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say - Reuters",
             "summary_en": "Nvidia has reportedly halted shipments of specific AI chips to China that were previously compliant with U.S. export regulations.",
@@ -685,20 +699,6 @@
             "summary_en": "Google Threat Intelligence reports that cyber adversaries have reached a critical inflection point by moving beyond manual prompting to using autonomous multi-agent frameworks like ARTEX and PentAGI. These tools enable threat actors to execute multi-stage intrusions at machine speed, automate vulnerability exploitation, and scale operations across the cybercrime spectrum.",
             "link": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
             "timestamp": 1794842949000,
-            "date": "2026-11-16"
-        },
-        {
-            "title": "California sues OpenAI, alleging AI development lacked adequate safeguards - Breaking News, Latest News and Videos",
-            "summary_en": "The California Attorney General’s office has filed a lawsuit against OpenAI, alleging that the company failed to implement adequate safeguards during the development of its advanced AI models. The suit claims that these oversights have endangered the public, marking a significant legal challenge regarding AI responsibility.",
-            "link": "https://abcnews.com/Business/california-sues-openai-alleging-ai-development-lacked-adequate/story?id=138187223",
-            "timestamp": 1794859378000,
-            "date": "2026-11-16"
-        },
-        {
-            "title": "Google Finds Hackers Using AI Agents to Build and Run Exploits From Software Patches - The Hacker News",
-            "summary_en": "Google’s latest report highlights that hackers are increasingly using LLM-driven pipelines to reverse-engineer software patches and weaponize n-day vulnerabilities. By leveraging frameworks like Agent Zero, threat actors are compressing the window between patch disclosure and exploitation, while simultaneously profiting from 'LLMJacking' to resell compromised cloud resources.",
-            "link": "https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html",
-            "timestamp": 1794837600000,
             "date": "2026-11-16"
         }
     ]
