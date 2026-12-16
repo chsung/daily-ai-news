@@ -1,6 +1,96 @@
 {
-    "last_update": "2026-12-16 07:33:17",
+    "last_update": "2026-12-16 22:49:29",
     "articles": [
+        {
+            "company": "Google",
+            "timestamp": 1797451200000,
+            "date": "2026-12-16",
+            "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+            "summary_kr": "구글은 실시간 음성 대화 능력을 대폭 강화한 'Gemini Live 1'과 다중 모달 동시 상호작용이 가능한 'Gemini Live Duplex 1'을 공개하며 AI 대화형 모델의 새로운 기준을 제시했습니다.",
+            "summary_en": "Google has introduced 'Gemini Live 1' and 'Gemini Live Duplex 1,' pushing the boundaries of AI communication with enhanced natural dialogue and real-time, full-duplex audiovisual interaction.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1797444000000,
+            "date": "2026-12-16",
+            "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+            "summary_kr": "구글은 Google Earth AI 기반의 예측 지리 공간 통찰력을 활용해 전염병 발생을 조기에 감지하고 공중 보건 대응 체계를 강화하는 'Outbreak Resilience' 이니셔티브를 발표했습니다.",
+            "summary_en": "Google has launched 'Outbreak Resilience,' an initiative leveraging predictive geospatial insights from Google Earth AI to enable early detection of disease outbreaks and strengthen public health preparedness.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1797440400000,
+            "date": "2026-12-16",
+            "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+            "summary_kr": "NVIDIA Holoscan Finance는 GPU 기반의 스트리밍 파이프라인을 통해 실시간 시장 데이터를 효율적으로 처리하고 복잡한 금융 리스크 분석을 가속화하는 솔루션을 제공합니다.",
+            "summary_en": "NVIDIA Holoscan Finance provides a GPU-accelerated framework that streamlines real-time market data processing and complex financial risk analytics through modular, reusable streaming pipelines.",
+            "link": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1797440400000,
+            "date": "2026-12-16",
+            "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+            "summary_kr": "엔비디아는 AI 에이전트용 플러그인과 스킬의 보안을 강화하기 위해 OCI 표준 기반의 패키징과 암호화된 디지털 서명 검증 체계를 도입했습니다.",
+            "summary_en": "NVIDIA is enhancing AI agent security by adopting OCI-based packaging and cryptographic signature verification to ensure the integrity and provenance of distributed skills and plugins.",
+            "link": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1797436800000,
+            "date": "2026-12-16",
+            "title": "Advancing frontier cyber defense with Gemini Titanium",
+            "summary_kr": "구글은 고도의 보안 환경에서 사이버 공격을 선제적으로 방어하기 위해 설계된 최첨단 보안 모델 '제미나이 티타늄(Gemini Titanium)'을 공개했습니다.",
+            "summary_en": "Google has introduced Gemini Titanium, a state-of-the-art cybersecurity model designed to provide advanced, end-to-end defense capabilities against increasingly automated AI-driven cyberattacks.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1797436800000,
+            "date": "2026-12-16",
+            "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+            "summary_kr": "엔비디아 젯슨(NVIDIA Jetson)은 강력한 엣지 컴퓨팅 성능과 다양한 오픈 모델을 결합하여 비전, 대화형 로봇, 영상 분석 등 고도화된 AI 프로젝트 구현을 지원합니다.",
+            "summary_en": "NVIDIA Jetson leverages powerful edge computing and diverse open models to enable the development of sophisticated AI projects, including computer vision, conversational robotics, and video analysis.",
+            "link": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1797379200000,
+            "date": "2026-12-16",
+            "title": "Advancing the Model Hardware Standard with Arm",
+            "summary_kr": "앤스로픽과 Arm은 AI 에이전트가 다양한 물리적 기기를 안전하게 제어할 수 있도록 하는 '모델 하드웨어 표준(MHS)'을 공동 개발하며 생태계를 확장하고 있습니다.",
+            "summary_en": "Anthropic and Arm are expanding the ecosystem for the Model Hardware Standard (MHS), an interface that enables AI agents to safely control and operate a wide range of physical devices.",
+            "link": "https://www.anthropic.com/news/model-hardware-standard-arm"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797379200000,
+            "date": "2026-12-16",
+            "title": "How Deutsche Telekom turns conversation into connection",
+            "summary_kr": "도이치 텔레콤은 OpenAI의 기술을 네트워크에 직접 통합하여 별도의 앱 설치 없이도 통화 중 실시간 언어 번역을 지원하는 '마젠타 AI 어시스턴트'를 출시했습니다.",
+            "summary_en": "Deutsche Telekom has integrated OpenAI's models directly into its network to launch the 'Magenta AI Assistant,' enabling seamless real-time voice translation during phone calls without requiring additional apps.",
+            "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797379200000,
+            "date": "2026-12-16",
+            "title": "How Brex is testing Daybreak to speed up security reviews",
+            "summary_kr": "브렉스(Brex)는 오픈AI의 데이브레이크(Daybreak)를 도입해 보안 검토의 효율성을 높이고, 오탐지를 줄임으로써 엔지니어들이 더욱 복잡한 보안 위협 대응에 집중할 수 있도록 했습니다.",
+            "summary_en": "Brex is leveraging OpenAI's Daybreak to accelerate security reviews and minimize false positives, allowing engineers to focus their expertise on complex, high-priority investigations.",
+            "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1793750400000,
+            "date": "2026-11-04",
+            "title": "Investigating vault particles with Claude",
+            "summary_kr": "앤스로픽은 클로드(Claude)를 활용해 원핵생물에서 발견된 볼트 입자의 최초 3D 구조를 규명했으며, 이는 미스터리로 남아있던 이 단백질 복합체의 생물학적 기능을 밝히는 중요한 진전이 될 것입니다.",
+            "summary_en": "Anthropic utilized Claude to determine the first 3D structure of a vault particle in prokaryotes, marking a significant advancement in unraveling the elusive biological function of this protein complex.",
+            "link": "https://www.anthropic.com/research/investigating-vault-particles-with-claude"
+        },
         {
             "company": "Google",
             "timestamp": 1797368400000,
@@ -810,96 +900,6 @@
             "summary_kr": "앤스로픽의 자레드 카플란은 AI 발전 속도 조절을 위해 사전 학습 손실값(pretraining loss)을 지표로 활용할 것을 제안하며, 이 지표의 장점과 함께 보완해야 할 한계점들을 분석했습니다.",
             "summary_en": "Anthropic's Jared Kaplan advocates for using pretraining loss as a metric to pace AI development, while outlining its advantages and addressing critical limitations in ensuring safe model oversight.",
             "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1796321321000,
-            "date": "2026-12-03",
-            "title": "A philosopher's take on AI: Responsibility must rest in human hands - Source EMEA",
-            "summary_kr": "마이크로소프트의 켄 아처는 철학자이자 컴퓨터 과학자로서 AI를 인간 지능의 확장으로 정의하며, AI 시스템 개발의 모든 책임은 기술적 주도권을 쥔 인간에게 있음을 강조합니다.",
-            "summary_en": "As both a philosopher and computer scientist, Microsoft's Ken Archer defines AI as an extension of human intelligence and asserts that ultimate responsibility for AI systems must rest with the humans who build them.",
-            "link": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1796320800000,
-            "date": "2026-12-03",
-            "title": "Try Pillowfort, an experimental game creation tool built with game creators",
-            "summary_kr": "구글은 제미나이(Gemini) 모델을 기반으로 텍스트와 스케치를 통해 2D·3D 게임을 제작하고 공유할 수 있는 실험적 AI 도구 'Pillowfort'를 공개했습니다.",
-            "summary_en": "Google has introduced 'Pillowfort,' an experimental AI-powered tool built with Gemini that enables users to create, remix, and share 2D and 3D games through text prompts and sketches.",
-            "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1796320800000,
-            "date": "2026-12-03",
-            "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
-            "summary_kr": "CUDA 13.5에 도입된 타일/SIMT 상호운용성 기능을 통해 개발자는 글로벌 메모리 통신 없이 타일 커널 내에서 직접 SIMT 라이브러리 함수를 호출하여 성능을 최적화할 수 있습니다.",
-            "summary_en": "CUDA 13.5 introduces Tile/SIMT interoperability, allowing developers to call SIMT library functions directly within tile kernels and eliminate the overhead of global memory intermediate exchanges.",
-            "link": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1796320604000,
-            "date": "2026-12-03",
-            "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
-            "summary_kr": "NVIDIA Mokka와 DSX Air 플랫폼은 실제 GPU 하드웨어 없이도 AI 인프라 소프트웨어 스택을 사전에 검증하고 시뮬레이션할 수 있게 하여 배포 전 안정성을 극대화합니다.",
-            "summary_en": "NVIDIA Mokka and the DSX Air platform enable pre-deployment validation and simulation of AI software stacks without requiring actual GPU hardware, significantly enhancing operational readiness.",
-            "link": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1796317200000,
-            "date": "2026-12-03",
-            "title": "The latest AI news we announced in November 2026",
-            "summary_kr": "구글은 2026년 11월, 추론과 속도를 최적화한 'Gemini 4' 시리즈와 실시간 세계 생성 모델 'Genie 4' 등을 공개하며 AI 인프라 및 서비스 생태계를 대폭 확장했습니다.",
-            "summary_en": "In November 2026, Google significantly expanded its AI ecosystem by launching the Gemini 4 series, optimized for both reasoning and speed, alongside the real-time world generation model, Genie 4.",
-            "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1796310000000,
-            "date": "2026-12-03",
-            "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
-            "summary_kr": "엔비디아는 휴머노이드, AMR 등 다양한 로봇의 내비게이션을 지원하기 위해 추론 기반 VLA 모델인 'Alpamayo 2 Edge for robotics'를 공개하고, 이를 맞춤형으로 최적화할 수 있는 파인튜닝 레시피를 함께 제공합니다.",
-            "summary_en": "NVIDIA has introduced 'Alpamayo 2 Edge for robotics,' a reasoning-based VLA model designed for diverse embodiments like humanoids and AMRs, alongside specialized fine-tuning recipes to enable generalized robot autonomy.",
-            "link": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796306400000,
-            "date": "2026-12-03",
-            "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-            "summary_kr": "인튜이트와 오픈AI가 공동 개발한 '나이트팰컨(NightFalcon)'은 AI를 활용해 복잡한 비즈니스 워크플로우 전반의 보안 취약점을 자동으로 탐지하고 해결책을 제시하는 시스템입니다.",
-            "summary_en": "Intuit and OpenAI have co-developed 'NightFalcon,' an AI-powered security system that automates the detection and remediation of vulnerabilities across complex business workflows.",
-            "link": "https://openai.com/business/customer-stories/intuit"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796299200000,
-            "date": "2026-12-03",
-            "title": "How we measure alignment",
-            "summary_kr": "OpenAI는 정적 평가, 운영 환경 관찰, AI 적대적 테스트라는 세 가지 접근법을 통합하여 AI 모델의 정렬 수준을 다각도로 측정하고 검증합니다.",
-            "summary_en": "OpenAI employs a multi-faceted approach to AI alignment, combining static evaluations, production environment monitoring, and adversarial AI-driven testing to measure and verify model reliability.",
-            "link": "https://openai.com/index/how-we-measure-alignment"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796284800000,
-            "date": "2026-12-03",
-            "title": "Pillsbury is rethinking access to its collective legal knowledge",
-            "summary_kr": "법무법인 필스버리는 AI를 활용해 방대한 과거 법률 데이터를 체계적으로 분석 및 공유함으로써 변호사들의 의사결정을 지원하고 업무 효율을 극대화하는 혁신을 추진하고 있습니다.",
-            "summary_en": "Pillsbury is leveraging AI to democratize access to its collective legal knowledge, enabling lawyers to make more informed decisions by efficiently analyzing and synthesizing firm-wide historical data.",
-            "link": "https://openai.com/business/customer-stories/pillsbury"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1796256000000,
-            "date": "2026-12-03",
-            "title": "Looking back on the 2026 midterms",
-            "summary_kr": "2026년 미국 중간선거 기간 동안 사용자들은 클로드(Claude)를 주로 투표 정보 확인 및 후보자 비교 등 중립적인 정보 탐색 용도로 활용했으며, 선거 관련 오남용 사례는 극히 드물었습니다.",
-            "summary_en": "During the 2026 US midterms, users primarily leveraged Claude as a neutral tool for accessing voting information and comparing candidates, with reports of election-related misuse being extremely rare.",
-            "link": "https://www.anthropic.com/research/2026-midterms"
         }
     ]
 }
