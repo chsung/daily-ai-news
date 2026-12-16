@@ -1,6 +1,159 @@
 {
-    "last_update": "2026-12-15 12:18:19",
+    "last_update": "2026-12-16 07:33:17",
     "articles": [
+        {
+            "company": "Google",
+            "timestamp": 1797368400000,
+            "date": "2026-12-15",
+            "title": "Gemini Decision 2: A frontier decision model",
+            "summary_kr": "구글이 차세대 의사결정 모델 'Gemini Decision 2'를 출시했습니다. 이 모델은 기존 모델 대비 향상된 다중 모달 및 장문맥 추론 성능과 낮은 API 지연 시간을 제공하며, 비용 효율적인 비즈니스 자동화 의사결정을 지원합니다.",
+            "summary_en": "Google has launched 'Gemini Decision 2,' a frontier decision model featuring improved multimodal and long-context reasoning capabilities, reduced API latency, and enhanced cost-efficiency for business automation tasks.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1797357600000,
+            "date": "2026-12-15",
+            "title": "Lyria 4: Evolving music generation into co-production",
+            "summary_kr": "구글의 신규 음악 모델 'Lyria 4'는 노래의 구조를 사전에 기획하고 사용자의 녹음본을 기반으로 부분적인 수정 및 편집이 가능하게 하여, 일회성 생성 방식을 넘어선 진정한 음악적 공동 작업 환경을 제공합니다.",
+            "summary_en": "Google's new 'Lyria 4' music model evolves AI generation into collaborative production by planning structured song layouts and allowing granular, timestamped edits based on user-provided audio references.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1797357600000,
+            "date": "2026-12-15",
+            "title": "Introducing Lyria 4 in Google Flow Music",
+            "summary_kr": "구글은 음악 생성 모델 'Lyria 4'를 공개하여 사용자가 허밍이나 녹음 파일을 기반으로 정밀한 음악 편집, 스템 분리 및 스타일 변환을 수행할 수 있도록 지원하며, 책임 있는 AI 개발을 위해 워터마크 기술과 저작권 보호 정책을 강화했습니다.",
+            "summary_en": "Google has introduced 'Lyria 4', an advanced music generation model that enables precise audio editing, stem manipulation, and cross-genre adaptation, while prioritizing creative responsibility through built-in SynthID watermarking and copyright protection measures.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1797357600000,
+            "date": "2026-12-15",
+            "title": "Announcing the first research projects selected for REPLIQA",
+            "summary_kr": "구글은 양자 컴퓨팅과 AI를 생명과학에 접목하기 위한 'REPLIQA' 프로그램을 출범하고, 5개 주요 대학과 함께 양자 생물학, 센싱 및 시뮬레이션 분야의 첫 연구 프로젝트 6건을 선정했습니다.",
+            "summary_en": "Google has launched the REPLIQA program to integrate quantum computing and AI into life sciences, announcing its first six research projects across five leading universities to advance quantum biology, sensing, and simulation.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1797357600000,
+            "date": "2026-12-15",
+            "title": "A more helpful creative agent in Google Flow",
+            "summary_kr": "구글은 AI Ultra 구독자를 대상으로 최대 60초 분량의 다중 샷 영상을 기획부터 편집, 후반 작업까지 통합적으로 지원하는 더욱 강력한 'Google Flow' 에이전트를 공개했습니다.",
+            "summary_en": "Google has introduced a powerful, upgraded Google Flow agent for AI Ultra subscribers that enables end-to-end production of multi-shot videos up to 60 seconds within a single creative workflow.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797357600000,
+            "date": "2026-12-15",
+            "title": "The judgement bubble",
+            "summary_kr": "슈퍼인텔리전스 시대에도 조언을 전달받고 처리하는 데 드는 비용과 인지적 부하로 인해 인간의 고유한 판단 영역인 '판단 거품(judgement bubble)'은 경제적·실용적 이유로 반드시 남을 것입니다.",
+            "summary_en": "Even in the era of superintelligence, the 'judgement bubble'—a domain of personal agency—will persist because the communication costs and cognitive overhead of delegating every decision outweigh the marginal benefits of AI guidance.",
+            "link": "https://openai.com/index/the-judgement-bubble"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797357600000,
+            "date": "2026-12-15",
+            "title": "Dynamic Weird Machine Programming",
+            "summary_kr": "AI가 타겟의 실시간 상태를 파악해 페이로드를 동적으로 최적화하는 '동적 위어드 머신 프로그래밍' 기술의 등장으로, 기존에 어렵다고 여겨졌던 취약점들의 공격 성공률이 획기적으로 높아졌습니다. 보안 담당자들은 이러한 AI 기반 공격 위협을 반영하여 취약점 우선순위 평가 모델과 CVSS 점수를 재검토해야 합니다.",
+            "summary_en": "The emergence of 'dynamic weird machine programming,' where AI dynamically customizes payloads based on a target's real-time state, significantly increases the reliability of previously difficult exploits. Defenders must now re-evaluate vulnerability prioritization and CVSS scores to account for this enhanced AI-driven exploitability.",
+            "link": "https://openai.com/index/dynamic-weird-machine-programming"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1797357600000,
+            "date": "2026-12-15",
+            "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+            "summary_kr": "마이크로소프트의 DirectX 셰이더 모델 6.10을 통한 신경망 연산 가속화와 엔비디아의 RTX Mega Geometry 기술을 활용한 고해상도 그래픽 구현이 게임 개발의 새로운 핵심으로 떠오르고 있습니다.",
+            "summary_en": "Game development is being transformed by DirectX Shader Model 6.10, which enables neural network acceleration in HLSL, and NVIDIA's RTX Mega Geometry, which allows ray tracing to utilize full-detail Nanite meshes.",
+            "link": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1797355800000,
+            "date": "2026-12-15",
+            "title": "How Gemini 4 is helping scientists accelerate their research",
+            "summary_kr": "구글의 AI 에이전트 플랫폼 '안티그래비티(Antigravity)'와 제미나이 모델이 연구 과정을 자동화하여 양자 물리학 및 단백질 구조 예측 등 과학적 난제 해결을 가속화하고 있습니다.",
+            "summary_en": "Google's 'Antigravity' AI agent platform, powered by Gemini models, is accelerating scientific breakthroughs by automating research workflows in fields like quantum physics and protein structure prediction.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1797350400000,
+            "date": "2026-12-15",
+            "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+            "summary_kr": "엔비디아의 Nemotron 3.5 Decision은 AI 에이전트의 의사결정 과정을 최적화하여 속도와 정확성을 동시에 잡은 전문 모델로, 반복적인 판단 업무를 효율적으로 처리합니다.",
+            "summary_en": "NVIDIA's Nemotron 3.5 Decision is an optimized model designed to handle agentic decision-making tasks with industry-leading speed and accuracy, significantly enhancing AI efficiency.",
+            "link": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1797346800000,
+            "date": "2026-12-15",
+            "title": "How scientists really use AI, according to new data",
+            "summary_kr": "구글과 MIT의 연구에 따르면, 과학자들은 AI를 통해 연구 시간을 대폭 절감하고 복잡한 난제를 해결하고 있으나, 연구 결과의 검증과 실험 단계가 새로운 병목 구간으로 떠오르고 있습니다.",
+            "summary_en": "New research from Google and MIT reveals that scientists are leveraging AI to significantly save time and solve complex problems, while simultaneously identifying physical experimentation and validation as the new primary bottlenecks in research.",
+            "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1797343200000,
+            "date": "2026-12-15",
+            "title": "3 things we learned from 60 million AI interactions",
+            "summary_kr": "구글의 ATLAS 2.0 데이터에 따르면 AI는 전 세계적으로 빠르게 확산하며 젊은 층과 다양한 직군에서 일상적인 업무와 학습의 도구로 자리 잡고 있으나, 여전히 인터넷 접근성이 도입의 가장 큰 격차 요인으로 나타났습니다.",
+            "summary_en": "Google's ATLAS 2.0 report reveals that AI is rapidly diffusing across global workforces and demographics, particularly among young adults, while highlighting that internet access, rather than user demand, remains the primary barrier to widespread adoption.",
+            "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797321600000,
+            "date": "2026-12-15",
+            "title": "How Meesho lets AI clear low-risk pull requests",
+            "summary_kr": "인도의 이커머스 기업 미쇼(Meesho)는 GPT-4o 기반의 코드 리뷰 시스템 'mReview'를 도입해 저위험 변경 사항은 AI가 자동 승인하고, 고위험 사항은 인간 엔지니어가 검토하도록 하여 개발 효율성을 최적화했습니다.",
+            "summary_en": "Indian e-commerce platform Meesho has implemented 'mReview,' an AI-powered system that automates code reviews for low-risk changes while reserving human oversight for complex, high-risk tasks to enhance development efficiency.",
+            "link": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797314400000,
+            "date": "2026-12-15",
+            "title": "AI use is accelerating. So is the gap between companies.",
+            "summary_kr": "기업들의 AI 활용이 급증하고 있으나, 최상위권 기업과 일반 기업 간의 AI 생산성 격차는 오히려 6개월 만에 4.9배에서 8.1배로 크게 확대되었습니다. 특히 AI 에이전트를 단순 작업 보조가 아닌 복합적 업무 수행의 핵심 동력으로 활용하는 기업들이 비약적인 효율성 증대를 실현하고 있습니다.",
+            "summary_en": "While enterprise AI adoption is accelerating, the performance gap between frontier firms and typical companies has widened significantly from 4.9x to 8.1x in just six months. The disparity is driven by frontier firms transitioning from basic AI use to leveraging autonomous AI agents for complex, large-scale workflows.",
+            "link": "https://openai.com/index/enterprise-ai-in-2027"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1797292800000,
+            "date": "2026-12-15",
+            "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+            "summary_kr": "Anthropic, OpenAI, Meta는 러시아군이 AI와 소셜 미디어를 악용해 외국인 용병을 기만적으로 모집하던 조직을 적발하고 차단했습니다. 이번 사례는 AI 모델이 인신매매 및 불법 병력 모집과 같은 악의적인 운영의 자동화 도구로 활용될 위험성을 보여줍니다.",
+            "summary_en": "Anthropic, OpenAI, and Meta have disrupted a deceptive recruitment operation that used AI and social media to lure foreign nationals into fighting for Russia. This incident highlights the growing risk of AI models being exploited to automate malicious activities like human trafficking and illegal military recruitment.",
+            "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1797292800000,
+            "date": "2026-12-15",
+            "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+            "summary_kr": "앤스로픽은 프론티어 AI 기업 내부에 외부 평가 기관(IVO)을 상주시켜 안전성을 검증하는 의무화 법안 도입을 촉구하며, 이를 위한 7가지 정책 원칙을 제시했습니다.",
+            "summary_en": "Anthropic is advocating for legislation to mandate the embedding of independent evaluators within frontier AI companies and has proposed seven policy principles to ensure effective, risk-focused safety oversight.",
+            "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1793577600000,
+            "date": "2026-11-02",
+            "title": "Progress on provable inference for large language models",
+            "summary_kr": "앤스로픽은 AI 모델의 응답이 특정 모델에서 생성되었음을 수학적으로 보장하는 'FlashProve' 시스템을 공개하며, zkSNARK 기술을 통해 검증 효율성을 획기적으로 개선했습니다.",
+            "summary_en": "Anthropic has introduced 'FlashProve,' a system that leverages zkSNARKs to provide cryptographic proofs of AI inference, significantly improving verification efficiency and ensuring output authenticity.",
+            "link": "https://www.anthropic.com/research/provable-inference"
+        },
         {
             "company": "Anthropic",
             "timestamp": 1797292800000,
@@ -747,159 +900,6 @@
             "summary_kr": "2026년 미국 중간선거 기간 동안 사용자들은 클로드(Claude)를 주로 투표 정보 확인 및 후보자 비교 등 중립적인 정보 탐색 용도로 활용했으며, 선거 관련 오남용 사례는 극히 드물었습니다.",
             "summary_en": "During the 2026 US midterms, users primarily leveraged Claude as a neutral tool for accessing voting information and comparing candidates, with reports of election-related misuse being extremely rare.",
             "link": "https://www.anthropic.com/research/2026-midterms"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1796249468000,
-            "date": "2026-12-02",
-            "title": "Microsoft's Commitment to Safe, Transparent AI in Schools",
-            "summary_kr": "마이크로소프트는 교육 현장에서 AI의 안전성과 투명성을 보장하기 위해 미국교사연맹과 국가 AI 안전 표준을 체결하고, 교육용 AI 제품의 작동 원리와 통제권을 명시한 가이드북을 발간했습니다.",
-            "summary_en": "Microsoft has committed to safe and transparent AI in education by signing a national safety standard with the American Federation of Teachers and releasing a guide to provide schools with clear control over AI product functionality and student data.",
-            "link": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796241600000,
-            "date": "2026-12-02",
-            "title": "The demand for frontier intelligence",
-            "summary_kr": "최근 기업 내 최첨단 추론 모델에 대한 수요가 급증하고 있으며, 특히 기술 부서와 벤치마크 성능 향상이 두드러진 직무를 중심으로 모델 활용도가 빠르게 증가하고 있습니다.",
-            "summary_en": "Demand for frontier reasoning models in business is surging, with usage growth closely tied to technical roles and areas where AI benchmark performance has shown the most significant improvements.",
-            "link": "https://openai.com/index/the-demand-for-frontier-intelligence"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796241600000,
-            "date": "2026-12-02",
-            "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-            "summary_kr": "리브어네스트(Leave a Nest)의 CIO 조지 요시다는 OpenAI의 AI 에이전트 '닷(dot)'을 도입하여 사내 업무 프로세스를 자동화하고, 발표 자료 오류 수정 및 사용자별 ChatGPT 사용량 관리 등 생산성을 혁신했습니다.",
-            "summary_en": "Leave a Nest CIO George Yoshida enhanced operational productivity by integrating OpenAI's 'dot' AI agents to automate tasks, ranging from flagging document errors to streamlining ChatGPT usage management within Slack.",
-            "link": "https://openai.com/business/customer-stories/leave-a-nest"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1796234400000,
-            "date": "2026-12-02",
-            "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
-            "summary_kr": "CodonFM 5B 모델은 코돈 단위의 학습을 통해 단백질 발현 효율을 최적화하고 질병 관련 동의 돌연변이를 정밀하게 예측하여 차세대 RNA 치료제 설계를 가속화합니다.",
-            "summary_en": "CodonFM 5B accelerates next-generation RNA therapeutic design by optimizing protein expression and accurately predicting disease-relevant synonymous variants through codon-level modeling.",
-            "link": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1796230800000,
-            "date": "2026-12-02",
-            "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
-            "summary_kr": "구글이 실시간 대화 지연 시간을 대폭 줄이고 추론 성능과 번역 정확도를 크게 향상시킨 'Gemini 4 Live'와 'Gemini 4 Live Translate'를 공개했습니다.",
-            "summary_en": "Google has introduced Gemini 4 Live and Gemini 4 Live Translate, which significantly reduce latency while enhancing reasoning capabilities and real-time translation accuracy.",
-            "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1796230800000,
-            "date": "2026-12-02",
-            "title": "See what 14 builders are making with Gemini 4 models",
-            "summary_kr": "구글은 복잡한 추론부터 빠른 실행까지 최적화된 세 가지 Gemini 4 모델을 출시했으며, 개발자들은 이를 활용해 3D 시뮬레이션, 게임, 데이터 도구 등 창의적인 결과물을 빠르게 구현하고 있습니다.",
-            "summary_en": "Google has introduced three Gemini 4 models optimized for varying tasks, enabling developers to rapidly create diverse applications ranging from complex 3D simulations to interactive data tools.",
-            "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1796224200000,
-            "date": "2026-12-02",
-            "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
-            "summary_kr": "NVIDIA Groq 3 LPX는 결정론적 아키텍처와 온칩 SRAM을 활용해 양자 오류 수정(QEC) 디코딩에 필수적인 초저지연 및 고성능 추론을 실현합니다.",
-            "summary_en": "NVIDIA Groq 3 LPX leverages its deterministic architecture and on-chip SRAM to achieve the ultra-low latency and high-performance inference required for real-time quantum error correction (QEC) decoding.",
-            "link": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796198400000,
-            "date": "2026-12-02",
-            "title": "Joint statement on transition to post-quantum cryptography",
-            "summary_kr": "OpenAI는 미국 정부의 권고에 따라 양자 내성 암호(PQC)로의 조속한 전환을 강력히 지지하며, 전 세계 조직들의 안전한 이행을 지원하고 있습니다.",
-            "summary_en": "OpenAI strongly supports the U.S. government's push for a swift transition to NIST post-quantum cryptography (PQC) standards and is actively assisting organizations in implementing these security measures.",
-            "link": "https://openai.com/index/joint-statement-post-quantum-cryptography"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796173500000,
-            "date": "2026-12-02",
-            "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-            "summary_kr": "OpenAI와 Salesforce가 파트너십을 확대하여 ChatGPT에 Salesforce 워크플로우를 통합하고, 실무자들에게 ChatGPT Enterprise와 Codex를 제공하여 업무 효율성을 극대화합니다.",
-            "summary_en": "OpenAI and Salesforce are expanding their partnership to integrate Salesforce workflows into ChatGPT and provide developers and knowledge workers with access to ChatGPT Enterprise and Codex to boost operational efficiency.",
-            "link": "https://openai.com/index/expanding-our-salesforce-partnership"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1796169600000,
-            "date": "2026-12-02",
-            "title": "Joint statement on transition to post-quantum cryptography",
-            "summary_kr": "빅테크 기업들이 미국 정부의 권고에 따라 양자 내성 암호(PQC)로의 신속한 전환을 지지하며, 인터넷 전반에 걸친 보안 표준 도입에 협력하기로 했습니다.",
-            "summary_en": "Major tech companies have issued a joint statement supporting the U.S. government’s mandate to transition to NIST Post-Quantum Cryptography (PQC) standards to secure the internet against future quantum threats.",
-            "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1796169600000,
-            "date": "2026-12-02",
-            "title": "Wellbeing and AI use: A study of 2,000 Claude users",
-            "summary_kr": "앤스로픽의 2,000명 사용자 대상 연구 결과, AI 사용량보다는 사용자의 '의도적 활용' 여부가 삶의 만족도 및 심리적 웰빙과 더 밀접한 관련이 있는 것으로 나타났습니다.",
-            "summary_en": "A study of 2,000 Claude users indicates that intentional AI usage, rather than the amount of time spent, is more strongly correlated with higher life satisfaction and psychological well-being.",
-            "link": "https://www.anthropic.com/research/wellbeing-ai-use"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796169600000,
-            "date": "2026-12-02",
-            "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-            "summary_kr": "고대디(GoDaddy)는 오픈AI의 '데이브레이크(Daybreak)' 모델을 도입하여 코드 검토, 취약점 분석 및 모의 해킹을 자동화함으로써 보안 리스크를 효과적으로 관리하고 제품 개발 속도를 높이고 있습니다.",
-            "summary_en": "GoDaddy is leveraging OpenAI's Daybreak models to automate code reviews, vulnerability triage, and red teaming, successfully balancing rapid product development with robust, AI-driven security testing.",
-            "link": "https://openai.com/business/customer-stories/godaddy"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796169600000,
-            "date": "2026-12-02",
-            "title": "Momentic builds software tests that adapt as products change",
-            "summary_kr": "Momentic는 최신 AI 모델을 활용해 제품 변화에 맞춰 자동으로 테스트를 수정하고 버그를 탐지하는 자율형 AI QA 솔루션을 제공하여 소프트웨어 테스트 자동화의 한계를 극복합니다.",
-            "summary_en": "Momentic overcomes the limitations of traditional test automation by utilizing advanced AI models to provide self-maintaining test suites and autonomous QA agents that detect bugs and adapt to product changes.",
-            "link": "https://openai.com/business/customer-stories/momentic"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796169600000,
-            "date": "2026-12-02",
-            "title": "Bringing dots to more people in ChatGPT",
-            "summary_kr": "OpenAI가 능동적인 개인 비서 '닷(Dots)'의 글로벌 서비스 범위를 대폭 확대하고, 결제 및 멀티채널 연동 등 실무 지원 기능을 강화하여 사용자 생산성을 극대화합니다.",
-            "summary_en": "OpenAI has expanded the availability of its proactive personal assistant 'Dots' globally while enhancing its capabilities, including secure checkout and cross-platform integration, to streamline user productivity.",
-            "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1796139600000,
-            "date": "2026-12-01",
-            "title": "AI adoption takes a culture of change, not just training | The Microsoft Cloud Blog",
-            "summary_kr": "AI 도입의 성공은 단순한 기술 교육이 아닌 조직 문화의 변화에 달려 있으며, 지속적인 학습 체계 구축, 참여형 커뮤니티 활성화, 명확한 책임 소재 확보가 필수적입니다.",
-            "summary_en": "Successful AI adoption requires a cultural shift beyond simple training, focusing on continuous learning paths, peer-driven participation, and clear organizational ownership.",
-            "link": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1796158094000,
-            "date": "2026-12-01",
-            "title": "Designing tomorrow's airport journeys with the help of Microsoft Copilot  - Source EMEA",
-            "summary_kr": "daa International은 마이크로소프트 코파일럿을 도입하여 복잡한 공항 설계 및 물류 최적화 과정을 획기적으로 단축하고, 전문 인력이 고부가가치 업무에 집중할 수 있는 환경을 구축했습니다.",
-            "summary_en": "daa International has integrated Microsoft Copilot to significantly accelerate complex airport design and logistics, allowing its expert staff to focus on high-value client advisory work.",
-            "link": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1796155085000,
-            "date": "2026-12-01",
-            "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
-            "summary_kr": "NVIDIA는 에이전트 보안을 위한 의사결정 모델의 지연 시간을 획기적으로 줄이기 위해 Vera Rubin 플랫폼에 Groq 3 LPX를 도입하여, 기존 하드웨어 대비 20배 빠른 보안 검증 성능을 구현했습니다.",
-            "summary_en": "NVIDIA has integrated the Groq 3 LPX into its Vera Rubin platform to minimize latency in agentic security, delivering up to 20x faster decision-model processing compared to standard industry hardware.",
-            "link": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx"
         }
     ]
 }
