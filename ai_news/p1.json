@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-16 14:06:30",
+    "last_update": "2026-12-16 22:33:28",
     "articles": [
+        {
+            "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters",
+            "summary_en": "Four U.S. states have filed lawsuits against major American and Chinese AI companies, seeking the implementation of independent safety oversight.",
+            "link": "https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16",
+            "timestamp": 1797448125000,
+            "date": "2026-12-16"
+        },
+        {
+            "title": "Building planetary resilience against disease outbreaks - Google Research",
+            "summary_en": "Google Research has launched the 'Outbreak Resilience' initiative, utilizing Google Earth AI and Gemini-powered spatial reasoning to help public health partners forecast disease hotspots and preemptively allocate resources.",
+            "link": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
+            "timestamp": 1797458157000,
+            "date": "2026-12-16"
+        },
+        {
+            "title": "Anthropic Confirms Arm Helped Build AI Hardware Standard - The Defiant",
+            "summary_en": "Anthropic has confirmed that it collaborated with Arm to develop a new technical standard for AI hardware.",
+            "link": "https://thedefiant.io/frontier/ai/anthropic-confirms-arm-helped-build-ai-hardware-standard",
+            "timestamp": 1797441270000,
+            "date": "2026-12-16"
+        },
         {
             "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development - Axios",
             "summary_en": "A coalition of states has filed lawsuits against major AI labs, including OpenAI and Anthropic, seeking to halt the development of frontier artificial intelligence technologies.",
@@ -678,27 +699,6 @@
             "summary_en": "AWS has launched a governed AI-driven development lifecycle (AI-DLC) utilizing specialized agents—Kiro, AWS Security Agent, and AWS DevOps Agent—to help financial institutions meet strict DORA compliance requirements. This workflow enables faster code delivery by automating security scans and release readiness checks while maintaining human oversight and traceable evidence for all production changes.",
             "link": "https://aws.amazon.com/blogs/devops/a-governed-ai-driven-development-lifecycle-for-financial-services-with-kiro-and-aws-frontier-agents",
             "timestamp": 1794850393000,
-            "date": "2026-11-16"
-        },
-        {
-            "title": "At SC26, Nvidia debuts new Rubin HPC chip, scientific research libraries - SiliconANGLE",
-            "summary_en": "Nvidia unveiled the Rubin HPC chip, slated for a 2028 release, which features over 50,000 CUDA cores and sparse data acceleration to significantly enhance high-performance scientific simulations. The company also expanded its CUDA-X library suite with new specialized tools for astrophysics and cellular biology research.",
-            "link": "https://siliconangle.com/2026/11/16/nvidia-debuts-new-rubin-hpc-chip-scientific-research-libraries",
-            "timestamp": 1794879900000,
-            "date": "2026-11-17"
-        },
-        {
-            "title": "Nvidia launches Nemotron for Science to help researchers build AI agents for discovery - t2ONLINE",
-            "summary_en": "Nvidia launched Nemotron for Science, a toolkit comprising the Nemotron 3.5 Super VL model and the LitmusBench v0.2 chemistry dataset to help researchers develop specialized AI agents for drug discovery and protein design. Early adopters like Lila Sciences and Terray Therapeutics report that the model achieves high-performance results at significantly lower inference costs compared to existing frontier models.",
-            "link": "https://t2online.in/tech/tech-news/nvidia-launches-nemotron-for-science-to-help-researchers-build-ai-agents-for-discovery/2009296",
-            "timestamp": 1794898920000,
-            "date": "2026-11-17"
-        },
-        {
-            "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold - Google Cloud",
-            "summary_en": "Google Threat Intelligence reports that cyber adversaries have reached a critical inflection point by moving beyond manual prompting to using autonomous multi-agent frameworks like ARTEX and PentAGI. These tools enable threat actors to execute multi-stage intrusions at machine speed, automate vulnerability exploitation, and scale operations across the cybercrime spectrum.",
-            "link": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
-            "timestamp": 1794842949000,
             "date": "2026-11-16"
         }
     ]
