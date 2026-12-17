@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-17 09:29:17",
+    "last_update": "2026-12-17 19:38:11",
     "articles": [
+        {
+            "title": "Anthropic reveals trove of biological targets identified by AI - Axios",
+            "summary_en": "Anthropic has released a collection of biological targets discovered through its artificial intelligence research capabilities.",
+            "link": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science",
+            "timestamp": 1797527953000,
+            "date": "2026-12-17"
+        },
+        {
+            "title": "Introducing Muse Realtime Voice - Meta AI",
+            "summary_en": "Meta has introduced Muse Realtime Voice, a cost-efficient speech-to-speech model that achieves an Artificial Analysis index score of 87 at a competitive price of $1.41 per hour. The model enables fluid agentic conversations with asynchronous delegation, allowing background processing while maintaining active interaction.",
+            "link": "https://research.meta.ai/blog/muse-realtime-voice",
+            "timestamp": 1797530253000,
+            "date": "2026-12-17"
+        },
+        {
+            "title": "Nvidia to establish new AI cybersecurity research team in Israel - The Jewish Chronicle",
+            "summary_en": "Nvidia is set to launch a dedicated AI cybersecurity research team based in Israel.",
+            "link": "https://www.thejc.com/news/israel/nvidia-to-establish-new-ai-cybersecurity-research-team-in-israel-r1705m7d",
+            "timestamp": 1797505533000,
+            "date": "2026-12-17"
+        },
         {
             "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI - BBC",
             "summary_en": "Attorneys general from four US states have filed a lawsuit against major AI firms, seeking to mandate independent safety oversight and hold companies strictly liable for the risks posed by 'ultrahazardous' AI models. The complaint demands that 10% of computing power be redirected toward safety research to prevent potential threats to public safety and privacy.",
@@ -679,27 +700,6 @@
             "link": "https://cryptoslate.com/anthropics-claude-completes-16-hour-human-research-job-in-under-3-hours",
             "timestamp": 1795015842000,
             "date": "2026-11-18"
-        },
-        {
-            "title": "Microsoft launches MAI Code 2 models to challenge OpenAI and Anthropic in AI coding - InfoWorld",
-            "summary_en": "Microsoft has introduced the MAI Code 2 and MAI Code 2 Flash models to strengthen its developer ecosystem and reduce reliance on external providers like OpenAI and Anthropic. These models target enterprise coding tasks and demonstrate high competitive performance at significantly lower price points than current industry alternatives.",
-            "link": "https://www.infoworld.com/article/4250152/microsoft-launches-mai-code-2-models-to-challenge-openai-and-anthropic-in-ai-coding.html",
-            "timestamp": 1795002323000,
-            "date": "2026-11-18"
-        },
-        {
-            "title": "'Essentially unusable': OpenAI launches GPT-6.2 Astra and Sol to negative reception from AI power users - VentureBeat",
-            "summary_en": "OpenAI’s newly released GPT-6.2 Astra and Sol models have faced significant backlash from power users who described them as 'unusable' due to inconsistencies in delegated work, creative tasks, and long-horizon project management. While Astra features a 20% price reduction for its API, critics highlighted a persistent 'house style' and difficulty in maintaining momentum during complex multi-step workflows.",
-            "link": "https://venturebeat.com/technology/essentially-unusable-openai-launches-gpt-6-2-astra-and-sol-to-negative-reception-from-ai-power-users",
-            "timestamp": 1794954820000,
-            "date": "2026-11-17"
-        },
-        {
-            "title": "NVIDIA Launches Open Science AI Models and 50,000-Question Chemistry Dataset for Research Agents - CDO Magazine",
-            "summary_en": "NVIDIA has released 'Nemotron for Science,' an open-source model suite and a 50,000-question chemistry dataset designed to accelerate specialized AI agent development for drug discovery and protein design. By providing these resources via Hugging Face, NVIDIA aims to help researchers improve model reasoning in scientific workflows while emphasizing the critical need for domain-specific data governance.",
-            "link": "https://www.cdomagazine.tech/aiml/nvidia-launches-open-science-ai-models-and-50000-question-chemistry-dataset-for-research-agents",
-            "timestamp": 1794864000000,
-            "date": "2026-11-16"
         }
     ]
 }
