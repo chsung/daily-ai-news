@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-18 09:20:02",
+    "last_update": "2026-12-18 19:37:36",
     "articles": [
+        {
+            "title": "Google (GOOGL.US) accelerates its on-device AI strategy: partnering with Intel, NVIDIA, and Apple to improve the local execution efficiency of Gemma models. - Moomoo",
+            "summary_en": "Google is advancing its on-device AI strategy by collaborating with Intel, NVIDIA, and Apple. This partnership aims to optimize the local execution and efficiency of the Gemma model family.",
+            "link": "https://www.moomoo.com/news/post/1007984563/google-googlus-accelerates-its-on-device-ai-strategy-partnering-with",
+            "timestamp": 1797563065000,
+            "date": "2026-12-18"
+        },
+        {
+            "title": "T-Mobile Expands Claude Across Engineering to Speed T-Life Development - Unite.AI",
+            "summary_en": "T-Mobile has integrated Anthropic’s Claude across its engineering workflows to map complex systems, accelerate code generation through its NexCode platform, and expedite production issue resolution via its MIRA tool. These AI-driven improvements have doubled the T-Life app’s release cadence and reduced root-cause analysis time from days to minutes.",
+            "link": "https://www.unite.ai/t-mobile-expands-claude-across-engineering-to-speed-t-life-development",
+            "timestamp": 1797532803000,
+            "date": "2026-12-17"
+        },
+        {
+            "title": "Google Research Unveils Model Specializer, an Autonomous Agent That Fine-Tunes LLMs in Under 90 Minutes - MLQ.ai",
+            "summary_en": "Google Research has introduced Model Specializer, an autonomous agent designed to fine-tune Large Language Models in under 90 minutes.",
+            "link": "https://mlq.ai/news/google-research-unveils-model-specializer-an-autonomous-agent-that-fine-tunes-llms-in-under-90-minutes",
+            "timestamp": 1797614720000,
+            "date": "2026-12-18"
+        },
         {
             "title": "Anthropic offers $100m in grants to test AI-generated biology - BBC",
             "summary_en": "Anthropic has released hundreds of AI-generated biological theories in its 'Claude Conjectures' catalog and is offering $100 million in research grants to scientists who validate them. The initiative aims to leverage AI's pattern-recognition capabilities to accelerate scientific discovery, with initial lab testing already confirming four findings, including a new family of DNA-cutting enzymes.",
@@ -678,27 +699,6 @@
             "summary_en": "The US Congress has released a list of Chinese firms currently seeking to acquire advanced Nvidia chips. This move highlights ongoing legislative efforts to monitor and restrict the flow of high-end semiconductor technology to China.",
             "link": "https://www.scmp.com/news/china/diplomacy/article/3375135/us-congress-releases-list-chinese-firms-seeking-nvidia-chips",
             "timestamp": 1795131970000,
-            "date": "2026-11-19"
-        },
-        {
-            "title": "A game you cannot win unless you have a quantum computer - Google Research",
-            "summary_en": "Google Research demonstrated 'quantum contextuality' using its Willow quantum processor, proving that quantum systems can outperform classical limits in complex tasks. By winning the 'magic square game' 98.3% of the time across 105 qubits, the research establishes a new benchmark for measuring quantum hardware reliability.",
-            "link": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer",
-            "timestamp": 1795120452000,
-            "date": "2026-11-19"
-        },
-        {
-            "title": "What comes after AGI? - Google DeepMind",
-            "summary_en": "Google DeepMind is shifting focus toward the transition from Artificial General Intelligence (AGI) to Artificial General Superintelligence (ASI), which could drastically accelerate scientific and economic breakthroughs. The researchers emphasize that ASI is characterized by the ability to consistently outperform large groups of human experts across virtually all cognitive tasks.",
-            "link": "https://institute.deepmind.com/essays/what-comes-after-agi",
-            "timestamp": 1795099810000,
-            "date": "2026-11-19"
-        },
-        {
-            "title": "Anthropic’s IPO filing reveals a strategy to undercut its AI rivals - Fast Company",
-            "summary_en": "Anthropic's IPO filing outlines a competitive strategy centered on 'compute multipliers'—algorithmic improvements that maximize training and inference efficiency. By increasing its total effective compute, Anthropic aims to reduce operational costs and undercut rivals on pricing for enterprise AI services.",
-            "link": "https://www.fastcompany.com/91640634/anthropics-ipo-filing-reveals-a-strategy-to-undercut-its-ai-rivals",
-            "timestamp": 1795108193000,
             "date": "2026-11-19"
         }
     ]
