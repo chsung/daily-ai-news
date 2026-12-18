@@ -1,6 +1,105 @@
 {
-    "last_update": "2026-12-17 20:05:02",
+    "last_update": "2026-12-18 20:11:29",
     "articles": [
+        {
+            "company": "NVIDIA",
+            "timestamp": 1797613200000,
+            "date": "2026-12-18",
+            "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+            "summary_kr": "NVIDIA Dynamo 1.8.0은 추론 엔진을 별도의 컨테이너에서 실행하는 사이드카 방식을 도입하여, 엔진과 시스템 간의 결합도를 낮추고 성능을 향상하며 독립적인 업데이트를 가능하게 합니다.",
+            "summary_en": "NVIDIA Dynamo 1.8.0 introduces a sidecar deployment model that runs inference engines in separate containers, enabling independent updates, improved performance, and decoupled system integration.",
+            "link": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1797609600000,
+            "date": "2026-12-18",
+            "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+            "summary_kr": "구글은 2026년 에이전트 시대의 도래에 맞춰 제미나이(Gemini) 모델의 성능을 고도화하고 로보틱스, 사이버 보안 등 다양한 분야에서 책임감 있는 혁신을 실현하며 인류의 생산성 향상을 견인하고 있습니다.",
+            "summary_en": "Google has advanced the agentic era in 2026 by scaling its Gemini model family and delivering breakthroughs in robotics and cybersecurity, all while maintaining a strong commitment to responsible AI development.",
+            "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1797609600000,
+            "date": "2026-12-18",
+            "title": "Introducing Gemini Helium",
+            "summary_kr": "구글이 새롭게 선보인 'Gemini Helium'은 이전 모델 대비 비용과 효율성을 최적화하면서도 코딩 및 업무 수행 속도와 정확도를 대폭 개선한 고성능 경량 AI 모델입니다.",
+            "summary_en": "Google's new 'Gemini Helium' is a high-performance, efficient model designed to deliver superior coding speed, cost-effectiveness, and reliable multi-step workflow automation.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797593400000,
+            "date": "2026-12-18",
+            "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+            "summary_kr": "OpenAI는 AI 에이전트가 연구 설계 과정에 깊숙이 관여함에 따라 연구자들의 통제력과 이해도가 낮아질 위험을 경고하며, 기술적 효율성과 인간의 감독 사이의 균형을 유지하는 것이 중요하다고 강조합니다.",
+            "summary_en": "OpenAI highlights the risks of diminished human oversight as AI agents increasingly influence research design decisions, emphasizing the critical need to balance agent-driven efficiency with human understanding and accountability.",
+            "link": "https://openai.com/index/human-oversight-of-ai-research"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797580800000,
+            "date": "2026-12-18",
+            "title": "How we built Intelligent UI in ChatGPT",
+            "summary_kr": "OpenAI는 ChatGPT의 응답 경험을 고도화하기 위해 기존의 텍스트 기반 Markdown을 넘어, 맞춤형 UI를 실시간으로 생성하고 렌더링하는 'Intelligent UI' 시스템을 도입했습니다.",
+            "summary_en": "OpenAI has introduced the 'Intelligent UI' system to move beyond Markdown, enabling ChatGPT to dynamically generate and render custom, platform-native interfaces for more expressive and interactive user responses.",
+            "link": "https://openai.com/index/how-we-built-intelligent-ui"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797580800000,
+            "date": "2026-12-18",
+            "title": "Introducing GPT-Live-1.2 with full-duplex video",
+            "summary_kr": "OpenAI는 실시간 영상과 음성을 동시에 처리하는 풀듀플렉스(full-duplex) 모델 'GPT-Live-1.2'를 출시하여 ChatGPT의 실시간 시각적 상호작용 및 추론 능력을 대폭 강화했습니다.",
+            "summary_en": "OpenAI has launched 'GPT-Live-1.2,' a model featuring native full-duplex video support that enables real-time, simultaneous processing of audio and visual data for enhanced interactive capabilities.",
+            "link": "https://openai.com/index/introducing-gpt-live-1-2"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797552000000,
+            "date": "2026-12-18",
+            "title": "Market beyond your means",
+            "summary_kr": "ChatGPT for Marketing은 다양한 마케팅 도구와 데이터를 연동하여 브랜드 맥락에 최적화된 캠페인 기획부터 제작, 성과 분석까지 전 과정을 자동화해 효율을 극대화합니다.",
+            "summary_en": "ChatGPT for Marketing integrates with existing tools and brand data to automate the end-to-end process from campaign planning and content creation to performance measurement, enabling teams to scale their ambition.",
+            "link": "https://openai.com/index/market-beyond-your-means"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1797526800000,
+            "date": "2026-12-17",
+            "title": "Here’s how we help cities time traffic lights to cut emissions.",
+            "summary_kr": "구글의 '그린 라이트(Green Light)' 이니셔티브는 AI와 구글 지도 데이터를 활용해 도시의 신호 체계를 최적화함으로써 교통 정체와 탄소 배출을 줄입니다.",
+            "summary_en": "Google's 'Green Light' initiative leverages AI and Google Maps data to optimize urban traffic signal timing, effectively reducing traffic stops and carbon emissions.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1797465600000,
+            "date": "2026-12-17",
+            "title": "Progress on FlashProve: New features and improved efficiency",
+            "summary_kr": "앤스로픽은 AI 모델의 무결성과 안전성을 암호학적으로 검증하는 'FlashProve'의 업데이트를 통해 추론 속도를 30배 향상하고, 모델 아키텍처 은닉 및 긴 컨텍스트 윈도우 지원 기능을 추가했습니다.",
+            "summary_en": "Anthropic has updated 'FlashProve' to enhance AI model integrity, achieving a 30x increase in proof throughput while introducing architecture hiding and support for significantly longer context windows.",
+            "link": "https://www.anthropic.com/research/progress-on-flashprove"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1793923200000,
+            "date": "2026-11-06",
+            "title": "Teaching AI to build scientific models",
+            "summary_kr": "과학적 모델링의 진정한 가치는 데이터의 단순 재현이 아닌 시스템에 대한 근본적인 통찰을 얻는 데 있으며, AI 역시 결과물 제공을 넘어 과학적 이해를 도출하는 도구가 되어야 합니다.",
+            "summary_en": "The true value of scientific modeling lies in gaining fundamental insight rather than merely reproducing data, and AI must evolve beyond generating models to facilitating deep scientific understanding.",
+            "link": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1793923200000,
+            "date": "2026-11-06",
+            "title": "The components of agent memory",
+            "summary_kr": "AI 에이전트의 기억 체계는 인간의 뇌가 수면 중 경험을 통합하는 방식과 유사하게, 유휴 시간을 활용해 로그를 재구성하고 학습하는 '드림(Dreaming)' 과정을 통해 지속적인 지식으로 정착됩니다.",
+            "summary_en": "AI agent memory leverages a 'dreaming' process, mimicking the human brain's consolidation of experiences during rest, to reorganize logs and integrate persistent knowledge during idle compute time.",
+            "link": "https://www.anthropic.com/research/components-of-agent-memory"
+        },
         {
             "company": "Microsoft",
             "timestamp": 1797537741000,
@@ -801,105 +900,6 @@
             "summary_kr": "NVIDIA가 개발한 AI 에뮬레이터 STRATA는 기존 물리 기반 기후 모델 대비 50배 높은 에너지 효율로 전 지구적 폭풍 시뮬레이션을 가능하게 합니다.",
             "summary_en": "NVIDIA's AI emulator, STRATA, enables global storm-resolving simulations with 50x greater energy efficiency than traditional physics-based models.",
             "link": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1796744022000,
-            "date": "2026-12-08",
-            "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
-            "summary_kr": "아마존의 신규 1.1조 파라미터 모델인 'Amazon Ergo'는 엔비디아의 블랙웰 및 베라 루빈 아키텍처에 최적화된 기술을 통해 복잡한 장기 코딩 에이전트 작업을 효율적으로 처리합니다.",
-            "summary_en": "Amazon's new 1.1T parameter model, Amazon Ergo, leverages optimizations for NVIDIA's Blackwell and Vera Rubin architectures to efficiently scale complex, long-running agentic coding workflows.",
-            "link": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1796739710000,
-            "date": "2026-12-08",
-            "title": "AI safety can't wait—We need bold action now to protect the public - The Official Microsoft Blog",
-            "summary_kr": "AI 기술의 급격한 발전이 인간의 통제 범위를 벗어날 위험이 커짐에 따라, 마이크로소프트는 기술 혁신과 안전을 보장하기 위해 강력한 국제적 협력과 포괄적인 정부 차원의 규제 마련을 촉구합니다.",
-            "summary_en": "As AI development increasingly outpaces human control, Microsoft calls for urgent international cooperation and robust government regulation to balance rapid innovation with public safety.",
-            "link": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796716800000,
-            "date": "2026-12-08",
-            "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-            "summary_kr": "Perplexity는 GPT-6 모델 기반의 'Computer' 플랫폼을 통해 복잡한 업무를 자동화하고, 자체 개발 과정에서는 Codex와 Daybreak를 활용해 생산성과 보안을 강화하고 있습니다.",
-            "summary_en": "Perplexity is enhancing its agentic platform 'Computer' with GPT-6 models to automate complex tasks, while leveraging Codex and Daybreak to streamline software development and strengthen security infrastructure.",
-            "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796706000000,
-            "date": "2026-12-08",
-            "title": "Millennium expands access to OpenAI models and expertise",
-            "summary_kr": "글로벌 투자사 밀레니엄(Millennium)이 오픈AI와의 다년간 협력을 확대하여 자사 운영 및 연구 전반에 최첨단 AI 모델과 전문 기술을 적극 도입합니다.",
-            "summary_en": "Global investment firm Millennium is deepening its collaboration with OpenAI through a multiyear agreement to integrate advanced AI models and expertise into its research and operational workflows.",
-            "link": "https://openai.com/index/millennium-expands-openai-access"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1796688000000,
-            "date": "2026-12-08",
-            "title": "A new dwarf planet, hidden in public data",
-            "summary_kr": "천문학자들이 기존 공개 관측 데이터를 활용한 '시프트 앤 스택(shift-and-stack)' 기법을 통해 태양계 해왕성 너머에 숨겨져 있던 새로운 왜소행성 후보를 발견했습니다.",
-            "summary_en": "Astronomers have discovered a new dwarf planet candidate hidden beyond Neptune by applying the 'shift-and-stack' technique to publicly available telescope archival data.",
-            "link": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1796666400000,
-            "date": "2026-12-07",
-            "title": "Pomelli can now turn your photos and video clips into short promo videos.",
-            "summary_kr": "구글 랩스의 AI 마케팅 도구 '포멜리(Pomelli)'가 사진과 영상을 활용해 고품질 홍보 영상을 자동 생성하는 세 가지 새로운 기능을 공개했습니다.",
-            "summary_en": "Google Labs has updated its AI marketing tool, Pomelli, with new features that automatically transform photos and video clips into professional promotional content.",
-            "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1796601600000,
-            "date": "2026-12-07",
-            "title": "Can coding agents accelerate social science?",
-            "summary_kr": "코딩 에이전트 도입은 사회과학 연구의 데이터 처리 생산성을 높이지만, 연구의 질적 향상이나 논문 산출량 증가로 이어지기에는 데이터 확보 및 집필 등 다른 병목 구간이 존재합니다.",
-            "summary_en": "While coding agents significantly boost productivity in data-related tasks for social scientists, they do not yet translate into higher output or quality, as core research bottlenecks like data acquisition and writing remain.",
-            "link": "https://www.anthropic.com/research/social-science-rct"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1796343780000,
-            "date": "2026-12-04",
-            "title": "Microsoft Quantum | The quantum entanglement story hidden in AI’s recent breakthroughs in complexity theory",
-            "summary_kr": "AI가 최근 복잡도 이론의 난제인 행렬 곱셈 지수(ω=2.37)를 해결하며 수학적 발전을 견인하고 있으며, 이러한 계산의 효율성은 양자 얽힘의 측정 원리와 수학적으로 동일한 텐서 구조를 공유하고 있습니다.",
-            "summary_en": "AI is driving significant breakthroughs in complexity theory by solving key problems like the matrix multiplication exponent, revealing that the mathematics of computational efficiency is fundamentally linked to the physics of quantum entanglement.",
-            "link": "https://quantum.microsoft.com/en-us/insights/blogs/quantum-entanglement-story-hidden-in-recent-ai-breakthroughs"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1796313600000,
-            "date": "2026-12-03",
-            "title": "Modernizing Finance for the AI Era: Four Lessons from Microsoft’s Transformation Journey - Source Asia",
-            "summary_kr": "마이크로소프트는 재무 분야의 AI 전환을 성공시키기 위해 데이터 신뢰성 확보, 프로세스 재설계, 보안 및 규정 준수, 그리고 조직 문화 정립이라는 네 가지 핵심 요소가 필수적이라고 강조합니다.",
-            "summary_en": "Microsoft emphasizes that successful AI transformation in finance requires four fundamentals: building a trusted data foundation, redesigning processes for business outcomes, ensuring security and compliance, and fostering a strong organizational culture.",
-            "link": "https://news.microsoft.com/source/asia/2026/12/02/modernizing-finance-for-the-ai-era-four-lessons-from-microsofts-transformation-journey"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1792972800000,
-            "date": "2026-10-26",
-            "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
-            "summary_kr": "AI 선도 기업 앤스로픽(Anthropic)이 나스닥 상장을 위해 미국 증권거래위원회(SEC)에 S-1 서류를 제출하며 기업공개(IPO) 절차를 본격화했습니다.",
-            "summary_en": "Leading AI firm Anthropic has officially initiated its IPO process by filing a registration statement (Form S-1) with the SEC for a Nasdaq listing.",
-            "link": "https://www.anthropic.com/news/s1-sec"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796461200000,
-            "date": "2026-12-05",
-            "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-            "summary_kr": "OpenAI와 Anthropic은 기존 암호 체계의 수학적 취약점을 발견하여 미국 정부와 협력 중이며, 양사는 2027년 상반기까지 자체 시스템을 양자 내성 암호로 조기 전환할 계획입니다.",
-            "summary_en": "OpenAI and Anthropic have identified mathematical vulnerabilities in current cryptographic standards and are collaborating with the U.S. government to accelerate the transition to post-quantum cryptography by early 2027.",
-            "link": "https://openai.com/index/joint-statement-recent-advances-cryptography"
         }
     ]
 }
