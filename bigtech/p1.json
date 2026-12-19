@@ -1,6 +1,51 @@
 {
-    "last_update": "2026-12-18 20:11:29",
+    "last_update": "2026-12-19 19:23:20",
     "articles": [
+        {
+            "company": "Anthropic",
+            "timestamp": 1797552000000,
+            "date": "2026-12-18",
+            "title": "Expanding our safeguards on AI research",
+            "summary_kr": "앤스로픽은 AI가 스스로 강력한 알고리즘을 찾아내는 '지능 폭발'과 기술 유출을 방지하기 위해 차세대 모델부터 대규모 언어 모델(LLM) 사전 학습 관련 연구 기능을 제한하기로 했습니다.",
+            "summary_en": "Anthropic is restricting AI research capabilities related to LLM pretraining in future models to prevent 'intelligence explosions' and the uncontrolled spread of powerful AI optimization algorithms.",
+            "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797552000000,
+            "date": "2026-12-18",
+            "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+            "summary_kr": "어번던스 웰스 카운슬러는 ChatGPT와 코드 등 AI 도구를 활용해 단순 사무 업무를 자동화하고, 지능형 에이전트를 통해 실시간 문제 해결 및 효율적인 자산 관리 워크플로우를 구축했습니다.",
+            "summary_en": "Abundance Wealth Counselors has integrated ChatGPT and AI-driven tools to automate administrative tasks, build custom workflows, and leverage intelligent agents for proactive problem-solving and enhanced wealth management efficiency.",
+            "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797552000000,
+            "date": "2026-12-18",
+            "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+            "summary_kr": "Qodo는 최신 GPT 모델 도입을 통해 코드 리뷰 속도를 1.5배 높이고 토큰 사용량을 50% 절감했으며, 버그 탐지 정확도를 개선하여 기업의 개발 효율성을 크게 높였습니다.",
+            "summary_en": "Qodo has enhanced its code review platform by integrating advanced OpenAI models, resulting in 1.5x faster reviews, a 50% reduction in token usage, and a 20% increase in actionable bug findings.",
+            "link": "https://openai.com/business/customer-stories/qodo"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797552000000,
+            "date": "2026-12-18",
+            "title": "From better models to faster inference with Etched",
+            "summary_kr": "OpenAI와 Etched의 협업을 통해 AI 모델이 학습 데이터에 없던 새로운 하드웨어 아키텍처용 커널을 수 시간 만에 개발하고 최적화하여, 기존의 수개월이 걸리던 하드웨어 최적화 과정을 혁신적으로 단축했습니다.",
+            "summary_en": "OpenAI and Etched demonstrated that AI models can autonomously develop and optimize kernels for unseen hardware architectures in hours, significantly accelerating performance tuning that previously required months of manual engineering.",
+            "link": "https://openai.com/index/faster-inference-with-etched"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1794182400000,
+            "date": "2026-11-09",
+            "title": "Testing Claude on real-world electronics design",
+            "summary_kr": "최신 Claude 모델은 향상된 기하학적 추론 능력을 바탕으로 회로 설계부터 펌웨어 작성 및 물리적 시제품 제작까지 전자 기기 개발의 전 과정을 성공적으로 수행할 수 있게 되었습니다.",
+            "summary_en": "The latest Claude model demonstrates significant advancements in geometric reasoning, enabling the end-to-end design and successful prototyping of complex electronic hardware.",
+            "link": "https://www.anthropic.com/research/claude-electronics-design"
+        },
         {
             "company": "NVIDIA",
             "timestamp": 1797613200000,
@@ -855,51 +900,6 @@
             "summary_kr": "엔비디아는 AI 팩토리의 GPU 노드 상태를 표준화된 방식으로 진단하여 분산 학습의 효율성을 높이고 장애를 방지하는 'NVIDIA Health Validation' 툴킷을 공개했습니다.",
             "summary_en": "NVIDIA has introduced the 'NVIDIA Health Validation' toolkit to standardize GPU node diagnostics in AI factories, effectively preventing performance bottlenecks and downtime in distributed training workloads.",
             "link": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796752800000,
-            "date": "2026-12-08",
-            "title": "Scaling a coordinated response to critical vulnerabilities",
-            "summary_kr": "AI를 활용해 소프트웨어의 취약점 발견 및 분석 속도를 획기적으로 높이고, 업계 간 긴밀한 협력을 통해 패치 배포 전까지의 대응 시간을 단축하는 보안 생태계를 구축하고 있습니다.",
-            "summary_en": "AI is accelerating the discovery and analysis of critical software vulnerabilities, while fostering industry-wide collaboration to enhance defensive response times before patches are deployed.",
-            "link": "https://openai.com/index/vulnerability-response-with-ai"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1796750694000,
-            "date": "2026-12-08",
-            "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
-            "summary_kr": "NVIDIA Parabricks와 DeepSAP은 GPU 가속 및 pangenome 분석을 통해 유전체 및 전사체 분석의 정확도를 높이고 참조 편향 문제를 해결하여 정밀 의료의 효율성을 극대화합니다.",
-            "summary_en": "NVIDIA Parabricks and DeepSAP enhance the accuracy of genomic and transcriptomic analysis through GPU acceleration and pangenome mapping, effectively mitigating reference bias to advance precision medicine.",
-            "link": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1796749200000,
-            "date": "2026-12-08",
-            "title": "Bringing Nano Banana 3 to Google Flow",
-            "summary_kr": "구글 플로우(Google Flow)는 정밀한 이미지 편집 기능과 새로운 도구를 갖춘 '나노 바나나 3(Nano Banana 3)'를 출시하여 크리에이터의 작업 효율성과 디자인 제어력을 크게 향상했습니다.",
-            "summary_en": "Google Flow has introduced 'Nano Banana 3' along with advanced image editing tools, empowering creators with enhanced precision, layer control, and high-quality visual output.",
-            "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1796749200000,
-            "date": "2026-12-08",
-            "title": "Nano Banana 3 brings precise creative control to your images",
-            "summary_kr": "Nano Banana 3는 이미지 내 객체 인식 및 레이어 분리 기술을 통해 사용자가 정밀하고 일관된 수정 작업을 수행할 수 있도록 지원하는 차세대 이미지 생성 모델입니다.",
-            "summary_en": "Nano Banana 3 is a next-generation image model that enables precise, step-by-step creative control through advanced object recognition, native layering, and improved consistency.",
-            "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1796749200000,
-            "date": "2026-12-08",
-            "title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
-            "summary_kr": "NVIDIA가 개발한 AI 에뮬레이터 STRATA는 기존 물리 기반 기후 모델 대비 50배 높은 에너지 효율로 전 지구적 폭풍 시뮬레이션을 가능하게 합니다.",
-            "summary_en": "NVIDIA's AI emulator, STRATA, enables global storm-resolving simulations with 50x greater energy efficiency than traditional physics-based models.",
-            "link": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency"
         }
     ]
 }
