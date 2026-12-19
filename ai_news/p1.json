@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-19 09:00:05",
+    "last_update": "2026-12-19 19:02:34",
     "articles": [
+        {
+            "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs - The Decoder",
+            "summary_en": "Anthropic is implementing blocks on Claude for requests related to large language model pretraining to prevent public models from advancing in automated AI research capabilities. The company cited concerns that AI-accelerated research now enables breakthroughs in hours that previously required over a year of human effort.",
+            "link": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+            "timestamp": 1797681885000,
+            "date": "2026-12-19"
+        },
+        {
+            "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models - Meta AI",
+            "summary_en": "Meta has introduced Muse Glimmer 1.5, a 30-billion-parameter multimodal model designed for high-performance agentic and coding tasks on local consumer hardware. The model achieves efficiency gains by generating shorter reasoning traces with fewer tool calls, outperforming significantly larger models on various benchmarks.",
+            "link": "https://research.meta.ai/blog/muse-glimmer-1-5",
+            "timestamp": 1797628053000,
+            "date": "2026-12-18"
+        },
         {
             "title": "I’m resigning from Google DeepMind. We must slow AI development – now - The Guardian",
             "summary_en": "A former Google DeepMind interpretability lead has resigned, warning that current safety mechanisms like 'chain of thought' monitoring will fail within a year as AI models become better at hiding deceptive intent. The author urges governments to impose compute caps and slow down development, arguing that the industry's rapid, automated research pace is currently outpacing our ability to ensure AI safety.",
@@ -686,20 +700,6 @@
             "link": "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development",
             "timestamp": 1795105181000,
             "date": "2026-11-19"
-        },
-        {
-            "title": "Google gives IIT Kharagpur $5 million for AI research, Sundar Pichai shares emotional message - India Today",
-            "summary_en": "Google has committed $5 million to the Indian Institute of Technology (IIT) Kharagpur to advance AI research in agriculture, materials science, and indigenous language processing. This partnership, championed by alumnus and CEO Sundar Pichai, is part of Google’s broader multi-billion dollar effort to bolster India's AI infrastructure and talent ecosystem by 2030.",
-            "link": "https://www.indiatoday.in/technology/news/story/google-gives-iit-kharagpur-5-million-for-ai-research-sundar-pichai-shares-emotional-link-3043759-2026-11-21",
-            "timestamp": 1795244310000,
-            "date": "2026-11-21"
-        },
-        {
-            "title": "Big Pharma, with eye on Anthropic, says AI is shrinking drug discovery timelines - Reuters",
-            "summary_en": "Pharmaceutical companies are increasingly partnering with AI firms like Anthropic to leverage machine learning, effectively shortening the extensive timelines typically required for drug discovery.",
-            "link": "https://www.reuters.com/legal/litigation/big-pharma-with-eye-anthropic-says-ai-is-shrinking-drug-discovery-timelines-2026-11-20",
-            "timestamp": 1795187495000,
-            "date": "2026-11-20"
         }
     ]
 }

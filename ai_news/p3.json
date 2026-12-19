@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-19 09:00:05",
+    "last_update": "2026-12-19 19:02:34",
     "articles": [
+        {
+            "title": "Samsung executives meet OpenAI CEO Sam Altman on AI strategy - Korea JoongAng Daily",
+            "summary_en": "Samsung executives and SK Group Chairman Chey Tae-won held strategic discussions with OpenAI CEO Sam Altman regarding the future of enterprise AI and infrastructure collaboration. These talks highlight Samsung's ongoing efforts to supply high bandwidth memory chips for OpenAI’s global 'Stargate' data center project while integrating generative AI across its corporate management systems.",
+            "link": "https://www.koreajoongangdaily.com/business/samsung-sk-and-openai-chief-discuss-ais-impact-on-future-business-strategies/12948294",
+            "timestamp": 1793428756000,
+            "date": "2026-10-31"
+        },
+        {
+            "title": "Anthropic's IPO filing shows how it's boosting biotech research - Business Insider",
+            "summary_en": "Anthropic is prioritizing the life sciences sector in its IPO strategy, leveraging its Claude AI models for drug discovery and biological research as part of a long-term goal to accelerate medical innovation. The company has already begun heavy investment in the field, including the acquisition of Coefficient Bio, the establishment of a molecular biology lab, and strategic partnerships with major pharmaceutical firms like Eli Lilly.",
+            "link": "https://www.businessinsider.com/anthropic-ipo-filing-boosting-biotech-research-2026-10",
+            "timestamp": 1793445000000,
+            "date": "2026-10-31"
+        },
         {
             "title": "Samsung executives meet OpenAI's Altman to discuss AI strategy - The Korea Herald",
             "summary_en": "Samsung executives met with OpenAI CEO Sam Altman to discuss AI transformation across corporate management, marking a deepening partnership that extends from memory chip supply to enterprise-wide AI deployment. This collaboration follows Samsung’s ongoing internal initiative to train its workforce in generative AI and integrate OpenAI’s enterprise solutions into its global operations.",
@@ -685,20 +699,6 @@
             "summary_en": "Nvidia introduced SoL-Pi, an auto-research loop framework that optimizes coding agents by reducing token traffic requirements by up to 49%.",
             "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNTU5X254UFg1Ukk1VndZMnp6cDZmSmNUNkZwcktKWjNUUG44Zk5OZGVPelRtSWxrZTZvdW4tZnFDcDV2Y3dyTzVEV0hwUzNBYlEzVmdDdHF3UXh4M0p2eUdtU3lZTUNadU9TQ0o4NmNsS3hrVFFKaWJyS3BRdWVSVmctd2VCS0HSAYwBQVVfeXFMTktfNlN6SkxzR2ZOSE1UU0hSbWh3d0UwNDFjTnNkSHVqWHh0dl9BNTd6X1NlMWRTLVA3cGt4d1lyYWpnZVN4T0JKLWxoSHdFRnFZOTRhZWtBdmdkZUlsMXRBOVAtMjFfSkgyUlFPbHMwcXZGSElLaWFQUE9PNjJ5dE1UMEp4Q3NYN2dZcGQ?oc=5",
             "timestamp": 1790053483000,
-            "date": "2026-09-22"
-        },
-        {
-            "title": "Nvidia establishes Israeli research group focused on AI for medicine and science - calcalistech.com",
-            "summary_en": "Nvidia is establishing a dedicated research group in Israel to advance the development of artificial intelligence applications tailored for the medical and scientific sectors.",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WME1ORVY5SFFXdGNuNkxaRUVVamVNSVB1dm1WUDNhbDZGWU9qUFhDUm1JQ2ZETXJpNDZ0ZjBwUWZ1THlNMTRwZWpyanhHR05iaUhkMzFwQzNweHFIQWk0SXNTNVFXUEl2bEE?oc=5",
-            "timestamp": 1790142720000,
-            "date": "2026-09-23"
-        },
-        {
-            "title": "Google 뉴스 - UK Parliament",
-            "summary_en": "The UK Parliament is actively monitoring and deliberating on the ongoing developments and regulatory implications surrounding Google News.",
-            "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPbUdva1dCZHBxOEFPWnFEeGRmOTU3ZDNsSEYyOVlOcEEyS3R1OFNRWnRRSFE1Mkxta1JwVVBQVlNjaGhzNmIzb2F3bUFtbEhtYVJGSW5GRGt2X09LWXRWUm9XaVU5U2w2OGd1eG1zYy1VbG1wYUNwd2RRcVU1SzhOOGhyOXNVaC1lYlVKeTNMQUVJdmRSMlJMcWZJTUpJcUtxU1ZPS0Y0REVHLXRVUE5fcUI1bk1CUFVxUUFFVTlTNGxHYXUwSHFTTXVhWl84X1pZRU9iVk8xYWVVYkxSZFFoYVJxM20wMDZGQ2VpdnJiVXpVV0tqS2tZLXpLU3RJOGdIdlg1cnNFN2Z3YVNfaUFzZTFlS0tkcXBtXzJsWnFfNHZZQ2FfMFZnV0RyTlpxbDFjeUhjX2dTb2xncGMy?oc=5",
-            "timestamp": 1790108100000,
             "date": "2026-09-22"
         }
     ]
