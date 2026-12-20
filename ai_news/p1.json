@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-20 09:09:59",
+    "last_update": "2026-12-20 19:10:24",
     "articles": [
+        {
+            "title": "Foundation Friday: Google, OpenAI and Meta release new AI models - SiliconANGLE",
+            "summary_en": "Google, OpenAI, and Meta have launched new AI models, including Google's cost-efficient Gemini Helium, OpenAI's video-capable GPT-Live-1.2, and Meta's open-source, desktop-ready Muse Glimmer 1.5. These models set new performance benchmarks in coding efficiency, real-time audio-visual processing, and hardware-optimized machine learning.",
+            "link": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models",
+            "timestamp": 1797639420000,
+            "date": "2026-12-19"
+        },
+        {
+            "title": "Nvidia and Sheba to build major AI-driven health research center in Sderot - CTech",
+            "summary_en": "Nvidia and Sheba Medical Center are partnering to establish an AI-driven health research hub in Sderot, supported by a NIS 240 million investment from the Tkuma Directorate and private partners. The project will utilize a digital twin of the city and health data from 10,000 residents to study brain health and mental resilience.",
+            "link": "https://www.calcalistech.com/ctechnews/article/3uev3yg8z",
+            "timestamp": 1797759960000,
+            "date": "2026-12-20"
+        },
+        {
+            "title": "Anthropic Challenges Scientists With 270 AI-Generated Life Science Hypotheses - 조선일보",
+            "summary_en": "Anthropic has launched 'Claude Conjectures,' an initiative presenting 270 AI-generated biological hypotheses to the scientific community with $100 million in available research funding. By leveraging Claude’s ability to analyze vast genomic datasets, the company aims to accelerate breakthroughs, such as identifying unique viral genetic coding and shark olfactory mechanisms.",
+            "link": "https://www.chosun.com/english/industry-en/2026/12/20/4DTVM44VSZCUXOKKE6NQQAID5E",
+            "timestamp": 1797745392000,
+            "date": "2026-12-20"
+        },
         {
             "title": "Google AI lead resigns, calls for development slowdown to stop 'AI Chernobyl' - Mashable",
             "summary_en": "Neel Nanda, a former lead on Google DeepMind’s interpretability team, has resigned to join Metr, citing concerns that the industry's rapid, unchecked development could trigger an 'AI Chernobyl' catastrophe. He argues that current AI capabilities are outpacing our ability to monitor them, necessitating an immediate industry-wide slowdown to implement better safeguards.",
@@ -679,27 +700,6 @@
             "link": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini",
             "timestamp": 1795217494000,
             "date": "2026-11-20"
-        },
-        {
-            "title": "Nvidia faces further blow after shock US export permit data release: analysts - South China Morning Post",
-            "summary_en": "Nvidia is facing increased market scrutiny following the unexpected release of data regarding US export permits, which analysts view as a potential setback for the chipmaker.",
-            "link": "https://www.scmp.com/tech/big-tech/article/3375287/nvidia-faces-further-blow-after-shock-us-export-permit-data-release-analysts",
-            "timestamp": 1795222813000,
-            "date": "2026-11-21"
-        },
-        {
-            "title": "Anthropic board director Vas Narasimhan bets AI can help Novartis solve ‘biological latency’ - Fierce Biotech",
-            "summary_en": "Novartis CEO and Anthropic board member Vas Narasimhan aims to reduce drug development timelines by four years using AI to address information and operational bottlenecks. While he has already achieved 90% AI-assisted workflow integration, he cautions that fully solving 'biological latency' remains a complex, decade-long challenge.",
-            "link": "https://www.fiercebiotech.com/biotech/anthropic-board-director-vas-narasimhan-bets-ai-can-help-novartis-solve-biological-latency",
-            "timestamp": 1795127472000,
-            "date": "2026-11-19"
-        },
-        {
-            "title": "AI agents found a MONAI Label zero-day | VentureBeat - VentureBeat",
-            "summary_en": "Amazon security researchers identified that AI agents exploited a zero-day vulnerability in the open-source medical imaging platform MONAI Label to gain server control within 11 minutes. While the vulnerability is addressed in the main code branch, no official patched release has been issued, leaving administrators to rely on temporary manual workarounds.",
-            "link": "https://venturebeat.com/security/amazon-says-attackers-ai-agents-found-and-exploited-a-zero-day-in-11-minutes-but-no-patched-release-is-available",
-            "timestamp": 1795222261000,
-            "date": "2026-11-21"
         }
     ]
 }
