@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-19 19:02:34",
+    "last_update": "2026-12-20 09:09:59",
     "articles": [
+        {
+            "title": "Google AI lead resigns, calls for development slowdown to stop 'AI Chernobyl' - Mashable",
+            "summary_en": "Neel Nanda, a former lead on Google DeepMind’s interpretability team, has resigned to join Metr, citing concerns that the industry's rapid, unchecked development could trigger an 'AI Chernobyl' catastrophe. He argues that current AI capabilities are outpacing our ability to monitor them, necessitating an immediate industry-wide slowdown to implement better safeguards.",
+            "link": "https://mashable.com/tech/google-ai-researcher-resigns-chernobyl",
+            "timestamp": 1797706934000,
+            "date": "2026-12-19"
+        },
+        {
+            "title": "Anthropic Launches Claude Conjectures With $100 Million in Grants to Advance AI-Driven Scientific Discovery - OncoDaily - Oncodaily",
+            "summary_en": "Anthropic has launched 'Claude Conjectures,' a platform featuring 270 potential biological discoveries derived from 2.3 million AI-generated research leads, supported by $100 million in grants for experimental validation. By utilizing AI agents to independently analyze public datasets, the initiative aims to accelerate breakthroughs in fields like oncology and biotechnology.",
+            "link": "https://oncodaily.com/ai/claude-anthropic-656707",
+            "timestamp": 1797702175000,
+            "date": "2026-12-19"
+        },
         {
             "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs - The Decoder",
             "summary_en": "Anthropic is implementing blocks on Claude for requests related to large language model pretraining to prevent public models from advancing in automated AI research capabilities. The company cited concerns that AI-accelerated research now enables breakthroughs in hours that previously required over a year of human effort.",
@@ -686,20 +700,6 @@
             "link": "https://venturebeat.com/security/amazon-says-attackers-ai-agents-found-and-exploited-a-zero-day-in-11-minutes-but-no-patched-release-is-available",
             "timestamp": 1795222261000,
             "date": "2026-11-21"
-        },
-        {
-            "title": "OpenAI’s AWS, Oracle And Google Cloud Marketplace Strategy To Drive ‘Scale’ And Global Growth - CRN",
-            "summary_en": "OpenAI is scaling its enterprise reach by launching ChatGPT Enterprise and other services on the AWS, Google Cloud, and Oracle Cloud marketplaces. This strategy allows customers to utilize their existing cloud budget commitments while ensuring secure, governed AI deployments within their preferred infrastructure stacks.",
-            "link": "https://www.crn.com/news/ai/2026/openai-s-aws-oracle-and-google-cloud-marketplace-strategy-to-drive-scale-and-global-ai-growth",
-            "timestamp": 1795191840000,
-            "date": "2026-11-20"
-        },
-        {
-            "title": "At Nasdaq opening bell, Anthropic CEO recommits to pacing AI development | TechCrunch - TechCrunch",
-            "summary_en": "During Anthropic's historic IPO, CEO Dario Amodei reaffirmed the company's commitment to responsible AI development by pledging to pace the release of new models to ensure they remain under human control. Amodei emphasized that the company will prioritize safety testing and alignment over competitive pressure to mitigate risks like economic disruption or the loss of system oversight.",
-            "link": "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development",
-            "timestamp": 1795105181000,
-            "date": "2026-11-19"
         }
     ]
 }
