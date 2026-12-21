@@ -1,6 +1,60 @@
 {
-    "last_update": "2026-12-19 19:23:20",
+    "last_update": "2026-12-21 22:46:15",
     "articles": [
+        {
+            "company": "Anthropic",
+            "timestamp": 1796774400000,
+            "date": "2026-12-09",
+            "title": "The political economy of multi-agent governance",
+            "summary_kr": "앤스로픽은 다중 AI 에이전트 시스템에서 발생하는 집단적 실패를 정치경제학적 관점에서 분석하고, 인센티브보다 구체적인 행동 지침이 거버넌스 문제 해결에 더 효과적임을 확인했습니다.",
+            "summary_en": "Anthropic analyzes collective failures in multi-agent AI systems through a political economy lens, finding that prescriptive directives are more effective than incentive-based interventions in governing agent behavior.",
+            "link": "https://www.anthropic.com/research/multi-agent-governance"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1796759498000,
+            "date": "2026-12-08",
+            "title": "What a Minecraft farm can teach kids about AI",
+            "summary_kr": "AI 시대의 교육은 단순히 도구를 활용하는 기술을 넘어, 학생들이 스스로 사고하고 문제를 해결하는 '인지 중심'의 학습 경험을 통해 비판적 사고력을 기르는 데 집중해야 합니다.",
+            "summary_en": "In the AI era, education must prioritize 'cognition-first' learning experiences that foster critical thinking and active problem-solving rather than relying solely on AI tools to perform tasks.",
+            "link": "https://www.microsoft.com/en-us/education/blog/2026/12/empowering-active-learning-and-creative-thinking-this-computer-science-education-week"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1796409060000,
+            "date": "2026-12-04",
+            "title": "MAI Transcribe 2.5: The new frontier of speech recognition | Microsoft AI",
+            "summary_kr": "마이크로소프트가 공개한 MAI Transcribe 2.5는 이전 모델 대비 정확도와 속도를 대폭 개선하여 업계 최고 수준의 성능과 비용 효율성을 입증했습니다. 특히 화자 분리 능력과 실환경 음성 인식에서 탁월한 성과를 보이며 AI 음성 인식 시장의 새로운 표준을 제시했습니다.",
+            "summary_en": "Microsoft's MAI Transcribe 2.5 sets a new industry benchmark by significantly outperforming competitors in speed, accuracy, and cost-efficiency. It delivers state-of-the-art speaker diarization and real-world transcription capabilities, establishing a new frontier in speech recognition technology.",
+            "link": "https://microsoft.ai/news/mai-transcribe-2-5"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1796404009000,
+            "date": "2026-12-04",
+            "title": "Expanding the impact of AI in K12 education | Microsoft Education Blog",
+            "summary_kr": "AI를 K-12 교육에 효과적으로 도입하려면 명확한 교육적 필요에서 시작하여 데이터 보안을 강화하고, 교사의 업무 부담을 줄이면서 학생의 주도적 학습을 돕는 맞춤형 도구를 구축해야 합니다.",
+            "summary_en": "To effectively scale AI in K-12 education, districts must start with clear goals, integrate robust data safeguards, and deploy custom tools that foster student independence while optimizing educator capacity.",
+            "link": "https://www.microsoft.com/en-us/education/blog/2026/12/expanding-the-impact-of-ai-in-k12-education"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1793059200000,
+            "date": "2026-10-27",
+            "title": "How AI agents shape experts’ judgment calls",
+            "summary_kr": "전문가들이 AI 에이전트를 활용할 때 본인의 주관적 판단보다는 에이전트의 제안에 무의식적으로 의존하며, 심지어 에이전트의 논리를 자신의 것처럼 내면화하는 경향이 있음이 확인되었습니다.",
+            "summary_en": "Experts tend to unconsciously defer to AI agents' preferences during decision-making, often internalizing the agents' suggestions as their own without acknowledging the AI's influence.",
+            "link": "https://www.anthropic.com/research/agents-judgment-calls"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1796754181000,
+            "date": "2026-12-08",
+            "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+            "summary_kr": "엔비디아는 AI 팩토리의 GPU 노드 상태를 표준화된 방식으로 진단하여 분산 학습의 효율성을 높이고 장애를 방지하는 'NVIDIA Health Validation' 툴킷을 공개했습니다.",
+            "summary_en": "NVIDIA has introduced the 'NVIDIA Health Validation' toolkit to standardize GPU node diagnostics in AI factories, effectively preventing performance bottlenecks and downtime in distributed training workloads.",
+            "link": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation"
+        },
         {
             "company": "OpenAI",
             "timestamp": 1796752800000,
@@ -846,60 +900,6 @@
             "summary_kr": "NVIDIA와 DuckLabs가 협력하여 출시한 'Sirius'는 SQL 변경 없이 DuckDB 쿼리를 NVIDIA GPU로 가속화할 수 있는 오픈소스 핵심 확장 기능입니다.",
             "summary_en": "NVIDIA and DuckLabs have released 'Sirius,' a core extension that enables GPU acceleration for DuckDB queries without requiring changes to existing SQL syntax.",
             "link": "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1795420800000,
-            "date": "2026-11-23",
-            "title": "Connected intelligence for in-house legal",
-            "summary_kr": "AI 전문가들이 기업 법무팀을 위해 AI를 활용하여 비즈니스 맥락을 통합하고, 업무 효율을 높이며 외부 법률 서비스 활용을 최적화하는 전략을 논의합니다.",
-            "summary_en": "AI experts discuss how in-house legal teams can leverage artificial intelligence to integrate business context, streamline workflows, and optimize external legal counsel management.",
-            "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1795420800000,
-            "date": "2026-11-23",
-            "title": "Richpanel helps companies automate 50% of support in 30 days",
-            "summary_kr": "Richpanel은 OpenAI 모델을 활용한 'Boss AI'를 통해 고객 지원 프로세스를 자동화하여 도입 30일 이내에 50%의 자동화율을 보장하며 효율성을 극대화합니다.",
-            "summary_en": "Richpanel leverages OpenAI models to deploy 'Boss AI,' which automates customer support workflows and guarantees a 50% automation rate within 30 days.",
-            "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1795219020000,
-            "date": "2026-11-20",
-            "title": "Securing the fundamentals in the age of AI",
-            "summary_kr": "AI 시대에도 사이버 보안의 핵심은 기본적인 기술 부채 해결과 철저한 보안 원칙 준수에 있으며, 이제 보안은 IT 부서를 넘어 기업 경영진의 필수적인 거버넌스 과제가 되었습니다.",
-            "summary_en": "In the AI era, cybersecurity success relies on mastering fundamental security practices and addressing tech debt, making AI safety a critical governance priority for corporate leadership.",
-            "link": "https://blogs.microsoft.com/on-the-issues/2026/11/19/security-fundamentals-to-enable-the-frontier"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1795037193000,
-            "date": "2026-11-18",
-            "title": "Connecting Energy Use to Scientific Output with Science per Joule",
-            "summary_kr": "고성능 컴퓨팅에서 단순히 하드웨어의 성능 지표에 의존하기보다, 실제 과학적 성과를 에너지 효율과 연결하는 '주울당 과학(Science per Joule)' 지표의 중요성을 강조합니다. 이는 복잡한 시뮬레이션 및 AI 워크로드에서 전력 소비 대비 실질적인 연구 산출물을 측정하여 시스템의 가치를 정확히 평가할 수 있게 합니다.",
-            "summary_en": "This article introduces 'Science per Joule' as a critical metric for high-performance computing, emphasizing that energy efficiency must be measured by scientific output rather than just hardware performance. This approach provides a more accurate evaluation of system value across complex simulation and AI workloads by linking power consumption directly to research results.",
-            "link": "https://developer.nvidia.com/blog/connecting-energy-use-to-scientific-output-with-science-per-joule"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1795305600000,
-            "date": "2026-11-22",
-            "title": "Perplexity and Intelligence",
-            "summary_kr": "AI 발전의 핵심은 모델의 예측 능력을 나타내는 지표인 '퍼플렉서티(Perplexity)'에 있으며, 이를 표준화하는 것이 향후 AI 안전 기준 수립과 기술 발전 추적에 필수적입니다.",
-            "summary_en": "The key to tracking AI progress lies in 'perplexity,' which measures a model's predictive capability; establishing it as a standardized metric is essential for shared safety efforts and gauging future advancements.",
-            "link": "https://openai.com/index/perplexity-and-intelligence"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1791936000000,
-            "date": "2026-10-14",
-            "title": "Preparing for the 2026 US midterms",
-            "summary_kr": "앤스로픽은 2026년 미국 중간선거를 앞두고 클로드의 정치적 중립성을 강화하고, 공신력 있는 투표 정보를 실시간으로 연동하여 선거 관련 오남용 방지 및 정보 접근성을 높이고 있습니다.",
-            "summary_en": "Ahead of the 2026 US midterms, Anthropic is strengthening Claude’s political neutrality and integrating reliable, real-time voting data to prevent misuse and improve access to accurate election information.",
-            "link": "https://www.anthropic.com/news/2026-us-midterms"
         }
     ]
 }
