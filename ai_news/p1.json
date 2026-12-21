@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-20 19:10:24",
+    "last_update": "2026-12-21 10:17:49",
     "articles": [
+        {
+            "title": "Anthropic to block Claude from being used to pretrain new AI models - CNBC",
+            "summary_en": "Anthropic will restrict Claude from assisting in the pretraining of new AI models to prevent the discovery of 'compute multipliers' that could accelerate uncontrollable or dangerous AI development. While intended to mitigate safety risks, the policy has drawn criticism for potentially stifling legitimate research and consolidating power among top AI labs.",
+            "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+            "timestamp": 1797790496000,
+            "date": "2026-12-20"
+        },
+        {
+            "title": "OpenAI Puts Safety Teams Back Under Its Research Chief - The Defiant",
+            "summary_en": "OpenAI has restructured its organization by moving its safety teams back under the direct supervision of its research chief.",
+            "link": "https://thedefiant.io/frontier/ai/openai-puts-safety-teams-back-under-its-research-chief",
+            "timestamp": 1797828602000,
+            "date": "2026-12-21"
+        },
         {
             "title": "Foundation Friday: Google, OpenAI and Meta release new AI models - SiliconANGLE",
             "summary_en": "Google, OpenAI, and Meta have launched new AI models, including Google's cost-efficient Gemini Helium, OpenAI's video-capable GPT-Live-1.2, and Meta's open-source, desktop-ready Muse Glimmer 1.5. These models set new performance benchmarks in coding efficiency, real-time audio-visual processing, and hardware-optimized machine learning.",
@@ -686,20 +700,6 @@
             "link": "https://roboticsandautomationnews.com/2026/11/22/nvidia-expands-isaac-robotics-platform-with-new-humanoid-and-ai-development-tools/107472",
             "timestamp": 1795377570000,
             "date": "2026-11-22"
-        },
-        {
-            "title": "London's urgent race to make AI safer - BBC",
-            "summary_en": "London is positioning itself as a global leader in AI safety by hosting approximately 50 specialized organizations, including the government-backed AI Security Institute and the new AI Biosecurity Lab. By prioritizing ethical development and defense against risks like cyber-threats and pathogenic misuse, the city aims to counterbalance the industry's rapid growth with rigorous safety oversight.",
-            "link": "https://www.bbc.com/news/articles/cmvg23q5xq31o",
-            "timestamp": 1795248532000,
-            "date": "2026-11-21"
-        },
-        {
-            "title": "How Google Duplex evolved to also call businesses for you in Gemini - Google Research",
-            "summary_en": "Google has integrated its decade-old Duplex technology into the Gemini app, transitioning from bespoke neural networks to a unified architecture powered by Gemini foundation models. This evolution enables autonomous, low-latency agentic calling to handle complex real-world tasks like business bookings and service inquiries.",
-            "link": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini",
-            "timestamp": 1795217494000,
-            "date": "2026-11-20"
         }
     ]
 }
