@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-21 10:17:49",
+    "last_update": "2026-12-21 22:29:53",
     "articles": [
+        {
+            "title": "Anthropic debuts new models with controversial restrictions on AI research - The Verge",
+            "summary_en": "Anthropic has introduced Claude 5.6 models with restrictive safeguards designed to block AI research into pretraining and self-improvement, citing concerns over a potential uncontrolled intelligence explosion. Critics argue the move effectively censors research and unfairly secures a competitive advantage, as these limitations do not apply to Anthropic's own internal models.",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+            "timestamp": 1797879600000,
+            "date": "2026-12-21"
+        },
+        {
+            "title": "OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development' — AMD and Epic Games among first customers using new GPT-Ada model - Tom's Hardware",
+            "summary_en": "OpenAI has launched the 'Voyager' program and its new GPT-Ada model, which enables select partners like AMD and Epic Games to perform complex tasks such as RISC-V chip design and 3D game development. The model demonstrates advanced capabilities in generating RTL code for hardware and constructing editable 3D environments, signaling a shift toward AI-assisted engineering and automated production workflows.",
+            "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
+            "timestamp": 1797883200000,
+            "date": "2026-12-21"
+        },
         {
             "title": "Anthropic to block Claude from being used to pretrain new AI models - CNBC",
             "summary_en": "Anthropic will restrict Claude from assisting in the pretraining of new AI models to prevent the discovery of 'compute multipliers' that could accelerate uncontrollable or dangerous AI development. While intended to mitigate safety risks, the policy has drawn criticism for potentially stifling legitimate research and consolidating power among top AI labs.",
@@ -686,20 +700,6 @@
             "link": "https://demokratis.co.id/en/nadella-ai-software-development-microsoft",
             "timestamp": 1795432140000,
             "date": "2026-11-23"
-        },
-        {
-            "title": "OpenAI Proposes Shared AI Development Limits Tied to Safety Milestones - Unite.AI",
-            "summary_en": "OpenAI has proposed implementing shared frontier development limits based on internal log-perplexity metrics to ensure safety research keeps pace with accelerating AI capabilities. The strategy aims to establish collaborative monitoring milestones and evaluation standards before models reach the next projected performance threshold of 0.68–0.70 log-perplexity.",
-            "link": "https://www.unite.ai/openai-proposes-shared-ai-development-limits-tied-to-safety-milestones",
-            "timestamp": 1795372982000,
-            "date": "2026-11-22"
-        },
-        {
-            "title": "Nvidia expands Isaac robotics platform with new humanoid and AI development tools - Robotics & Automation News",
-            "summary_en": "Nvidia has significantly expanded its Isaac robotics platform with new simulation tools, datasets, and the Agile ONE SN humanoid research robot, aiming to accelerate the development of general-purpose physical AI. The update introduces Isaac OS and advanced training resources, which European manufacturers are already adopting to streamline the commissioning of autonomous systems.",
-            "link": "https://roboticsandautomationnews.com/2026/11/22/nvidia-expands-isaac-robotics-platform-with-new-humanoid-and-ai-development-tools/107472",
-            "timestamp": 1795377570000,
-            "date": "2026-11-22"
         }
     ]
 }
