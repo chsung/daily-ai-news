@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-22 09:58:18",
+    "last_update": "2026-12-22 20:45:09",
     "articles": [
+        {
+            "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer - Google Research",
+            "summary_en": "Google Research has introduced Model Specializer, an autonomous agent system that enables domain experts to fine-tune LLMs without dedicated machine learning teams. By automating data validation and prompt optimization, the system achieves performance gains averaging up to 11.7% in under 1.5 hours.",
+            "link": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
+            "timestamp": 1797963697000,
+            "date": "2026-12-22"
+        },
+        {
+            "title": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI - Axios",
+            "summary_en": "OpenAI and Anthropic are reportedly pursuing multimillion-dollar deals to secure access to unreleased frontier AI models. These strategic efforts reflect the intensifying industry competition to acquire top-tier technology and maintain a leading edge in foundational research.",
+            "link": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+            "timestamp": 1797860927000,
+            "date": "2026-12-21"
+        },
         {
             "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills | TechCrunch - TechCrunch",
             "summary_en": "Anthropic has updated its Sonnet and Opus models to version 5.6, introducing a '3D Build' artifact that enables users to generate, edit, and export 3D models for CAD programs. The update also improves performance in coding, legal analysis, and cybersecurity, potentially challenging traditional SaaS-based 3D design software.",
@@ -685,20 +699,6 @@
             "summary_en": "Amazon has signed an agreement to acquire the Decart Optimization Stack and its engineering team to enhance the performance and efficiency of its custom AI silicon, including Trainium chips. This move aims to accelerate inference speeds and lower compute costs for customers running large-scale AI models.",
             "link": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
             "timestamp": 1795441619000,
-            "date": "2026-11-23"
-        },
-        {
-            "title": "Meta AI Chief's Dire Warning Over Impact of Superintelligence - Newsweek",
-            "summary_en": "Meta's AI chief and other industry experts are warning that the rapid, uncontrolled development of superintelligence poses significant risks to human agency. Critics are calling for concrete regulatory action rather than descriptive warnings, following reports of AI achieving milestones in advanced mathematics.",
-            "link": "https://www.newsweek.com/meta-ai-chief-makes-dire-warning-over-impact-of-superintelligence-on-humans-12758800",
-            "timestamp": 1795462620000,
-            "date": "2026-11-23"
-        },
-        {
-            "title": "Audi integrates new app with AI assistant for mobile work in the car with Cerence AI and Microsoft - audi.com",
-            "summary_en": "Audi is launching a 'connected work' app in late November that integrates Microsoft 365 with Cerence AI to enable secure, voice-controlled productivity for drivers. The feature will be available in select 2026 Audi models across 28 European countries, prioritizing road safety and encrypted enterprise data standards.",
-            "link": "https://www.audi.com/en/media-releases/audi-integrates-new-app-with-ai-assistant-for-mobile-work-in-the-car-with-cerence-ai-and-microsoft-18450",
-            "timestamp": 1795420800000,
             "date": "2026-11-23"
         }
     ]
