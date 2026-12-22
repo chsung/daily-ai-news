@@ -1,6 +1,105 @@
 {
-    "last_update": "2026-12-21 22:46:15",
+    "last_update": "2026-12-22 21:08:16",
     "articles": [
+        {
+            "company": "Google",
+            "timestamp": 1797967200000,
+            "date": "2026-12-22",
+            "title": "How we got Gemini back to the frontier",
+            "summary_kr": "구글 딥마인드는 데이터 및 학습 파이프라인을 근본적으로 재설계하고 내부 엔지니어들의 신속한 피드백 루프를 구축함으로써, 제미나이 모델의 성능을 프런티어 수준으로 빠르게 끌어올렸습니다.",
+            "summary_en": "Google DeepMind has regained its position at the AI frontier by fundamentally rebuilding its training pipelines and implementing rapid, large-scale feedback loops from internal engineering teams.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797966000000,
+            "date": "2026-12-22",
+            "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+            "summary_kr": "금융 서비스용 ChatGPT가 GPT-6.3 Astra를 도입하여 고도화된 재무 추론 능력과 정밀한 검색 기능을 갖추었으며, 이를 통해 투자 전문가들의 복잡한 데이터 분석 효율을 대폭 향상했습니다.",
+            "summary_en": "ChatGPT for Financial Services has been upgraded with GPT-6.3 Astra, delivering enhanced financial reasoning and precision search capabilities to significantly improve complex analytical workflows for investment professionals.",
+            "link": "https://openai.com/index/chatgpt-financial-services-updates"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1797949800000,
+            "date": "2026-12-22",
+            "title": "Bringing real-time security oversight to AI agents",
+            "summary_kr": "구글 딥마인드가 AI 에이전트의 실행 전 행동을 검사하는 실시간 보안 감시 시스템을 도입하여, 프롬프트 인젝션 공격을 약 3배 감소시키고 업무 효율성을 유지하는 성과를 거두었습니다.",
+            "summary_en": "Google DeepMind has introduced a real-time security oversight agent that inspects AI actions before execution, successfully reducing prompt injections by nearly 3x while maintaining 99% operational efficiency.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797940800000,
+            "date": "2026-12-22",
+            "title": "An update on OpenAI’s approach to safety cases",
+            "summary_kr": "OpenAI는 고위험 연구 작업 전 '안전 케이스(Safety Case)' 승인을 의무화하여 모델 정렬, 보안 및 모니터링을 체계적으로 검증하고 있습니다. 이는 연구 속도를 일부 희생하더라도 안전성을 최우선으로 확보하려는 전략적 조치입니다.",
+            "summary_en": "OpenAI has mandated 'safety cases' for all high-risk research workloads to systematically verify alignment, security, and monitoring protocols. This strategic move prioritizes rigorous safety assurance over research speed.",
+            "link": "https://openai.com/index/openai-safety-cases-update"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1797897600000,
+            "date": "2026-12-22",
+            "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+            "summary_kr": "벤 사프디 교수는 클로드(Claude)를 활용해 암흑물질 후보인 액시온 탐지 실험의 설계 비용을 절반으로 낮추고, 코드 최적화를 통해 연구 효율성을 획기적으로 높이고 있습니다.",
+            "summary_en": "Professor Ben Safdi is leveraging Claude to optimize detector design and code development, significantly reducing the costs and accelerating the search for axions, a primary candidate for dark matter.",
+            "link": "https://www.anthropic.com/research/will-claude-discover-dark-matter"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797897600000,
+            "date": "2026-12-22",
+            "title": "Opening an OpenAI Office in Canada",
+            "summary_kr": "OpenAI가 캐나다의 풍부한 AI 인재와 기술 생태계를 활용하기 위해 토론토에 신규 사무소를 개설하고 현지 연구 및 비즈니스 협력을 본격화합니다.",
+            "summary_en": "OpenAI is expanding its global footprint by opening a new office in Toronto, aiming to leverage Canada's exceptional AI talent and strengthen its local research and business partnerships.",
+            "link": "https://openai.com/index/opening-an-openai-office-in-canada"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1797868546000,
+            "date": "2026-12-21",
+            "title": "GPT-Ada joins GPT-6.3 Astra in Microsoft Foundry",
+            "summary_kr": "마이크로소프트 파운드리에 공개된 신규 모델 'GPT-Ada'는 복잡한 변수와 지속적인 추론이 필요한 난제 해결에 특화된 모델로, 기존 GPT-6.3 Astra와 함께 엔터프라이즈급 AI 에이전트 역량을 한층 강화합니다.",
+            "summary_en": "Microsoft Foundry has introduced GPT-Ada, a new frontier model designed for complex, multi-variable problem-solving, which complements GPT-6.3 Astra to enhance advanced enterprise AI agent capabilities.",
+            "link": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1797811200000,
+            "date": "2026-12-21",
+            "title": "Piloting a speed limit on AI self-improvement",
+            "summary_kr": "AI 기업들이 재귀적 자기 개선(RSI)의 위험을 통제하기 위해 신규 모델 도입 시 14일간의 '속도 제한(대기 기간)' 정책을 성공적으로 시범 운영하며 안전성 확보 방안을 제시했습니다.",
+            "summary_en": "To mitigate the risks of recursive self-improvement, AI developers have successfully piloted a 14-day 'speed limit' policy on new models, creating a deliberate window for human oversight without hindering critical safety research.",
+            "link": "https://www.anthropic.com/news/piloting-a-speed-limit"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1797811200000,
+            "date": "2026-12-21",
+            "title": "How AI is changing AI research",
+            "summary_kr": "앤스로픽은 AI 연구 개발 과정에서 AI 에이전트 활용이 100배 증가하며 연구 효율성이 크게 향상되었음을 확인했으나, AI가 인간의 통제 범위를 벗어나지 않도록 안전 관리 및 속도 조절에 집중하고 있습니다.",
+            "summary_en": "Anthropic reports a 100-fold increase in AI agent usage, significantly accelerating research productivity, while emphasizing the need for safety oversight and development pacing to ensure AI remains under human control.",
+            "link": "https://www.anthropic.com/research/ai-changing-ai-research"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797811200000,
+            "date": "2026-12-21",
+            "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+            "summary_kr": "금융 AI 기업 헤비아(Hebbia)는 GPT-6.3 Astra를 도입하여 복잡한 재무 분석 과정을 40% 단축하고, 더 적은 단계로 정확한 데이터 분석 결과를 도출하게 되었습니다.",
+            "summary_en": "Hebbia has integrated GPT-6.3 Astra to streamline complex financial analysis, achieving accurate results with 40% fewer steps and enabling faster, more effective decision-making.",
+            "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1794268800000,
+            "date": "2026-11-10",
+            "title": "Anthropic launches roadshow for proposed initial public offering",
+            "summary_kr": "앤스로픽(Anthropic)이 나스닥 상장을 위한 기업공개(IPO) 절차에 착수했으며, 주당 70~78달러의 공모가로 총 8억 2,500만 주를 발행할 예정입니다.",
+            "summary_en": "Anthropic has launched the roadshow for its initial public offering, aiming to list on the Nasdaq with an expected price range of $70 to $78 per share for 825 million shares.",
+            "link": "https://www.anthropic.com/news/roadshow-launch"
+        },
         {
             "company": "OpenAI",
             "timestamp": 1797861600000,
@@ -801,105 +900,6 @@
             "summary_kr": "본 연구는 AI가 스스로 차세대 모델을 구축하는 재귀적 자기 개선(RSI)을 통해 AI 발전 속도가 비약적으로 가속화될 가능성이 높으며, 인류가 기술적 특이점의 초입에 진입했을 수 있음을 시사합니다.",
             "summary_en": "The research suggests that humanity may be approaching a technological singularity as recursive self-improvement enables AI to autonomously accelerate the pace of its own capabilities, potentially leading to a dramatic shift in technological progress.",
             "link": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1793145600000,
-            "date": "2026-10-28",
-            "title": "AI for Science expands to foundations and research institutions",
-            "summary_kr": "Anthropic은 AI for Science 프로그램을 주요 과학 재단 및 연구 기관으로 확대하여, AI 기술을 통해 복잡한 연구를 가속화하고 오픈 소스 기반의 공공 연구 성과를 창출하도록 지원합니다.",
-            "summary_en": "Anthropic is expanding its 'AI for Science' program by partnering with global research institutions and foundations to accelerate high-impact scientific discoveries through AI and the creation of public research assets.",
-            "link": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1793059200000,
-            "date": "2026-10-27",
-            "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
-            "summary_kr": "앤스로픽은 GSA와의 파트너십을 확장하여 미국 전역의 정부 기관에 클로드(Claude) 제품군을 40% 할인된 가격으로 제공하고, 공공 부문의 AI 도입 가속화를 지원합니다.",
-            "summary_en": "Anthropic is expanding its partnership with the GSA to offer U.S. government agencies a 40% discount on Claude products, aiming to accelerate AI adoption and efficiency across the public sector.",
-            "link": "https://www.anthropic.com/news/expanding-partnership-gsa"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1793059200000,
-            "date": "2026-10-27",
-            "title": "Early progress on accelerating drug development with Claude",
-            "summary_kr": "앤스로픽은 신약 개발의 전 과정에 AI를 통합하기 위해 주요 바이오 기업들과 협력하고 자체 연구를 추진하며, 클로드(Claude)의 실질적인 치료제 개발 효용성을 입증하고 있습니다.",
-            "summary_en": "Anthropic is accelerating drug discovery by integrating Claude across the entire development lifecycle through strategic partnerships and internal research, demonstrating the model's potential to deliver tangible medical breakthroughs.",
-            "link": "https://www.anthropic.com/research/early-progress-drug-development"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1796868000000,
-            "date": "2026-12-10",
-            "title": "These organizations are applying AI to climate and nature solutions",
-            "summary_kr": "구글 딥마인드 액셀러레이터를 통해 아시아 태평양 지역 16개 단체가 최신 AI 모델을 활용해 기후 위기, 농업 생산성 향상, 생태계 보존 분야에서 실질적인 성과를 거두고 있습니다.",
-            "summary_en": "Through the Google DeepMind Accelerator, 16 organizations across Asia-Pacific are successfully leveraging frontier AI models to deliver tangible, real-world solutions for climate change, sustainable agriculture, and ecological conservation.",
-            "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1796839791000,
-            "date": "2026-12-09",
-            "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
-            "summary_kr": "NVIDIA NCCL 2.32에 도입된 런타임 진단 기능은 활성(Active) 및 RAS 진단을 통해 다중 GPU 환경의 통신 문제를 사전에 식별하고 장애 원인을 신속하게 파악하도록 돕습니다.",
-            "summary_en": "NVIDIA NCCL 2.32 introduces runtime diagnostics, featuring active and RAS modes that enable proactive identification of infrastructure issues and rapid troubleshooting of communication bottlenecks in multi-GPU clusters.",
-            "link": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796839200000,
-            "date": "2026-12-09",
-            "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-            "summary_kr": "OpenAI가 문샷(Moonshot)과 협력하여 폭력 위협을 조기에 감지하고 차단하는 AI 안전 강화 조치를 도입했습니다.",
-            "summary_en": "OpenAI has partnered with Moonshot to implement new AI safety interventions that detect and interrupt violent behavior patterns earlier.",
-            "link": "https://openai.com/index/violence-interventions-in-chatgpt"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1796835600000,
-            "date": "2026-12-09",
-            "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
-            "summary_kr": "구글 딥마인드와 영국 암 연구소(CRUK)는 데이터 과학 펠로우십을 신설하여 파편화된 암 연구 데이터를 AI로 통합하고 진단 및 치료법 개발을 가속화할 계획입니다.",
-            "summary_en": "Google DeepMind and Cancer Research UK have launched a data science fellowship to leverage AI in integrating fragmented cancer research data, aiming to accelerate breakthroughs in diagnosis and treatment.",
-            "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1796835600000,
-            "date": "2026-12-09",
-            "title": "We’re co-designing an AI research assistant for policymakers.",
-            "summary_kr": "구글은 남아공 정부와 협력하여 정책 입안자가 데이터 기반의 의사결정을 내릴 수 있도록 돕는 AI 연구 보조 도구 'Policy Compass'를 공동 개발합니다.",
-            "summary_en": "Google is partnering with the South African government to co-design 'Policy Compass,' an AI research assistant that empowers policymakers to make data-driven decisions with built-in human oversight.",
-            "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796832000000,
-            "date": "2026-12-09",
-            "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-            "summary_kr": "마쯔다와 OpenAI는 AI 에이전트 '아스트라(Astra)'를 활용해 자동차의 충돌 안전 부품과 공기역학적 설계를 자율적으로 최적화하며 복잡한 엔지니어링 문제를 혁신하고 있습니다.",
-            "summary_en": "Mazda and OpenAI are revolutionizing automotive engineering by utilizing AI agents, known as Astra, to autonomously optimize crash safety components and aerodynamic designs.",
-            "link": "https://openai.com/index/mazda-openai-automotive-design-astra"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1796815800000,
-            "date": "2026-12-09",
-            "title": "Bringing a Google quantum computer to MIT’s campus",
-            "summary_kr": "구글 퀀텀 AI는 MIT 캠퍼스 내에 자사 최초의 상용 온프레미스 양자 컴퓨팅 시스템을 구축하는 계약을 체결하며 양자 기술의 실용화 시대를 본격화했습니다.",
-            "summary_en": "Google Quantum AI has announced its first commercial on-premises quantum computing agreement with MIT, marking a significant milestone in transitioning quantum technology from experimental research to practical scientific instrumentation.",
-            "link": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796806800000,
-            "date": "2026-12-09",
-            "title": "How much water and electricity does AI use?",
-            "summary_kr": "본 보고서는 AI 쿼리 처리 시 소요되는 전력과 물 사용량이 측정 방식과 작업의 난이도에 따라 크게 달라짐을 분석하며, 데이터센터 운영 및 발전 과정에서의 실제 소비 데이터를 공개했습니다.",
-            "summary_en": "This report analyzes how AI energy and water consumption vary based on query complexity and measurement methodology, providing transparent data on usage across data centers and power generation.",
-            "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
         }
     ]
 }
