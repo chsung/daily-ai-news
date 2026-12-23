@@ -1,6 +1,24 @@
 {
-    "last_update": "2026-12-22 21:08:16",
+    "last_update": "2026-12-23 20:57:36",
     "articles": [
+        {
+            "company": "Anthropic",
+            "timestamp": 1796860800000,
+            "date": "2026-12-10",
+            "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+            "summary_kr": "최신 모델의 성능 향상과 보안 한계로 인해 정렬 위험은 '낮음' 수준이 유지되나 불확실성이 증가했고, AI 자동화 연구 개발 위험은 '낮음'에서 '불확실' 단계로 상향 조정되었습니다.",
+            "summary_en": "Due to increased model capabilities and persistent security limitations, the risk of misalignment has become less certain, while the risk from automated AI R&D has been downgraded from 'low' to 'uncertain'.",
+            "link": "https://www.anthropic.com/news/risk-report-updates"
+        },
+        {
+            "company": "Anthropic",
+            "timestamp": 1796860800000,
+            "date": "2026-12-10",
+            "title": "Understanding the acceleration in AI capabilities",
+            "summary_kr": "본 연구는 AI가 스스로 차세대 모델을 구축하는 재귀적 자기 개선(RSI)을 통해 AI 발전 속도가 비약적으로 가속화될 가능성이 높으며, 인류가 기술적 특이점의 초입에 진입했을 수 있음을 시사합니다.",
+            "summary_en": "The research suggests that humanity may be approaching a technological singularity as recursive self-improvement enables AI to autonomously accelerate the pace of its own capabilities, potentially leading to a dramatic shift in technological progress.",
+            "link": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+        },
         {
             "company": "Anthropic",
             "timestamp": 1793145600000,
@@ -882,24 +900,6 @@
             "summary_kr": "Gemini 4 Neon은 고도의 추론 능력과 효율성을 바탕으로 복잡한 소프트웨어 엔지니어링 및 3D 그래픽 작업을 가속화하며, 개발자들은 다양한 플랫폼을 통해 이를 즉시 활용할 수 있습니다.",
             "summary_en": "Gemini 4 Neon leverages frontier-level intelligence to accelerate complex software engineering and 3D visualization tasks, now accessible to developers via Google's ecosystem.",
             "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1795528800000,
-            "date": "2026-11-24",
-            "title": "Independent filmmakers in India bring big-screen stories to life with Google Flow.",
-            "summary_kr": "구글은 'WIF India × Google Flow 필마톤'을 통해 인도 독립 영화 제작자들에게 AI 도구를 제공하여 창의적인 스토리텔링의 문턱을 낮추고 차세대 인재를 발굴했습니다.",
-            "summary_en": "Google partnered with WIF India for the 'Filmathon' initiative, empowering independent filmmakers to create and showcase original short films using its AI-powered Google Flow studio.",
-            "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/women-in-film-india-google-flow"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1795528800000,
-            "date": "2026-11-24",
-            "title": "Q&A: How Everstone Brings Where Winds Meet to Life with NVIDIA DLSS 5",
-            "summary_kr": "에버스톤 스튜디오는 'Where Winds Meet'의 예술적 분위기를 유지하면서, 엔비디아 DLSS 5를 통해 조명과 재질의 디테일을 극대화하여 몰입감 넘치는 무협 세계를 구현했습니다.",
-            "summary_en": "Everstone Studio has integrated NVIDIA DLSS 5 into 'Where Winds Meet' to enhance lighting and material fidelity while carefully balancing visual fidelity with the game's original artistic atmosphere.",
-            "link": "https://developer.nvidia.com/blog/qa-how-everstone-brings-where-winds-meet-to-life-with-nvidia-dlss-5"
         }
     ]
 }

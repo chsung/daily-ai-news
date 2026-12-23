@@ -1,6 +1,24 @@
 {
-    "last_update": "2026-12-22 21:08:16",
+    "last_update": "2026-12-23 20:57:36",
     "articles": [
+        {
+            "company": "Anthropic",
+            "timestamp": 1797984000000,
+            "date": "2026-12-23",
+            "title": "Tools for building a golden library for all of mathematics",
+            "summary_kr": "수학자 데이비드 조던과 앤스로픽은 AI를 활용해 양자 위상수학 분야의 복잡한 정의와 정리를 Lean 언어로 형식화하는 '골든 라이브러리' 구축 프로젝트를 추진하여 수학적 지식의 엄밀성과 검증 가능성을 높였습니다.",
+            "summary_en": "Mathematician David Jordan and Anthropic have collaborated to build a 'golden library' of quantum topology in Lean, utilizing AI to formalize complex mathematical definitions and proofs to ensure scientific rigor and scalability.",
+            "link": "https://www.anthropic.com/research/tools-for-a-golden-library"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1797984000000,
+            "date": "2026-12-23",
+            "title": "Animating worlds",
+            "summary_kr": "OpenAI는 GPT-Ada 모델을 통해 예술가가 전문 3D 툴과 코드를 활용하여 수정 가능한 애니메이션 세계를 정밀하게 제작하고 제어할 수 있는 새로운 워크플로우를 제시했습니다.",
+            "summary_en": "OpenAI has introduced a new workflow powered by the GPT-Ada model, enabling artists to create and precisely refine fully editable animated worlds using code and professional 3D tools.",
+            "link": "https://openai.com/index/animating-worlds"
+        },
         {
             "company": "Google",
             "timestamp": 1797967200000,
@@ -882,24 +900,6 @@
             "summary_kr": "GPT-6.2 Astra는 복잡한 극저온 전자현미경(cryo-EM) 데이터를 분석해 분자 구조를 전문가 수준으로 재구성함으로써, 신약 개발의 핵심인 구조 생물학 연구 속도를 획기적으로 높일 것으로 기대됩니다.",
             "summary_en": "GPT-6.2 Astra demonstrates expert-level proficiency in reconstructing molecular structures from cryo-EM data, significantly accelerating biological research and drug discovery processes.",
             "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1796860800000,
-            "date": "2026-12-10",
-            "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-            "summary_kr": "최신 모델의 성능 향상과 보안 한계로 인해 정렬 위험은 '낮음' 수준이 유지되나 불확실성이 증가했고, AI 자동화 연구 개발 위험은 '낮음'에서 '불확실' 단계로 상향 조정되었습니다.",
-            "summary_en": "Due to increased model capabilities and persistent security limitations, the risk of misalignment has become less certain, while the risk from automated AI R&D has been downgraded from 'low' to 'uncertain'.",
-            "link": "https://www.anthropic.com/news/risk-report-updates"
-        },
-        {
-            "company": "Anthropic",
-            "timestamp": 1796860800000,
-            "date": "2026-12-10",
-            "title": "Understanding the acceleration in AI capabilities",
-            "summary_kr": "본 연구는 AI가 스스로 차세대 모델을 구축하는 재귀적 자기 개선(RSI)을 통해 AI 발전 속도가 비약적으로 가속화될 가능성이 높으며, 인류가 기술적 특이점의 초입에 진입했을 수 있음을 시사합니다.",
-            "summary_en": "The research suggests that humanity may be approaching a technological singularity as recursive self-improvement enables AI to autonomously accelerate the pace of its own capabilities, potentially leading to a dramatic shift in technological progress.",
-            "link": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
         }
     ]
 }

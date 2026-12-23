@@ -1,6 +1,24 @@
 {
-    "last_update": "2026-12-22 21:08:16",
+    "last_update": "2026-12-23 20:57:36",
     "articles": [
+        {
+            "company": "Google",
+            "timestamp": 1795528800000,
+            "date": "2026-11-24",
+            "title": "Independent filmmakers in India bring big-screen stories to life with Google Flow.",
+            "summary_kr": "구글은 'WIF India × Google Flow 필마톤'을 통해 인도 독립 영화 제작자들에게 AI 도구를 제공하여 창의적인 스토리텔링의 문턱을 낮추고 차세대 인재를 발굴했습니다.",
+            "summary_en": "Google partnered with WIF India for the 'Filmathon' initiative, empowering independent filmmakers to create and showcase original short films using its AI-powered Google Flow studio.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/women-in-film-india-google-flow"
+        },
+        {
+            "company": "NVIDIA",
+            "timestamp": 1795528800000,
+            "date": "2026-11-24",
+            "title": "Q&A: How Everstone Brings Where Winds Meet to Life with NVIDIA DLSS 5",
+            "summary_kr": "에버스톤 스튜디오는 'Where Winds Meet'의 예술적 분위기를 유지하면서, 엔비디아 DLSS 5를 통해 조명과 재질의 디테일을 극대화하여 몰입감 넘치는 무협 세계를 구현했습니다.",
+            "summary_en": "Everstone Studio has integrated NVIDIA DLSS 5 into 'Where Winds Meet' to enhance lighting and material fidelity while carefully balancing visual fidelity with the game's original artistic atmosphere.",
+            "link": "https://developer.nvidia.com/blog/qa-how-everstone-brings-where-winds-meet-to-life-with-nvidia-dlss-5"
+        },
         {
             "company": "OpenAI",
             "timestamp": 1795525200000,
@@ -882,24 +900,6 @@
             "summary_kr": "구글은 비주얼 아티스트들과 협업하여 캐릭터 일관성 유지, 특수 효과 구현, 영상 품질 향상 등을 돕는 5가지 새로운 AI 창작 도구를 'Google Flow'에 공개했습니다.",
             "summary_en": "Google has released five new AI-powered tools within its 'Google Flow' creative studio, designed by visual artists to enhance character consistency, visual effects, and production quality.",
             "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/new-google-flow-tools"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1794506400000,
-            "date": "2026-11-12",
-            "title": "Introducing Gemini 4 Hydrogen",
-            "summary_kr": "구글이 일상적인 코딩과 에이전트 워크플로우에 최적화된 고효율 모델 'Gemini 4 Hydrogen'을 출시하며, 이를 멀티 모델 워크플로우와 결합해 성능과 비용 효율을 극대화했습니다.",
-            "summary_en": "Google has introduced 'Gemini 4 Hydrogen,' a high-efficiency model optimized for everyday coding and agentic workflows, designed to maximize performance and cost-effectiveness when integrated into multi-model systems.",
-            "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1794499202000,
-            "date": "2026-11-12",
-            "title": "How a new AI model could help crushed rock fight climate change",
-            "summary_kr": "테라닷과 마이크로소프트는 AI 모델 '테라노바'를 통해 농경지 내 암석 풍화 작용을 예측함으로써, 탄소 제거 비용을 절감하고 관련 기후 솔루션의 확장을 가속화하고 있습니다.",
-            "summary_en": "Terradot and Microsoft have developed an AI model called TerraNova to predict enhanced rock weathering in soil, significantly reducing the cost and complexity of scaling carbon removal solutions.",
-            "link": "https://news.microsoft.com/source/features/ai/how-a-new-ai-model-could-help-crushed-rock-fight-climate-change"
         }
     ]
 }
