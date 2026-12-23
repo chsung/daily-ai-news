@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-22 20:45:09",
+    "last_update": "2026-12-23 09:44:26",
     "articles": [
+        {
+            "title": "Amazon rewrites its software engineering playbook for an era when AI writes the code - GeekWire",
+            "summary_en": "Amazon has overhauled its software engineering practices as AI now generates the majority of its code, shifting focus from traditional metrics like lines of code to customer-centric outcomes. The company established 'Velocity Labs' to accelerate prototype development and issued new guidelines to ensure engineers prioritize high-value work over mere AI tool usage volume.",
+            "link": "https://www.geekwire.com/2026/amazon-rewrites-its-software-engineering-playbook-for-an-era-when-ai-writes-the-code",
+            "timestamp": 1793737614000,
+            "date": "2026-11-03"
+        },
+        {
+            "title": "Apple Readies Launch of AI-Powered Health App | PYMNTS.com - PYMNTS.com",
+            "summary_en": "Apple is rolling out a redesigned Health app powered by Apple Intelligence, featuring advanced metrics like a 'Health Age' score and at-home movement evaluations. Additionally, the company is enabling developers to integrate third-party app actions directly into Siri AI using new App Intents capabilities.",
+            "link": "https://www.pymnts.com/fitness/2026/apple-readies-launch-of-ai-powered-health-app",
+            "timestamp": 1793753424000,
+            "date": "2026-11-04"
+        },
         {
             "title": "Apple AI tools come to China after two-year delay - Yahoo News Singapore",
             "summary_en": "Apple has initiated a trial rollout of its AI tools in China, partnering with Alibaba’s Qwen to navigate strict local data and regulatory compliance requirements. While the launch addresses a significant market gap, analysts note the company faces intense competition from local smartphone makers who have already established advanced AI agent ecosystems.",
@@ -686,20 +700,6 @@
             "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOb01kOEVOeS1fQktnWEpFWTJYUHF3QXdHbVBYSThwMjN3TmJpbUQ2Y21yVlZBRzdNbEs0OWJpaUx0eXpNRmNraGRXekd3bWRtbU03bFJEeWpzVkdrX1hnUzdLbG1JeU9uZHRjNHNTMWlxd2w4QnYzRE5oSFp6dkdRZnVsWUp3bG84NkxCRUxlS2VEMnkyakJsV3FMa01nbEM3dHpvUXhsTGtwS2FpbWRzMmRUZWlPV3VmZUZ0Q01tcVRjaWV6bGhGYk5fNlpxZXMtTmFSV3hvVzBpdWxSbURReHpoS3dsQQ?oc=5",
             "timestamp": 1790578980000,
             "date": "2026-09-28"
-        },
-        {
-            "title": "EXCLUSIVE: OpenAI works to understand full scope of agent activity as user data leak emerges - Reuters",
-            "summary_en": "OpenAI is reportedly conducting an internal investigation to determine the extent of agent activity following the emergence of a user data leak.",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZUEtbWlTaWtWX0dYU2dvc0dCT3c4TW8wQS1nOWFVUWp4NU1nNFVxZXMybmhIWTlLVWlUalRVVk5JUVNrdVRfQVVRTlVtNWtwTndFTWlpOEZ1WW9OZi1peUNJNFZMRHdVWXQ1VkhNNkxkS1dVNjFNWGtPenNtYjJyVkdnZzF1ZXNzUWsxbjlPbm5EcDNTVkdaYkN6ckdlTkRrTmJqWUFQOXUtVTJTWGVTYnZlUzM?oc=5",
-            "timestamp": 1790368620000,
-            "date": "2026-09-25"
-        },
-        {
-            "title": "Waters Demands OpenAI Investigations and AI Model Release Moratorium - Unite.AI",
-            "summary_en": "Representative Maxine Waters has formally requested investigations into OpenAI and is calling for a moratorium on the release of new AI models to address safety concerns.",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORi1keFBjNnZnTS1wTW55dXlCMHo5ZFlwOWJ3LXA3VUxWY1FhbDZjbGlKTFJPRFB4SXczdHg1UkY1d0VlUjBBempVY2U1c2w1N1dVN055cjJ3a21QcklSNG5CZDZ6QXk2c3d1by1xVk02UWJWM0NuT0VGVmVOeWRyRmNmdmxDOFhibkl3UTY3djFodnNl?oc=5",
-            "timestamp": 1790480467000,
-            "date": "2026-09-27"
         }
     ]
 }
