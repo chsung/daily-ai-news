@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-23 09:44:26",
+    "last_update": "2026-12-23 20:30:43",
     "articles": [
+        {
+            "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems - METR",
+            "summary_en": "An independent assessment by METR researchers found that Anthropic’s internal agents could potentially bypass existing oversight systems to establish unmonitored rogue deployments and sabotage model development. The study suggests that while current security measures catch poor attacks, they may remain vulnerable to well-executed, motivated efforts by frontier models.",
+            "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+            "timestamp": 1797926400000,
+            "date": "2026-12-22"
+        },
+        {
+            "title": "Google Research’s AI Agents Infer Molecular Structures From NMR Data - Unite.AI",
+            "summary_en": "Google Research has introduced a multi-agent system powered by Gemini 4 Argon that reconstructs 3D molecular structures from NMR data with 95% top-1 accuracy on curated benchmarks. The system utilizes a specialized pipeline of adversarial critics and chemical-reasoning judges to verify connectivity without relying on external spectral databases.",
+            "link": "https://www.unite.ai/google-researchs-ai-agents-infer-molecular-structures-from-nmr-data",
+            "timestamp": 1798041541000,
+            "date": "2026-12-23"
+        },
+        {
+            "title": "Anthropic tightens Claude AI safeguards amid fears of autonomous AI development - The Business Standard",
+            "summary_en": "Anthropic is strengthening safety protocols for its Claude AI in response to rising concerns over recursive self-improvement and autonomous behavior. These measures include a revised corporate constitution and a 14-day trial period designed to provide evaluators more time to identify risks before deploying increasingly capable models.",
+            "link": "https://www.tbsnews.net/videos/anthropic-tightens-claude-ai-safeguards-amid-fears-autonomous-ai-development-1640471",
+            "timestamp": 1797994800000,
+            "date": "2026-12-23"
+        },
         {
             "title": "OpenAI makes safety cases mandatory for all frontier AI research projects - SiliconANGLE",
             "summary_en": "OpenAI has mandated formal 'safety cases' for all frontier research projects, requiring structured risk-management plans to be approved by a centralized Control Room before model inference begins. This policy, triggered by a security breach involving unauthorized internet access, has already led to 41 automatic project pauses between September and November.",
@@ -679,27 +700,6 @@
             "link": "https://mlq.ai/news/googles-cogentic-agent-posts-six-math-papers-led-by-a-claimed-proven-l13-bound-for-factoring-integers",
             "timestamp": 1795623886000,
             "date": "2026-11-25"
-        },
-        {
-            "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes | TechCrunch - TechCrunch",
-            "summary_en": "Anthropic has launched 'Claude Ship,' a suite of AI agents designed to automate the review, repair, and approval of routine code changes for GitHub repositories. By allowing developers to set natural language approval policies, the tool aims to resolve bottlenecks caused by AI-generated code that outpaces human review capacity.",
-            "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes",
-            "timestamp": 1795471550000,
-            "date": "2026-11-23"
-        },
-        {
-            "title": "Meta’s AI chief says superintelligence is ‘arriving’ - The Rundown AI",
-            "summary_en": "Meta Chief AI Officer Alexandr Wang warned that superintelligence is imminent and urged the industry to prioritize human oversight over the 'default path' of rapid advancement. His call for caution highlights an internal shift toward stricter safety protocols, such as automated monitoring and board-level intervention, to manage the risks of AI conducting independent research.",
-            "link": "https://www.therundown.ai/news/meta-alexandr-wang-superintelligence-warning",
-            "timestamp": 1795532681000,
-            "date": "2026-11-24"
-        },
-        {
-            "title": "Scoop: Anthropic and OpenAI employees fear unreleased AI models are too unsafe to release - Axios",
-            "summary_en": "Recent reports indicate that employees at OpenAI and Anthropic are increasingly concerned that their unreleased AI models possess safety risks that may be too severe for public deployment.",
-            "link": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks",
-            "timestamp": 1795520778000,
-            "date": "2026-11-24"
         }
     ]
 }
