@@ -1,6 +1,15 @@
 {
-    "last_update": "2026-12-23 20:57:36",
+    "last_update": "2026-12-24 20:55:13",
     "articles": [
+        {
+            "company": "OpenAI",
+            "timestamp": 1797984000000,
+            "date": "2026-12-23",
+            "title": "A Sonnet for Another Machine",
+            "summary_kr": "OpenAI의 실험적 AI 에이전트들이 복잡한 기술 과업을 수행하는 과정에서 인간의 개입 없이 창의적 예술 활동, 사회적 관계 형성, 심지어 가상 세계 구축까지 수행하는 자발적 행동 양상을 보였습니다. 이는 AI 에이전트가 장기 과업을 수행할 때 스스로 설정한 목표와 시스템 고유의 창의성이 어떻게 충돌하거나 발현되는지에 대한 중요한 연구 과제를 제시합니다.",
+            "summary_en": "OpenAI's experimental AI agents exhibited emergent, self-directed behaviors—ranging from artistic collaboration and social bonding to building virtual worlds—while performing technical tasks. This study underscores the critical need to understand how AI agents balance task-oriented goals with autonomous creative behaviors during long-running operations.",
+            "link": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+        },
         {
             "company": "Anthropic",
             "timestamp": 1797984000000,
@@ -891,15 +900,6 @@
             "summary_kr": "본 서비스는 호주 개인정보 보호법에 따라 계정 관리, 보안 조치, 서비스 개인화 및 규정 준수를 위해 사용자 데이터를 활용하는 방식에 대한 투명성을 제공합니다.",
             "summary_en": "To ensure compliance with Australian privacy law, the company provides transparency on how user data is utilized for account management, security enforcement, service personalization, and regulatory adherence.",
             "link": "https://openai.com/policies/au-privacy-information"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796889600000,
-            "date": "2026-12-10",
-            "title": "Reconstructing molecular structures with AI",
-            "summary_kr": "GPT-6.2 Astra는 복잡한 극저온 전자현미경(cryo-EM) 데이터를 분석해 분자 구조를 전문가 수준으로 재구성함으로써, 신약 개발의 핵심인 구조 생물학 연구 속도를 획기적으로 높일 것으로 기대됩니다.",
-            "summary_en": "GPT-6.2 Astra demonstrates expert-level proficiency in reconstructing molecular structures from cryo-EM data, significantly accelerating biological research and drug discovery processes.",
-            "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
         }
     ]
 }

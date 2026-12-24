@@ -1,6 +1,15 @@
 {
-    "last_update": "2026-12-23 20:57:36",
+    "last_update": "2026-12-24 20:55:13",
     "articles": [
+        {
+            "company": "OpenAI",
+            "timestamp": 1796889600000,
+            "date": "2026-12-10",
+            "title": "Reconstructing molecular structures with AI",
+            "summary_kr": "GPT-6.2 Astra는 복잡한 극저온 전자현미경(cryo-EM) 데이터를 분석해 분자 구조를 전문가 수준으로 재구성함으로써, 신약 개발의 핵심인 구조 생물학 연구 속도를 획기적으로 높일 것으로 기대됩니다.",
+            "summary_en": "GPT-6.2 Astra demonstrates expert-level proficiency in reconstructing molecular structures from cryo-EM data, significantly accelerating biological research and drug discovery processes.",
+            "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+        },
         {
             "company": "Anthropic",
             "timestamp": 1796860800000,
@@ -891,15 +900,6 @@
             "summary_kr": "엔비디아는 DLSS 5, 언리얼 엔진용 AI 애니메이션 모델 'Kimodo', 그리고 개선된 추론 SDK를 통해 게임 개발자들에게 고품질 그래픽과 창의적 제어 기능을 제공합니다.",
             "summary_en": "NVIDIA is empowering game developers with advanced tools including DLSS 5, the new AI-driven 'Kimodo' animation framework for Unreal Engine, and updated inference SDKs to enhance graphical fidelity and creative workflow.",
             "link": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1795536000000,
-            "date": "2026-11-24",
-            "title": "See what 5 builders are making with Gemini 4 Neon",
-            "summary_kr": "Gemini 4 Neon은 고도의 추론 능력과 효율성을 바탕으로 복잡한 소프트웨어 엔지니어링 및 3D 그래픽 작업을 가속화하며, 개발자들은 다양한 플랫폼을 통해 이를 즉시 활용할 수 있습니다.",
-            "summary_en": "Gemini 4 Neon leverages frontier-level intelligence to accelerate complex software engineering and 3D visualization tasks, now accessible to developers via Google's ecosystem.",
-            "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders"
         }
     ]
 }
