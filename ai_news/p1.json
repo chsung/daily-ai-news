@@ -1,6 +1,13 @@
 {
-    "last_update": "2026-12-24 10:00:59",
+    "last_update": "2026-12-24 20:31:31",
     "articles": [
+        {
+            "title": "Amazon’s 20-Year Vistra Nuclear Power Deal Signals a Key Trend for AI Energy Investors - FinanceBuzz",
+            "summary_en": "Amazon has secured a 20-year agreement to purchase 1,872 megawatts of carbon-free electricity from Vistra’s Beaver Valley nuclear plant, highlighting a shift toward reliable, round-the-clock power for AI data centers. This move aligns with broader industry trends, following Meta's similar long-term deals, as tech giants prioritize stable energy sources to meet the surging demands of AI infrastructure.",
+            "link": "https://financebuzz.com/news/amazon-vistra-nuclear-power-deal",
+            "timestamp": 1798108800000,
+            "date": "2026-12-24"
+        },
         {
             "title": "Freedom Holding Advances Kazakhstan AI Development With $400 Mln Nvidia Equipment Order - Nasdaq",
             "summary_en": "Freedom Holding is accelerating AI infrastructure development in Kazakhstan by securing a $400 million order for Nvidia hardware.",
@@ -692,13 +699,6 @@
             "summary_en": "Employees at OpenAI and Anthropic warn that internal AI models have become too powerful to safely control, prompting companies to implement new safety protocols that may significantly slow the pace of future releases.",
             "link": "https://thenationaldesk.com/news/americas-news-now/ai-company-employees-warn-internal-models-are-too-powerful-to-safely-release-report-anthropic-openai-rrt",
             "timestamp": 1795640282000,
-            "date": "2026-11-25"
-        },
-        {
-            "title": "California sues OpenAI over alleged unsafe AI development practices - Jurist.org",
-            "summary_en": "California Attorney General Rob Bonta has sued OpenAI, alleging the company misled the public regarding safety protocols and created a public nuisance by failing to implement adequate safeguards for its AI models.",
-            "link": "https://www.jurist.org/news/2026/11/california-sues-openai-over-alleged-unsafe-ai-development-practices",
-            "timestamp": 1795632007000,
             "date": "2026-11-25"
         }
     ]

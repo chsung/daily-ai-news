@@ -1,6 +1,13 @@
 {
-    "last_update": "2026-12-24 10:00:59",
+    "last_update": "2026-12-24 20:31:31",
     "articles": [
+        {
+            "title": "California sues OpenAI over alleged unsafe AI development practices - Jurist.org",
+            "summary_en": "California Attorney General Rob Bonta has sued OpenAI, alleging the company misled the public regarding safety protocols and created a public nuisance by failing to implement adequate safeguards for its AI models.",
+            "link": "https://www.jurist.org/news/2026/11/california-sues-openai-over-alleged-unsafe-ai-development-practices",
+            "timestamp": 1795632007000,
+            "date": "2026-11-25"
+        },
         {
             "title": "AWS CFO John Felton explains Amazon's record $220 billion AI push - Business Insider",
             "summary_en": "AWS CFO John Felton announced a record $220 billion capital expenditure for AI infrastructure, emphasizing a strategy of securing long-term assets like power and land early while delaying server purchases to align with actual customer demand.",
@@ -692,13 +699,6 @@
             "summary_en": "Regulatory authorities are intensifying restrictions on the construction and operation of data centers as the rapid expansion of AI infrastructure places unprecedented demands on local resources.",
             "link": "https://www.reuters.com/legal/litigation/where-authorities-are-restricting-data-centres-amid-ai-boom-2026-11-05",
             "timestamp": 1793890846000,
-            "date": "2026-11-05"
-        },
-        {
-            "title": "Google could take stake in bitcoin miner TeraWulf’s $19 billion AI project if Anthropic defaults - CoinDesk",
-            "summary_en": "Google has reportedly secured an option to acquire a stake in bitcoin miner TeraWulf’s $19 billion AI data center project in the event that Anthropic fails to meet its contractual obligations.",
-            "link": "https://www.coindesk.com/tech/2026/11/05/google-could-take-ownership-stake-in-bitcoin-miner-terawulf-s-ai-project-if-anthropic-defaults",
-            "timestamp": 1793885380000,
             "date": "2026-11-05"
         }
     ]
