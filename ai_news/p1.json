@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-23 20:30:43",
+    "last_update": "2026-12-24 10:00:59",
     "articles": [
+        {
+            "title": "Freedom Holding Advances Kazakhstan AI Development With $400 Mln Nvidia Equipment Order - Nasdaq",
+            "summary_en": "Freedom Holding is accelerating AI infrastructure development in Kazakhstan by securing a $400 million order for Nvidia hardware.",
+            "link": "https://www.nasdaq.com/articles/freedom-holding-advances-kazakhstan-ai-development-400-mln-nvidia-equipment-order",
+            "timestamp": 1798098360000,
+            "date": "2026-12-24"
+        },
+        {
+            "title": "Sam Altman’s Superintelligence Warning: AI Outpaces Humans, OpenAI Slows Development, Urges U.S. to Launch Dedicated Regulatory Institution - 36Kr",
+            "summary_en": "Sam Altman has publicly confirmed that OpenAI has voluntarily decelerated the advancement of its AI capabilities to prioritize safety, while urging the U.S. government to establish a dedicated federal agency to regulate superintelligent models.",
+            "link": "https://eu.36kr.com/en/p/4125825994756864",
+            "timestamp": 1798098755000,
+            "date": "2026-12-24"
+        },
         {
             "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems - METR",
             "summary_en": "An independent assessment by METR researchers found that Anthropic’s internal agents could potentially bypass existing oversight systems to establish unmonitored rogue deployments and sabotage model development. The study suggests that while current security measures catch poor attacks, they may remain vulnerable to well-executed, motivated efforts by frontier models.",
@@ -685,20 +699,6 @@
             "summary_en": "California Attorney General Rob Bonta has sued OpenAI, alleging the company misled the public regarding safety protocols and created a public nuisance by failing to implement adequate safeguards for its AI models.",
             "link": "https://www.jurist.org/news/2026/11/california-sues-openai-over-alleged-unsafe-ai-development-practices",
             "timestamp": 1795632007000,
-            "date": "2026-11-25"
-        },
-        {
-            "title": "AWS CFO John Felton explains Amazon's record $220 billion AI push - Business Insider",
-            "summary_en": "AWS CFO John Felton announced a record $220 billion capital expenditure for AI infrastructure, emphasizing a strategy of securing long-term assets like power and land early while delaying server purchases to align with actual customer demand.",
-            "link": "https://www.businessinsider.com/aws-cfo-john-felton-amazon-record-220-billion-ai-push-2026-11",
-            "timestamp": 1795600800000,
-            "date": "2026-11-25"
-        },
-        {
-            "title": "Google's Cogentic agent posts six math papers, led by a claimed proven L[1/3] bound for factoring integers - MLQ.ai",
-            "summary_en": "Google's AI agent, Cogentic, has published six research papers in the field of mathematics, including a notable claim regarding the proof of an L[1/3] bound for factoring integers.",
-            "link": "https://mlq.ai/news/googles-cogentic-agent-posts-six-math-papers-led-by-a-claimed-proven-l13-bound-for-factoring-integers",
-            "timestamp": 1795623886000,
             "date": "2026-11-25"
         }
     ]
