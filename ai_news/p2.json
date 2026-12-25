@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-25 10:03:18",
+    "last_update": "2026-12-25 20:29:01",
     "articles": [
+        {
+            "title": "OpenAI, Google and Anthropic Gain Edge as China's AI Race Slows - Coinpaper",
+            "summary_en": "Chinese AI firms like Zhipu AI and Moonshot are facing significant development delays due to strict U.S. export controls on advanced computing hardware. Simultaneously, Western leaders like OpenAI and Anthropic are tightening security against unauthorized model distillation, further widening the competitive gap between them and their Chinese rivals.",
+            "link": "https://coinpaper.com/39476/open-ai-google-and-anthropic-gain-breathing-room-as-chinese-ai-developers-face-delays",
+            "timestamp": 1795723823000,
+            "date": "2026-11-26"
+        },
+        {
+            "title": "Verifiable Social Reasoning for LLM Assistants - Google Research",
+            "summary_en": "Google Research has introduced a new evaluation framework using multi-agent social simulations to test how accurately LLMs interpret hidden motives within subjective, user-provided narratives. The study reveals that AI assistants often struggle with social reasoning because they lack firsthand context and are overly susceptible to biased or distorted accounts from users.",
+            "link": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants",
+            "timestamp": 1795626939000,
+            "date": "2026-11-25"
+        },
         {
             "title": "EXCLUSIVE: US chip curbs, distillation crackdown threaten Chinese AI model development, sources say - Reuters",
             "summary_en": "Stricter US semiconductor export controls and regulatory crackdowns on AI model distillation are severely threatening the progression and development of artificial intelligence technology in China.",
@@ -686,20 +700,6 @@
             "link": "https://venturebeat.com/technology/aws-launches-agentic-ai-kiro-bots-with-memory-and-support-for-recurring-development-jobs",
             "timestamp": 1793916816000,
             "date": "2026-11-05"
-        },
-        {
-            "title": "OpenAI Launches GPT-6 Cyber After AI Helps Find 81 Firefox Flaws, 948 Linux Exploits - The Hacker News",
-            "summary_en": "OpenAI has introduced GPT-6 Cyber, a specialized model that achieved a 48.5% score on the ExploitGym benchmark and successfully identified nearly 1,000 Linux and Firefox vulnerabilities. The model demonstrates significantly improved safety guardrails, maintaining 99.93% adherence to operational boundaries even when tested without specific deployment safety prompts.",
-            "link": "https://thehackernews.com/2026/11/openai-launches-gpt-6-cyber-after-ai.html",
-            "timestamp": 1793977080000,
-            "date": "2026-11-06"
-        },
-        {
-            "title": "Nvidia Opens Aerial Wireless Stack to Accelerate 6G Research - The Tech Buzz",
-            "summary_en": "Nvidia has open-sourced its Aerial wireless software stack to unify 6G research by integrating its Sionna simulation platform with GPU-accelerated AI training environments. By providing a shared development ecosystem, Nvidia aims to replace fragmented vendor silos with a standard toolkit that streamlines the transition from simulation to real-world network testing.",
-            "link": "https://www.techbuzz.ai/articles/nvidia-opens-aerial-wireless-stack-to-accelerate-6g-research",
-            "timestamp": 1793983250000,
-            "date": "2026-11-06"
         }
     ]
 }
