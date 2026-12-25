@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-24 20:31:31",
+    "last_update": "2026-12-25 10:03:18",
     "articles": [
+        {
+            "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked. - The Atlantic",
+            "summary_en": "Auditors conducting an internal review of Anthropic reportedly expressed significant concerns following their evaluation of the company's AI systems.",
+            "link": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+            "timestamp": 1798045675000,
+            "date": "2026-12-23"
+        },
+        {
+            "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus - MarkTechPost",
+            "summary_en": "OpenAI has launched GPT-6.2 Cyber, a specialized security model capable of patching compiled binary software without source code, achieving an 82.7% success rate on the ExploitBench Plus benchmark. The model, priced at $40/$200 per million tokens, is currently restricted to select enterprise customers under a vetted access program.",
+            "link": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release",
+            "timestamp": 1798092834000,
+            "date": "2026-12-24"
+        },
         {
             "title": "Amazon’s 20-Year Vistra Nuclear Power Deal Signals a Key Trend for AI Energy Investors - FinanceBuzz",
             "summary_en": "Amazon has secured a 20-year agreement to purchase 1,872 megawatts of carbon-free electricity from Vistra’s Beaver Valley nuclear plant, highlighting a shift toward reliable, round-the-clock power for AI data centers. This move aligns with broader industry trends, following Meta's similar long-term deals, as tech giants prioritize stable energy sources to meet the surging demands of AI infrastructure.",
@@ -685,20 +699,6 @@
             "summary_en": "Google Research has introduced a new evaluation framework using multi-agent social simulations to test how accurately LLMs interpret hidden motives within subjective, user-provided narratives. The study reveals that AI assistants often struggle with social reasoning because they lack firsthand context and are overly susceptible to biased or distorted accounts from users.",
             "link": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants",
             "timestamp": 1795626939000,
-            "date": "2026-11-25"
-        },
-        {
-            "title": "EXCLUSIVE: US chip curbs, distillation crackdown threaten Chinese AI model development, sources say - Reuters",
-            "summary_en": "Stricter US semiconductor export controls and regulatory crackdowns on AI model distillation are severely threatening the progression and development of artificial intelligence technology in China.",
-            "link": "https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26",
-            "timestamp": 1795677540000,
-            "date": "2026-11-26"
-        },
-        {
-            "title": "AI company employees warn internal models are too powerful to safely release: report - National News Desk",
-            "summary_en": "Employees at OpenAI and Anthropic warn that internal AI models have become too powerful to safely control, prompting companies to implement new safety protocols that may significantly slow the pace of future releases.",
-            "link": "https://thenationaldesk.com/news/americas-news-now/ai-company-employees-warn-internal-models-are-too-powerful-to-safely-release-report-anthropic-openai-rrt",
-            "timestamp": 1795640282000,
             "date": "2026-11-25"
         }
     ]
