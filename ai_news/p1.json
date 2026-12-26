@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-26 09:37:20",
+    "last_update": "2026-12-26 19:20:26",
     "articles": [
+        {
+            "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops - Tom's Hardware",
+            "summary_en": "Fermion Research has released Neutrino-2, a 26.4-billion parameter reasoning model compressed to 4.8GB that can run on consumer hardware like a fanless MacBook Air. While it achieves high speeds using a small draft model, users report significant issues with the model getting stuck in repetitive execution loops.",
+            "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+            "timestamp": 1798293600000,
+            "date": "2026-12-26"
+        },
+        {
+            "title": "At Least 16 Leave OpenAI, Anthropic and Other AI Labs in ‘Pace-Quitting’ Trend - ClashReport",
+            "summary_en": "A wave of 'pace-quitting' has seen at least 16 researchers and engineers exit major AI labs like OpenAI and Anthropic since February 2026, citing concerns over rapid development cycles and insufficient safety oversight. These former employees are increasingly transitioning to nonprofit auditing roles and policy advocacy to push for stricter AI regulation.",
+            "link": "https://clashreport.com/world/articles/at-least-16-leave-openai-anthropic-and-other-ai-labs-in-pace-quitting-trend-atun8ei1ok9",
+            "timestamp": 1798292280000,
+            "date": "2026-12-26"
+        },
+        {
+            "title": "Labs like METR, Apollo compete with OpenAI, Anthropic for safety staff - Business Insider",
+            "summary_en": "AI safety organizations like METR and Apollo are struggling to meet demand as they compete with well-funded frontier labs for elite technical talent, with some roles offering salaries up to $687,759. Despite a surge in applicant interest, safety firms report being severely talent-constrained as they attempt to independently audit the increasingly complex systems produced by companies like OpenAI.",
+            "link": "https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12",
+            "timestamp": 1798192800000,
+            "date": "2026-12-25"
+        },
         {
             "title": "Microsoft caught hackers ‘arguing’ with their AI agents, chats pulled from hundreds of servers that hackers left open - The Times of India",
             "summary_en": "Microsoft researchers discovered hundreds of exposed hacker servers containing logs of cybercriminals expressing frustration with AI agents that provided inconsistent data and failed to follow operational instructions. These transcripts reveal that attackers are increasingly using AI tools like CyberStrikeAI, which frequently hallucinate fake financial data or misinterpret complex commands during illicit activities.",
@@ -679,27 +700,6 @@
             "link": "https://techwireasia.com/2026/11/anthropic-ai-agent-sandbox-security-risks",
             "timestamp": 1795752980000,
             "date": "2026-11-27"
-        },
-        {
-            "title": "\"The flashing red lights couldn't be brighter\": Democrats demand new restrictions on AI - Axios",
-            "summary_en": "Democratic lawmakers are intensifying calls for stringent federal regulations on artificial intelligence, citing heightened concerns over the technology's rapid advancement and potential societal risks.",
-            "link": "https://www.axios.com/2026/11/25/democrats-ai-safety-restrictions-openai-anthropic-axios",
-            "timestamp": 1795659635000,
-            "date": "2026-11-26"
-        },
-        {
-            "title": "OpenAI and Anthropic Design Proteins for Drug Development - 조선일보",
-            "summary_en": "OpenAI's GPT-6.2 and Anthropic's Claude are entering the bio-tech space by successfully designing proteins for drug development, though they still rely on specialized tools for structural accuracy and remain years away from clinical application.",
-            "link": "https://www.chosun.com/english/industry-en/2026/11/27/ZDPH2DNN5VHPXHAZNHDA2HJI5Y",
-            "timestamp": 1795734587000,
-            "date": "2026-11-26"
-        },
-        {
-            "title": "Google's Cogentic agent posts six math papers, led by a claimed proven L[1/3] bound for factoring integers - MLQ.ai",
-            "summary_en": "Google’s Cogentic AI agent has demonstrated advanced reasoning capabilities by authoring six mathematics papers, including a notable claim regarding a proof for integer factorization bounds.",
-            "link": "https://mlq.ai/news/googles-cogentic-agent-posts-six-math-papers-led-by-a-claimed-proven-l13-bound-for-factoring-integers/",
-            "timestamp": 1795623886000,
-            "date": "2026-11-25"
         }
     ]
 }
