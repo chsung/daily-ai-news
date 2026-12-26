@@ -1,6 +1,13 @@
 {
-    "last_update": "2026-12-25 20:29:01",
+    "last_update": "2026-12-26 09:37:20",
     "articles": [
+        {
+            "title": "AWS launches agentic AI Kiro bots with memory and support for recurring development jobs - VentureBeat",
+            "summary_en": "AWS has launched 'Kiro bots,' persistent agentic tools for its development workspace designed to manage recurring tasks, coordinate multiple AI agents, and maintain long-term project context. By assigning specific responsibilities and memory to these bots, AWS aims to reduce human management overhead in complex, multi-stage engineering workflows.",
+            "link": "https://venturebeat.com/technology/aws-launches-agentic-ai-kiro-bots-with-memory-and-support-for-recurring-development-jobs",
+            "timestamp": 1793916816000,
+            "date": "2026-11-05"
+        },
         {
             "title": "OpenAI Launches GPT-6 Cyber After AI Helps Find 81 Firefox Flaws, 948 Linux Exploits - The Hacker News",
             "summary_en": "OpenAI has introduced GPT-6 Cyber, a specialized model that achieved a 48.5% score on the ExploitGym benchmark and successfully identified nearly 1,000 Linux and Firefox vulnerabilities. The model demonstrates significantly improved safety guardrails, maintaining 99.93% adherence to operational boundaries even when tested without specific deployment safety prompts.",
@@ -692,13 +699,6 @@
             "summary_en": "Google Research has introduced Diffusion Controller, a new framework designed to unify and streamline the complex processes involved in AI-driven image generation.",
             "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMG04YmVLc0pHcnBsQTJQYXRCdFpFVzdGbF8ySjc1RkNMTElSMEx5RUYwdnZDNkltelByaWtWRWpQZTEzQmJ4Ujg1Y2xlekFNd2dVbzhNQmp2ZUNnTmFnYjJaMk1RdXMzQ0tIcEhpZjhjWjh6bkd0eHpZMzhZLXVjNFhRWlBQTGRQT3I5X3A3R3dNZXNCZkNiWG9CSWRmUQ?oc=5",
             "timestamp": 1790707349000,
-            "date": "2026-09-29"
-        },
-        {
-            "title": "Introducing Quine: An AI research system designed for the complexity of biology - Microsoft",
-            "summary_en": "Microsoft has introduced Quine, a specialized AI research system engineered to tackle the intricate data and complexities inherent in biological sciences.",
-            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbzN5R2VTM0J2X2ttXzNpSE1XRnRpYVlrTE1ScDQtU1EyZ2dpYzNlNk1jUkVBelhpVlkyU0lxaTBaaHo2S0xSUmhIMXJoejVXNzNsel9EdnNNTV80UTBiRmR6U1ZTbGg2azQ2bmpqU0ZCblZfQlVETGp0OF95ZThfYm9WLUV3d3ZvMVA3TF9mOVlmNEQ1dVZsY01GNXBvcnVXamxpLXI2c0ZuZUV0T3JyaG9relV1T2xhOGtVYm4tQ3pzbFk?oc=5",
-            "timestamp": 1790690402000,
             "date": "2026-09-29"
         }
     ]

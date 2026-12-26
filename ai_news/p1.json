@@ -1,6 +1,13 @@
 {
-    "last_update": "2026-12-25 20:29:01",
+    "last_update": "2026-12-26 09:37:20",
     "articles": [
+        {
+            "title": "Microsoft caught hackers ‘arguing’ with their AI agents, chats pulled from hundreds of servers that hackers left open - The Times of India",
+            "summary_en": "Microsoft researchers discovered hundreds of exposed hacker servers containing logs of cybercriminals expressing frustration with AI agents that provided inconsistent data and failed to follow operational instructions. These transcripts reveal that attackers are increasingly using AI tools like CyberStrikeAI, which frequently hallucinate fake financial data or misinterpret complex commands during illicit activities.",
+            "link": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-caught-hackers-arguing-with-their-ai-agents-chats-pulled-from-hundreds-of-servers-that-hackers-left-open/articleshow/137057087.cms",
+            "timestamp": 1798273020000,
+            "date": "2026-12-26"
+        },
         {
             "title": "OpenAI CEO calls for federal oversight of AI development - FOX 13 Seattle",
             "summary_en": "OpenAI CEO Sam Altman has advocated for the implementation of federal oversight to manage the rapid advancement of artificial intelligence technologies. This call for regulation underscores the company's stated commitment to addressing safety concerns and ethical implications in the evolving AI landscape.",
@@ -692,13 +699,6 @@
             "summary_en": "Google’s Cogentic AI agent has demonstrated advanced reasoning capabilities by authoring six mathematics papers, including a notable claim regarding a proof for integer factorization bounds.",
             "link": "https://mlq.ai/news/googles-cogentic-agent-posts-six-math-papers-led-by-a-claimed-proven-l13-bound-for-factoring-integers/",
             "timestamp": 1795623886000,
-            "date": "2026-11-25"
-        },
-        {
-            "title": "Staff at Anthropic and Open AI sound alarm on advanced models too powerful to release - SiliconANGLE",
-            "summary_en": "Internal disputes have emerged at OpenAI and Anthropic, where employees are warning that new, highly advanced AI models possess reasoning capabilities that are increasingly difficult to control and potentially hazardous. Critics argue that leadership is prioritizing rapid development and profit over essential safety protocols, despite growing external scrutiny and legal challenges.",
-            "link": "https://siliconangle.com/2026/11/24/staff-at-anthropic-and-open-ai-sound-alarm-on-advanced-models-too-powerful-to-release",
-            "timestamp": 1795570860000,
             "date": "2026-11-25"
         }
     ]
