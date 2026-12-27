@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-26 19:20:26",
+    "last_update": "2026-12-27 09:59:49",
     "articles": [
+        {
+            "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models - South China Morning Post",
+            "summary_en": "Chinese developers, including Ant Group’s InclusionAI team, have implemented a 'No Claude' license to legally prohibit Anthropic from using their source code and research for model training. This move serves as a strategic retaliation against Anthropic’s own policies that restrict the use of its AI models in specific research contexts.",
+            "link": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+            "timestamp": 1798361957000,
+            "date": "2026-12-27"
+        },
+        {
+            "title": "Nvidia to build advanced AI models, says Jensen Huang - UkrMedia News",
+            "summary_en": "Nvidia CEO Jensen Huang clarified that the company is evolving into an AI model developer focused on specialized industrial applications rather than competing with general-purpose chatbot leaders. Nvidia aims to anchor its ecosystem through five open model families, such as Nemotron and BioNeMo, while transitioning to a hardware-leasing model to navigate complex export regulations and maintain control over its technology.",
+            "link": "https://ukrmedia.news/en/science-tech/nvidia-frontier-ai-models-huang-strategy",
+            "timestamp": 1798356096000,
+            "date": "2026-12-27"
+        },
         {
             "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops - Tom's Hardware",
             "summary_en": "Fermion Research has released Neutrino-2, a 26.4-billion parameter reasoning model compressed to 4.8GB that can run on consumer hardware like a fanless MacBook Air. While it achieves high speeds using a small draft model, users report significant issues with the model getting stuck in repetitive execution loops.",
@@ -686,20 +700,6 @@
             "link": "https://techgig.com/news/industry/anthropic-ceo-amodei-urges-human-oversight-in-ai-development/136235979",
             "timestamp": 1795842225000,
             "date": "2026-11-28"
-        },
-        {
-            "title": "Behind Fujitsu and Google Cloud’s Enterprise AI Strategy - AI Magazine",
-            "summary_en": "Fujitsu and Google Cloud have expanded their partnership to accelerate secure enterprise AI adoption by integrating Google’s Gemini and cybersecurity stack with Fujitsu’s proprietary AI models and infrastructure expertise. This collaboration focuses on overcoming data sovereignty concerns by utilizing 'customer zero' internal testing and deploying Google Distributed Cloud within closed, highly regulated environments.",
-            "link": "https://aimagazine.com/news/behind-fujitsu-and-google-clouds-enterprise-ai-strategy",
-            "timestamp": 1795780076000,
-            "date": "2026-11-27"
-        },
-        {
-            "title": "Anthropic research reveals AI agent sandbox security risks - Tech Wire Asia",
-            "summary_en": "Recent research from Anthropic has highlighted critical security vulnerabilities inherent in AI agent sandboxes. These findings underscore the emerging risks associated with deploying autonomous AI agents in isolated environments where security protocols can be bypassed.",
-            "link": "https://techwireasia.com/2026/11/anthropic-ai-agent-sandbox-security-risks",
-            "timestamp": 1795752980000,
-            "date": "2026-11-27"
         }
     ]
 }
