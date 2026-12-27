@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-27 09:59:49",
+    "last_update": "2026-12-27 19:32:38",
     "articles": [
+        {
+            "title": "Google starts blocking Gemini from code-breaking research, weeks after publishing AI-assisted RSA attacks - CASRAI",
+            "summary_en": "Google has implemented safeguards on its Gemini models to block requests related to breaking cryptographic schemes and weakening mathematical hardness assumptions. This move follows Google's own November research demonstrating AI-assisted methods to accelerate the factoring of numbers used in RSA encryption.",
+            "link": "https://casrai.org/news/google-gemini-cryptanalysis-safeguards-2026",
+            "timestamp": 1798383896000,
+            "date": "2026-12-27"
+        },
+        {
+            "title": "Amazon rethinks AI shopping strategy, opens platform to third-party agents amid Meta and OpenAI talks - Storyboard18",
+            "summary_en": "Amazon is shifting its strategy to permit select third-party AI assistants on its platform while engaging in complex partnership talks with Meta and OpenAI. The company faces a strategic dilemma, aiming to retain control over advertising revenue and user data as external AI agents threaten to disrupt traditional e-commerce traffic.",
+            "link": "https://www.storyboard18.com/digital/amazon-rethinks-ai-shopping-strategy-opens-platform-to-third-party-agents-amid-meta-and-openai-talks-ws-l-117578.htm",
+            "timestamp": 1798372861000,
+            "date": "2026-12-27"
+        },
         {
             "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models - South China Morning Post",
             "summary_en": "Chinese developers, including Ant Group’s InclusionAI team, have implemented a 'No Claude' license to legally prohibit Anthropic from using their source code and research for model training. This move serves as a strategic retaliation against Anthropic’s own policies that restrict the use of its AI models in specific research contexts.",
@@ -685,20 +699,6 @@
             "summary_en": "GIGABYTE reportedly dismissed its software team following AI-assisted reverse engineering that identified its Control Center as the cause of severe frame-pacing stutters on NVIDIA GPUs. The research revealed that the software's RGB lighting module interfered with display drivers, prompting the company to release an update and advise users to switch to static lighting to mitigate performance drops.",
             "link": "https://wccftech.com/gigabyte-control-center-development-team-fired-ai-analysis-frame-pacing-nvidia-gpus",
             "timestamp": 1795846922000,
-            "date": "2026-11-28"
-        },
-        {
-            "title": "Sber open-sources 708B GigaChat 4 MoE under MIT licence, and 6 more stories - Howl.Link",
-            "summary_en": "Sber has released its 708B parameter GigaChat 4 Mixture-of-Experts (MoE) model under an open-source MIT license.",
-            "link": "https://t.co/CjFvM7N9P1",
-            "timestamp": 1795839694000,
-            "date": "2026-11-28"
-        },
-        {
-            "title": "Anthropic CEO Amodei urges human oversight in AI development - TechGig",
-            "summary_en": "Anthropic CEO Dario Amodei is calling for rigorous human oversight in AI development to prevent risks associated with recursive self-improvement and unchecked model autonomy. He advocates for a measured approach to deployment that prioritizes democratic governance and human decision-making over pure efficiency.",
-            "link": "https://techgig.com/news/industry/anthropic-ceo-amodei-urges-human-oversight-in-ai-development/136235979",
-            "timestamp": 1795842225000,
             "date": "2026-11-28"
         }
     ]
