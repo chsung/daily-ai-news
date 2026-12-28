@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-27 19:32:38",
+    "last_update": "2026-12-28 11:03:20",
     "articles": [
+        {
+            "title": "AI is collapsing centuries of math and science research into days — is The Singularity upon us? - VentureBeat",
+            "summary_en": "The integration of AI with formal proof assistants like Lean has dramatically accelerated scientific discovery, evidenced by the machine-verified proof of the 167-year-old Riemann Hypothesis in just ten days. This shift has fundamentally altered the pace of research, leading leading experts like Google DeepMind’s Shane Legg to recalibrate their timelines for the arrival of AGI.",
+            "link": "https://venturebeat.com/technology/ai-is-collapsing-centuries-of-math-and-science-research-into-days-is-the-singularity-upon-us",
+            "timestamp": 1795806970000,
+            "date": "2026-11-27"
+        },
+        {
+            "title": "GIGABYTE’s Control Center Development Team Was Fired After AI Analysis Revealed The Software Was Causing Frame-Pacing Issues On NVIDIA GPUs - Wccftech",
+            "summary_en": "GIGABYTE reportedly dismissed its software team following AI-assisted reverse engineering that identified its Control Center as the cause of severe frame-pacing stutters on NVIDIA GPUs. The research revealed that the software's RGB lighting module interfered with display drivers, prompting the company to release an update and advise users to switch to static lighting to mitigate performance drops.",
+            "link": "https://wccftech.com/gigabyte-control-center-development-team-fired-ai-analysis-frame-pacing-nvidia-gpus",
+            "timestamp": 1795846922000,
+            "date": "2026-11-28"
+        },
         {
             "title": "Sber open-sources 708B GigaChat 4 MoE under MIT licence, and 6 more stories - Howl.Link",
             "summary_en": "Sber has released its 708B parameter GigaChat 4 Mixture-of-Experts (MoE) model under an open-source MIT license.",
@@ -686,20 +700,6 @@
             "link": "https://mlq.ai/news/meta-strategy-chief-dave-wehner-leaves-to-become-cfo-of-ai-inference-startup-fireworks",
             "timestamp": 1794044388000,
             "date": "2026-11-07"
-        },
-        {
-            "title": "Facing Backlash, Meta Pulls Down Terms of Service That Pushed New AI Media Strategy | San Jose Inside - San Jose Inside",
-            "summary_en": "Meta has indefinitely postponed its controversial plan to scrape data from business account websites to train AI models following intense backlash from news publishers and lawmakers. Critics, including European press associations, argued the policy violated federal IP protections and the EU's Digital Markets Act by forcing publishers to provide content for competing AI products without compensation.",
-            "link": "https://www.sanjoseinside.com/business/facing-backlash-meta-pulls-down-terms-of-service-that-pushed-new-ai-media-strategy",
-            "timestamp": 1793989287000,
-            "date": "2026-11-06"
-        },
-        {
-            "title": "Google Acquires Crusoe’s Wyoming Data Center Site - Crusoe",
-            "summary_en": "Google has acquired a pre-developed data center site in Wyoming from Crusoe, which includes a hybrid power strategy utilizing fuel cells and natural gas turbines. The deal marks a strategic move by Google to secure AI-ready infrastructure, leveraging Crusoe's work on governmental approvals and carbon capture integration.",
-            "link": "https://www.crusoe.ai/resources/newsroom/crusoe-wyoming-data-center-campus-update",
-            "timestamp": 1793991587000,
-            "date": "2026-11-06"
         }
     ]
 }

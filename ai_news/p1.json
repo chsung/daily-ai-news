@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-27 19:32:38",
+    "last_update": "2026-12-28 11:03:20",
     "articles": [
+        {
+            "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates - infoq.com",
+            "summary_en": "Google has expanded its Android CLI and developer skills repository to streamline AI-assisted coding, providing agents with structured tools for tasks ranging from UI rendering to performance profiling. This update integrates directly into AI workflows, allowing agents to verify UI via rendered previews and optimize Jetpack Compose code with official, evaluation-backed guidance.",
+            "link": "https://www.infoq.com/news/2026/12/android-cli-skills-updates",
+            "timestamp": 1798398110000,
+            "date": "2026-12-27"
+        },
+        {
+            "title": "Google restricts cryptography prompts in Gemini - Business Insider",
+            "summary_en": "Google has restricted Gemini from processing prompts related to cryptography, joining Anthropic and OpenAI in limiting access to tools that could potentially identify critical security vulnerabilities. This policy shift follows an NSA warning regarding the risk of AI-driven exploits, though critics argue the move hinders legitimate research aimed at strengthening internet security.",
+            "link": "https://www.businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12",
+            "timestamp": 1798400040000,
+            "date": "2026-12-27"
+        },
         {
             "title": "Google starts blocking Gemini from code-breaking research, weeks after publishing AI-assisted RSA attacks - CASRAI",
             "summary_en": "Google has implemented safeguards on its Gemini models to block requests related to breaking cryptographic schemes and weakening mathematical hardness assumptions. This move follows Google's own November research demonstrating AI-assisted methods to accelerate the factoring of numbers used in RSA encryption.",
@@ -686,20 +700,6 @@
             "link": "https://www.efinancialcareers.com/news/ai-technology-banking",
             "timestamp": 1795771544000,
             "date": "2026-11-27"
-        },
-        {
-            "title": "AI is collapsing centuries of math and science research into days — is The Singularity upon us? - VentureBeat",
-            "summary_en": "The integration of AI with formal proof assistants like Lean has dramatically accelerated scientific discovery, evidenced by the machine-verified proof of the 167-year-old Riemann Hypothesis in just ten days. This shift has fundamentally altered the pace of research, leading leading experts like Google DeepMind’s Shane Legg to recalibrate their timelines for the arrival of AGI.",
-            "link": "https://venturebeat.com/technology/ai-is-collapsing-centuries-of-math-and-science-research-into-days-is-the-singularity-upon-us",
-            "timestamp": 1795806970000,
-            "date": "2026-11-27"
-        },
-        {
-            "title": "GIGABYTE’s Control Center Development Team Was Fired After AI Analysis Revealed The Software Was Causing Frame-Pacing Issues On NVIDIA GPUs - Wccftech",
-            "summary_en": "GIGABYTE reportedly dismissed its software team following AI-assisted reverse engineering that identified its Control Center as the cause of severe frame-pacing stutters on NVIDIA GPUs. The research revealed that the software's RGB lighting module interfered with display drivers, prompting the company to release an update and advise users to switch to static lighting to mitigate performance drops.",
-            "link": "https://wccftech.com/gigabyte-control-center-development-team-fired-ai-analysis-frame-pacing-nvidia-gpus",
-            "timestamp": 1795846922000,
-            "date": "2026-11-28"
         }
     ]
 }

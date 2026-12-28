@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-27 19:32:38",
+    "last_update": "2026-12-28 11:03:20",
     "articles": [
+        {
+            "title": "Facing Backlash, Meta Pulls Down Terms of Service That Pushed New AI Media Strategy | San Jose Inside - San Jose Inside",
+            "summary_en": "Meta has indefinitely postponed its controversial plan to scrape data from business account websites to train AI models following intense backlash from news publishers and lawmakers. Critics, including European press associations, argued the policy violated federal IP protections and the EU's Digital Markets Act by forcing publishers to provide content for competing AI products without compensation.",
+            "link": "https://www.sanjoseinside.com/business/facing-backlash-meta-pulls-down-terms-of-service-that-pushed-new-ai-media-strategy",
+            "timestamp": 1793989287000,
+            "date": "2026-11-06"
+        },
+        {
+            "title": "Google Acquires Crusoe’s Wyoming Data Center Site - Crusoe",
+            "summary_en": "Google has acquired a pre-developed data center site in Wyoming from Crusoe, which includes a hybrid power strategy utilizing fuel cells and natural gas turbines. The deal marks a strategic move by Google to secure AI-ready infrastructure, leveraging Crusoe's work on governmental approvals and carbon capture integration.",
+            "link": "https://www.crusoe.ai/resources/newsroom/crusoe-wyoming-data-center-campus-update",
+            "timestamp": 1793991587000,
+            "date": "2026-11-06"
+        },
         {
             "title": "Democrats planning flood of AI bills when they take control of Congress - Reuters",
             "summary_en": "Democratic lawmakers in the U.S. are reportedly preparing to introduce a significant volume of artificial intelligence-focused legislation upon gaining control of Congress.",
@@ -686,20 +700,6 @@
             "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQdDJFV0hheDJFSlF1ZzF3X0R6WUlCTlE1bEVweU5iYmoxejNtMTRSVzJpekVZTTRMV2ZxamI3b05IMU55Tm9aMlRWMGRvWEJQS3RqMFpQM09qaVZRbFFyS1hSN0Y0SnpKRmF2VTl2U3R3c1RmWk1yRFJfVU5VcmUzZjhYVlhITUg1X1JOanFaSVlXVnRaQ2l4d3dURDdlekt3OF9MQS1UUXE4dzU5amtMMzQwdTAzdklUNWxnV3lSRmRLQndEYTBBU0lwWmNpdGtXUjdQTHBWTDF2RkljNXd6UjVhVXdhZTB1aWI5MDdjTmVxVFVjSzYwdE15MmNaelpDLUltVG5VSHFwaGl2d1luMjVrRkIzNzB0emJQZDFBZ21FUXpJOC1ieUpxNHp3a2VvNkw5aWROWkZBMTlOMmU0NHRyNkZyMmpBZjRMSmM3c19pQVlHVnJaZGFqTDhnMEZBVWJ5OElLUnIyUS15aGJqemgxa2FIUHlnVkE?oc=5",
             "timestamp": 1790863200000,
             "date": "2026-10-01"
-        },
-        {
-            "title": "US trade regulator opens investigation into AI giants including Anthropic and OpenAI - theguardian.com",
-            "summary_en": "The U.S. Federal Trade Commission has launched an antitrust investigation into major AI developers, including Anthropic and OpenAI, to examine competitive practices in the sector.",
-            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcWF1VUlLZVBPSkduVjFQcVdFR3VYbFNtbTdMU1hkUndzUFNnREVMTEIxR3o4WDFzSWxRcG9IbzRYODFnWXRsdWRKclNOVXdVSXRhYlJ4c3ZKU3NpbS1FZFBBUGZpVTFKXzc1V2hPczFqOTRSVVhEMjB4dDloZE42RC12bE9jXzNtZlE?oc=5",
-            "timestamp": 1790793300000,
-            "date": "2026-09-30"
-        },
-        {
-            "title": "Google 뉴스 - VentureBeat",
-            "summary_en": "VentureBeat continues to track the latest developments in the global artificial intelligence industry, providing ongoing coverage of Google's strategic shifts and product updates.",
-            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbV9aRXc0YUkwWEFxRXAtLUpoTDJ6WGRpUWpzRGwtWG82TUU1RGJ6Si1lUzlxYUE5a1UxNEZmUG5kT09kcnd6TUhoeTJWUnZ1UkF2eGZIcHg2d2FvZ19GVXhvbUQ3WlREX05yNmdsdlI4RWg3ZGlNTzhzVmhmbV9NMWJvSk4wMlFZNjNxaFRSVlFQSWhocU1GQjU4TDJVVmdNdjVBdzhnUFc1RWc1YVN4NU41NUZhMnJQeFFtX0NtQU9BekxuVkxKVHNTTkwyald6a0Rv?oc=5",
-            "timestamp": 1790799809000,
-            "date": "2026-09-30"
         }
     ]
 }
