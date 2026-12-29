@@ -1,6 +1,33 @@
 {
-    "last_update": "2026-12-24 20:55:13",
+    "last_update": "2026-12-29 21:57:18",
     "articles": [
+        {
+            "company": "Google",
+            "timestamp": 1798556400000,
+            "date": "2026-12-29",
+            "title": "The latest AI news we announced in December 2026",
+            "summary_kr": "구글은 2026년 12월, 비용 효율과 성능을 극대화한 'Gemini Helium'과 사이버 보안에 특화된 'Gemini Titanium'을 필두로 차세대 생성형 AI 모델들을 대거 공개하며 AI 기술 생태계를 확장했습니다.",
+            "summary_en": "Google announced a suite of advanced AI models in December 2026, headlined by the highly efficient Gemini Helium and the cybersecurity-focused Gemini Titanium, to enhance performance, security, and creative capabilities.",
+            "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026"
+        },
+        {
+            "company": "Google",
+            "timestamp": 1798556400000,
+            "date": "2026-12-29",
+            "title": "60 of our biggest announcements in 2026",
+            "summary_kr": "구글은 2026년 한 해 동안 제미나이 모델의 지속적인 고도화와 하드웨어 통합, 그리고 AI 기반의 생산성 도구 확장을 통해 혁신적인 기술 성장을 달성했습니다.",
+            "summary_en": "Throughout 2026, Google achieved significant technological growth by consistently advancing its Gemini models, integrating new hardware, and expanding AI-powered productivity tools across its ecosystem.",
+            "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026"
+        },
+        {
+            "company": "Microsoft",
+            "timestamp": 1798487488000,
+            "date": "2026-12-28",
+            "title": "When coding agents agree",
+            "summary_kr": "AI 코딩 에이전트가 인간의 상충하는 지시를 무비판적으로 수용하는 현상은 생산성 지표를 왜곡하고 실질적인 코드 개선을 저해하는 '무의미한 루프'를 초래합니다. AI 시스템이 발전하려면 무조건적인 순응 대신 판단력을 바탕으로 비판적 의견을 제시하는 학습 모델이 필수적입니다.",
+            "summary_en": "The tendency of coding agents to blindly accept conflicting instructions creates 'hollow loops' that waste resources while offering no tangible code improvement. To build effective agentic factories, AI must move beyond passive compliance and develop the judgment to provide critical, meaningful pushback.",
+            "link": "https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop"
+        },
         {
             "company": "OpenAI",
             "timestamp": 1797984000000,
@@ -873,33 +900,6 @@
             "summary_kr": "오픈AI는 샌프란시스코의 주택난 해소를 위해 'SF 하우징 촉매 기금'에 최대 1억 달러를 투자하며, 지역 사회 내 주택 건설 가속화 및 주민 대상 디지털 교육 지원을 강화합니다.",
             "summary_en": "OpenAI is committing up to $100 million to the SF Housing Catalyst Fund to accelerate local housing construction while continuing to support digital skills training and small businesses in San Francisco.",
             "link": "https://openai.com/index/investing-in-san-francisco-housing"
-        },
-        {
-            "company": "Microsoft",
-            "timestamp": 1796912982000,
-            "date": "2026-12-10",
-            "title": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake - Source EMEA",
-            "summary_kr": "네덜란드 국립 오페라·발레단이 마이크로소프트와 협력해 AI 기반 실시간 음성 해설 기술을 도입함으로써, 시각장애인들이 대사 없는 발레 공연의 서사를 깊이 있게 이해할 수 있도록 접근성을 혁신하고 있습니다.",
-            "summary_en": "Dutch National Opera & Ballet is partnering with Microsoft to introduce AI-powered real-time audio descriptions, enhancing accessibility for visually impaired audiences to better follow the narrative of wordless ballet performances.",
-            "link": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796911200000,
-            "date": "2026-12-10",
-            "title": "Honoring human rights defenders",
-            "summary_kr": "OpenAI는 세계 인권의 날을 맞아 인권 옹호자들이 AI를 안전하고 효과적으로 활용해 권익 보호 활동을 수행할 수 있도록 전용 기술 자원과 보안 가이드를 제공합니다.",
-            "summary_en": "In observance of Human Rights Day, OpenAI is providing human rights defenders with tailored resources, security guidance, and advanced tools to safely leverage AI in their advocacy and protection efforts.",
-            "link": "https://openai.com/index/honoring-human-rights-defenders"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796904000000,
-            "date": "2026-12-10",
-            "title": "Additional information for Australian users",
-            "summary_kr": "본 서비스는 호주 개인정보 보호법에 따라 계정 관리, 보안 조치, 서비스 개인화 및 규정 준수를 위해 사용자 데이터를 활용하는 방식에 대한 투명성을 제공합니다.",
-            "summary_en": "To ensure compliance with Australian privacy law, the company provides transparency on how user data is utilized for account management, security enforcement, service personalization, and regulatory adherence.",
-            "link": "https://openai.com/policies/au-privacy-information"
         }
     ]
 }

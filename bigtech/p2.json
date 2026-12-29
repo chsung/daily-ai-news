@@ -1,6 +1,33 @@
 {
-    "last_update": "2026-12-24 20:55:13",
+    "last_update": "2026-12-29 21:57:18",
     "articles": [
+        {
+            "company": "Microsoft",
+            "timestamp": 1796912982000,
+            "date": "2026-12-10",
+            "title": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake - Source EMEA",
+            "summary_kr": "네덜란드 국립 오페라·발레단이 마이크로소프트와 협력해 AI 기반 실시간 음성 해설 기술을 도입함으로써, 시각장애인들이 대사 없는 발레 공연의 서사를 깊이 있게 이해할 수 있도록 접근성을 혁신하고 있습니다.",
+            "summary_en": "Dutch National Opera & Ballet is partnering with Microsoft to introduce AI-powered real-time audio descriptions, enhancing accessibility for visually impaired audiences to better follow the narrative of wordless ballet performances.",
+            "link": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1796911200000,
+            "date": "2026-12-10",
+            "title": "Honoring human rights defenders",
+            "summary_kr": "OpenAI는 세계 인권의 날을 맞아 인권 옹호자들이 AI를 안전하고 효과적으로 활용해 권익 보호 활동을 수행할 수 있도록 전용 기술 자원과 보안 가이드를 제공합니다.",
+            "summary_en": "In observance of Human Rights Day, OpenAI is providing human rights defenders with tailored resources, security guidance, and advanced tools to safely leverage AI in their advocacy and protection efforts.",
+            "link": "https://openai.com/index/honoring-human-rights-defenders"
+        },
+        {
+            "company": "OpenAI",
+            "timestamp": 1796904000000,
+            "date": "2026-12-10",
+            "title": "Additional information for Australian users",
+            "summary_kr": "본 서비스는 호주 개인정보 보호법에 따라 계정 관리, 보안 조치, 서비스 개인화 및 규정 준수를 위해 사용자 데이터를 활용하는 방식에 대한 투명성을 제공합니다.",
+            "summary_en": "To ensure compliance with Australian privacy law, the company provides transparency on how user data is utilized for account management, security enforcement, service personalization, and regulatory adherence.",
+            "link": "https://openai.com/policies/au-privacy-information"
+        },
         {
             "company": "OpenAI",
             "timestamp": 1796889600000,
@@ -873,33 +900,6 @@
             "summary_kr": "AI 모델의 일상적 질문에 대한 일관된 답변 능력을 평가하기 위해 새로운 벤치마크인 'Humanity’s First Exam(HFE)'이 출시되었으며, 이를 고도화하기 위한 캐글 해커톤이 진행됩니다.",
             "summary_en": "The 'Humanity’s First Exam' (HFE) benchmark has been launched on Kaggle to evaluate the consistency of LLMs in answering everyday questions, accompanied by a community-driven hackathon to enhance the dataset.",
             "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1795545845000,
-            "date": "2026-11-24",
-            "title": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
-            "summary_kr": "NVIDIA Cosmos 3 Nano를 12GB VRAM 환경에서도 구동할 수 있도록, Hugging Face Diffusers의 스트리밍 어댑터를 활용해 모델 가중치를 시스템 RAM에 분산 저장하고 연산 시에만 GPU로 전송하는 최적화 기법을 소개합니다.",
-            "summary_en": "This guide demonstrates how to run NVIDIA Cosmos 3 Nano on 12GB VRAM GPUs by using a Hugging Face Diffusers streaming adapter to offload model weights to system RAM, dynamically transferring them to the GPU during inference.",
-            "link": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1795539600000,
-            "date": "2026-11-24",
-            "title": "Prepare Market Data for Forecasting with NVIDIA Megatron Core",
-            "summary_kr": "NVIDIA Megatron Core를 활용해 정형화된 시장 데이터를 효과적으로 전처리하고, 이를 Transformer 모델 학습에 적용하여 수익률 및 거래량을 예측하는 파이프라인을 구축할 수 있습니다.",
-            "summary_en": "NVIDIA Megatron Core provides a scalable framework to preprocess market data into model-ready tensors, enabling the training of Transformer models for multi-horizon return and trading volume forecasting.",
-            "link": "https://developer.nvidia.com/blog/prepare-market-data-for-forecasting-with-nvidia-megatron-core"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1795539600000,
-            "date": "2026-11-24",
-            "title": "What’s New for Game Developers: AI Animation and RTX Tools",
-            "summary_kr": "엔비디아는 DLSS 5, 언리얼 엔진용 AI 애니메이션 모델 'Kimodo', 그리고 개선된 추론 SDK를 통해 게임 개발자들에게 고품질 그래픽과 창의적 제어 기능을 제공합니다.",
-            "summary_en": "NVIDIA is empowering game developers with advanced tools including DLSS 5, the new AI-driven 'Kimodo' animation framework for Unreal Engine, and updated inference SDKs to enhance graphical fidelity and creative workflow.",
-            "link": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools"
         }
     ]
 }
