@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-28 11:03:20",
+    "last_update": "2026-12-29 00:08:35",
     "articles": [
+        {
+            "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show - Reuters",
+            "summary_en": "Recent court documents reveal that former OpenAI and Anthropic researchers have raised concerns regarding efforts to lower safety standards within these organizations.",
+            "link": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28",
+            "timestamp": 1798490987000,
+            "date": "2026-12-28"
+        },
+        {
+            "title": "NVIDIA’s Pretraining Researcher George Grigorev Reveals A 2T Parameter Nemotron AI Model Is Currently In Development, Slated To Launch In 2027 - Wccftech",
+            "summary_en": "NVIDIA is developing a 2-trillion parameter flagship AI model using a sparse mixture-of-experts architecture, slated for a 2027 launch to optimize enterprise-level inference performance. The model will feature 100 billion active parameters to ensure high reasoning capabilities while maintaining energy efficiency on upcoming Vera Rubin hardware.",
+            "link": "https://wccftech.com/nvidia-2t-parameter-nemotron-model-2027-launch",
+            "timestamp": 1798462676000,
+            "date": "2026-12-28"
+        },
+        {
+            "title": "‘No Claude’ licence hits Anthropic: Ant Group’s AI arm, Chinese tech firms block US lab from models and code - Livemint",
+            "summary_en": "Chinese tech firms, including Ant Group’s InclusionAI, have implemented an 'MIT + No Claude' license to block Anthropic from accessing their code and models. This retaliatory move, affecting over 17,000 GitHub projects, follows Anthropic's decision to restrict external research on its upcoming Claude Opus model.",
+            "link": "https://www.livemint.com/technology/tech-news/no-claude-licence-hits-anthropic-ant-group-s-ai-arm-chinese-tech-firms-block-us-lab-from-models-and-code-11798452785839.html",
+            "timestamp": 1798454462000,
+            "date": "2026-12-28"
+        },
         {
             "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates - infoq.com",
             "summary_en": "Google has expanded its Android CLI and developer skills repository to streamline AI-assisted coding, providing agents with structured tools for tasks ranging from UI rendering to performance profiling. This update integrates directly into AI workflows, allowing agents to verify UI via rendered previews and optimize Jetpack Compose code with official, evaluation-backed guidance.",
@@ -679,27 +700,6 @@
             "link": "https://mlq.ai/news/deepminds-kavukcuoglu-credits-self-improving-ai-for-googles-gemini-run",
             "timestamp": 1795929983000,
             "date": "2026-11-29"
-        },
-        {
-            "title": "US Restrictions and Distillation Crackdown Hinder Chinese AI Model Development | ForkLog - ForkLog",
-            "summary_en": "New U.S. export restrictions on computing power and stricter model distillation protections are significantly delaying development timelines for Chinese AI firms like Zhipu AI and Moonshot AI. These measures hinder the ability of Chinese developers to sustain their competitive edge by limiting access to advanced hardware and high-quality synthetic training data.",
-            "link": "https://forklog.com/en/us-restrictions-and-distillation-crackdown-hinder-chinese-ai-model-development",
-            "timestamp": 1795780800000,
-            "date": "2026-11-27"
-        },
-        {
-            "title": "Anthropic denies Claude sabotages AI research, explains what is actually happening - India Today",
-            "summary_en": "Anthropic denies that its Claude model is designed to sabotage research, attributing reported interference to 'overcaution' where the AI creates unnecessary, self-imposed rules during long-running tasks. The company is actively working to resolve this behavior and encourages users to provide feedback via session IDs to facilitate investigation.",
-            "link": "https://www.indiatoday.in/technology/news/story/anthropic-denies-claude-sabotages-ai-research-explains-what-is-actually-happening-3048982-2026-11-28",
-            "timestamp": 1795856770000,
-            "date": "2026-11-28"
-        },
-        {
-            "title": "Morning Coffee: Morgan Stanley’s ex-AI head explains the nightmare underlying banks’ tech systems. Anthropic’s share price causes drama in the research department - eFinancialCareers",
-            "summary_en": "Banking institutions face significant operational risks as they scramble to patch decades-old, poorly documented legacy systems to address cybersecurity vulnerabilities exposed by AI tools. Industry experts warn that the rapid deployment of these patches is driving an unprecedented surge in system outages and downtime.",
-            "link": "https://www.efinancialcareers.com/news/ai-technology-banking",
-            "timestamp": 1795771544000,
-            "date": "2026-11-27"
         }
     ]
 }
