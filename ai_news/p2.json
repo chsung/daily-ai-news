@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-29 10:39:59",
+    "last_update": "2026-12-29 21:47:12",
     "articles": [
+        {
+            "title": "Apple Strikes Deals With Over 25 News Publishers to Feed Siri AI | PYMNTS.com - PYMNTS.com",
+            "summary_en": "Apple has secured licensing agreements with over 25 major news publishers, including the Associated Press and USA Today, to provide verified, high-quality content for its enhanced Siri AI responses.",
+            "link": "https://www.pymnts.com/news/artificial-intelligence/2026/apple-strikes-deals-with-over-25-news-publishers-to-feed-siri-ai",
+            "timestamp": 1796069517000,
+            "date": "2026-11-30"
+        },
+        {
+            "title": "Google DeepMind Staffers Quit Over Military AI as Drone CEO Warns of Risk - Military.com",
+            "summary_en": "Google DeepMind employees are resigning over the company's expanding military AI contracts, citing concerns that current oversight is insufficient for safe deployment in defense settings. Meanwhile, industry leaders argue that rapid AI development is necessary to remain competitive against adversaries, despite the inherent risks of autonomous or semi-autonomous military systems.",
+            "link": "https://www.military.com/google-deepmind-staffers-quit-over-military-ai-as-drone-ceo-warns-of-risk",
+            "timestamp": 1796032816000,
+            "date": "2026-11-30"
+        },
+        {
+            "title": "Amazon shifts AI chip strategy toward direct hardware sales - Traders Union",
+            "summary_en": "Amazon is reportedly shifting its artificial intelligence hardware strategy to focus on direct sales of its proprietary AI chips.",
+            "link": "https://tradersunion.com/news/business-wealth/show/4465883-amazon-shifts-ai-chip",
+            "timestamp": 1796028744000,
+            "date": "2026-11-30"
+        },
         {
             "title": "OpenAI countersues Apple, alleging bid to obtain AI hardware secrets - 디지털투데이",
             "summary_en": "OpenAI has filed a countersuit against Apple, alleging that the tech giant improperly obtained trade secrets regarding OpenAI's hardware development by rehiring a former employee and pressuring supply chain partners. The legal conflict, which escalated following Apple's initial lawsuit against OpenAI and two former employees, centers on accusations of corporate espionage and anticompetitive behavior in the AI hardware sector.",
@@ -679,27 +700,6 @@
             "link": "https://www.chosun.com/english/industry-en/2026/11/10/NE5WIIIF7VAUPCW6KN2YDVZTP4",
             "timestamp": 1794300416000,
             "date": "2026-11-10"
-        },
-        {
-            "title": "Nvidia launches GR00T 2, a robot model that learns new skills from human video, and Isaac Lab 3 at CoRL - MLQ.ai",
-            "summary_en": "NVIDIA has unveiled GR00T 2, a foundational model that enables robots to acquire new skills by observing human video, alongside the release of Isaac Lab 3. These technologies were introduced at the Conference on Robot Learning (CoRL) to accelerate the development and training of autonomous robotic systems.",
-            "link": "https://mlq.ai/news/nvidia-launches-gr00t-2-a-robot-model-that-learns-new-skills-from-human-video-and-isaac-lab-3-at-corl",
-            "timestamp": 1794268633000,
-            "date": "2026-11-09"
-        },
-        {
-            "title": "Introducing Our Smallest, Most Efficient Model: Muse Ember - Meta AI",
-            "summary_en": "Meta has introduced Muse Ember, a highly efficient model optimized for agentic workflows like coding and document parsing, delivering superior intelligence-per-dollar compared to Claude Haiku 5.5 and GPT-6 Luna. Priced at $0.10 per million input tokens, it features a 1M-token context window and is specifically engineered to handle complex, multi-step business process automation.",
-            "link": "https://research.meta.ai/blog/muse-ember",
-            "timestamp": 1794246687000,
-            "date": "2026-11-09"
-        },
-        {
-            "title": "Google Unveils TPU 8tx and 8i Max for Agentic AI Workloads - The Tech Buzz",
-            "summary_en": "Google has accelerated its hardware roadmap with the release of TPU 8tx and 8i Max, its fourth TPU system launch in 2026, to meet the specialized computational demands of agentic AI. These chips are purpose-built for autonomous systems that reason and plan, reflecting a strategic shift toward custom silicon as cloud providers look to reduce reliance on third-party GPU providers.",
-            "link": "https://www.techbuzz.ai/articles/google-unveils-tpu-8tx-and-8i-max-for-agentic-ai-workloads",
-            "timestamp": 1794232860000,
-            "date": "2026-11-09"
         }
     ]
 }

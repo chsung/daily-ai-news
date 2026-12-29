@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-29 10:39:59",
+    "last_update": "2026-12-29 21:47:12",
     "articles": [
+        {
+            "title": "NVIDIA, Sheba, Sapir College partner to establish AI health lab in Sderot - The Jerusalem Post",
+            "summary_en": "NVIDIA, Sheba Medical Center, and Sapir College are partnering to launch the Sderot Health AI Living Lab by March 2027, utilizing NVIDIA DGX B300 infrastructure to develop digital twin health simulations. The project aims to enroll 10,000 residents for long-term health monitoring to predict risks and evaluate preventive medical interventions.",
+            "link": "https://www.jpost.com/business-and-innovation/article-919690",
+            "timestamp": 1798558519000,
+            "date": "2026-12-29"
+        },
+        {
+            "title": "OpenAI, Anthropic and Google release over 70 AI models despite calls to slow down - Chosunbiz",
+            "summary_en": "Despite public calls for slowing development due to safety risks, OpenAI, Google, and Anthropic have released over 70 general-purpose and specialized AI models this year, averaging one new release every five days. This rapid pace reflects an intensified competitive drive to secure enterprise revenue and market leadership in fields like robotics, medicine, and cybersecurity.",
+            "link": "https://biz.chosun.com/en/en-it/2026/12/30/5QYOMBA5QJEQZGLGJDU5JM6WAI",
+            "timestamp": 1798578000000,
+            "date": "2026-12-29"
+        },
+        {
+            "title": "OpenAI and Anthropic face court bid to halt advanced AI development - Traders Union",
+            "summary_en": "OpenAI and Anthropic are facing legal challenges aimed at halting the development of advanced artificial intelligence systems. Due to inaccessible web content, specific details regarding the plaintiffs or the legal basis for these court actions remain unavailable.",
+            "link": "https://tradersunion.com/news/companies/show/4890743-openai-anthropic-ai-lawsuit-safety",
+            "timestamp": 1798509269000,
+            "date": "2026-12-29"
+        },
         {
             "title": "Google DeepMind Restricts Gemini's Cryptography Research, Raising Concerns About AI and Mathematics - Startup Fortune",
             "summary_en": "Google DeepMind has implemented new usage restrictions on its Gemini models to prevent the development of tools capable of breaking encryption, following concerns from U.S. national security agencies regarding AI-assisted cyber threats. This policy change has drawn significant criticism from hundreds of researchers, who argue that such limitations may inadvertently stifle legitimate progress in computational complexity and mathematical security research.",
@@ -678,27 +699,6 @@
             "summary_en": "Anthropic has identified a theoretical method to compromise lattice-based encryption standards, prompting the company to delay its next model's development by six weeks to bolster AI safety and alignment.",
             "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
             "timestamp": 1796063400000,
-            "date": "2026-11-30"
-        },
-        {
-            "title": "Apple Strikes Deals With Over 25 News Publishers to Feed Siri AI | PYMNTS.com - PYMNTS.com",
-            "summary_en": "Apple has secured licensing agreements with over 25 major news publishers, including the Associated Press and USA Today, to provide verified, high-quality content for its enhanced Siri AI responses.",
-            "link": "https://www.pymnts.com/news/artificial-intelligence/2026/apple-strikes-deals-with-over-25-news-publishers-to-feed-siri-ai",
-            "timestamp": 1796069517000,
-            "date": "2026-11-30"
-        },
-        {
-            "title": "Google DeepMind Staffers Quit Over Military AI as Drone CEO Warns of Risk - Military.com",
-            "summary_en": "Google DeepMind employees are resigning over the company's expanding military AI contracts, citing concerns that current oversight is insufficient for safe deployment in defense settings. Meanwhile, industry leaders argue that rapid AI development is necessary to remain competitive against adversaries, despite the inherent risks of autonomous or semi-autonomous military systems.",
-            "link": "https://www.military.com/google-deepmind-staffers-quit-over-military-ai-as-drone-ceo-warns-of-risk",
-            "timestamp": 1796032816000,
-            "date": "2026-11-30"
-        },
-        {
-            "title": "Amazon shifts AI chip strategy toward direct hardware sales - Traders Union",
-            "summary_en": "Amazon is reportedly shifting its artificial intelligence hardware strategy to focus on direct sales of its proprietary AI chips.",
-            "link": "https://tradersunion.com/news/business-wealth/show/4465883-amazon-shifts-ai-chip",
-            "timestamp": 1796028744000,
             "date": "2026-11-30"
         }
     ]
