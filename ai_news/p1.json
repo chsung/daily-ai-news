@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-29 21:47:12",
+    "last_update": "2026-12-30 10:28:15",
     "articles": [
+        {
+            "title": "Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them - Smithsonian Magazine",
+            "summary_en": "Anthropic has released 'Claude Conjectures,' a catalog of 270 AI-generated biological hypotheses, and pledged up to $100 million in funding to incentivize scientists to validate these findings. The initiative seeks to accelerate scientific discovery by leveraging AI agents to scan genetic and protein databases for novel biological leads.",
+            "link": "https://www.smithsonianmag.com/smart-news/anthropics-ai-found-270-potential-biological-discoveries-now-the-company-will-pay-scientists-up-to-100-million-to-test-them-180990114",
+            "timestamp": 1798562324000,
+            "date": "2026-12-29"
+        },
+        {
+            "title": "Hyundai takes Level 4 autonomous driving push to Silicon Valley with Nvidia, in-house AI - digitimes",
+            "summary_en": "Hyundai Motor Group is centralizing its autonomous driving R&D across Hyundai, Kia, and its subsidiary 42dot to advance Level 4 autonomous vehicle technology. The initiative relies on a strategic collaboration with Nvidia alongside the company's internal AI development capabilities.",
+            "link": "https://www.digitimes.com/news/a20261230PD219/hyundai-autonomous-driving-nvidia-development-silicon-valley.html",
+            "timestamp": 1798601746000,
+            "date": "2026-12-30"
+        },
         {
             "title": "NVIDIA, Sheba, Sapir College partner to establish AI health lab in Sderot - The Jerusalem Post",
             "summary_en": "NVIDIA, Sheba Medical Center, and Sapir College are partnering to launch the Sderot Health AI Living Lab by March 2027, utilizing NVIDIA DGX B300 infrastructure to develop digital twin health simulations. The project aims to enroll 10,000 residents for long-term health monitoring to predict risks and evaluate preventive medical interventions.",
@@ -686,20 +700,6 @@
             "link": "https://mlq.ai/news/nsa-asked-openai-and-anthropic-to-pause-cryptography-research-nyt-reports",
             "timestamp": 1796333280000,
             "date": "2026-12-03"
-        },
-        {
-            "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself - Reuters",
-            "summary_en": "Anthropic CEO Dario Amodei has publicly outlined a strategic plan to implement safety-focused constraints, or 'speed limits,' on the self-improvement capabilities of artificial intelligence systems.",
-            "link": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30",
-            "timestamp": 1796059504000,
-            "date": "2026-11-30"
-        },
-        {
-            "title": "Anthropic says it has cracked form of advanced data protection encryption - The Guardian",
-            "summary_en": "Anthropic has identified a theoretical method to compromise lattice-based encryption standards, prompting the company to delay its next model's development by six weeks to bolster AI safety and alignment.",
-            "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-            "timestamp": 1796063400000,
-            "date": "2026-11-30"
         }
     ]
 }
