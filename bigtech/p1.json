@@ -1,6 +1,15 @@
 {
-    "last_update": "2026-12-29 21:57:18",
+    "last_update": "2026-12-30 23:43:48",
     "articles": [
+        {
+            "company": "Anthropic",
+            "timestamp": 1794528000000,
+            "date": "2026-11-13",
+            "title": "Building strong safety evaluations",
+            "summary_kr": "AI 안전성 평가는 모델 배포의 핵심 결정 요소이나 조작이 쉽고 재현성이 낮다는 한계가 있습니다. 이를 극복하기 위해 심리학 분야의 연구 방법론을 도입하고 다학제적 전문가 협업 및 안전한 평가 환경 구축이 필수적입니다.",
+            "summary_en": "AI safety evaluations are critical for deployment decisions but often face challenges regarding replicability and susceptibility to gaming. To ensure robust assessments, organizations must adopt rigorous methodological reforms from psychology, foster interdisciplinary collaboration, and implement secure, sandboxed testing environments.",
+            "link": "https://www.anthropic.com/research/building-strong-safety-evaluations"
+        },
         {
             "company": "Google",
             "timestamp": 1798556400000,
@@ -891,15 +900,6 @@
             "summary_kr": "NVIDIA Halos SAFE는 시나리오 생성, VLM 기반의 위험 분석, 데이터 과학적 통계 모델링을 통해 자율주행차의 안전성 검증 효율을 극대화하는 통합 프레임워크입니다.",
             "summary_en": "NVIDIA Halos SAFE is an integrated framework that accelerates autonomous vehicle safety validation by combining scenario generation, VLM-based behavioral analysis, and statistical data science methods.",
             "link": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe"
-        },
-        {
-            "company": "OpenAI",
-            "timestamp": 1796914800000,
-            "date": "2026-12-10",
-            "title": "Investing in San Francisco",
-            "summary_kr": "오픈AI는 샌프란시스코의 주택난 해소를 위해 'SF 하우징 촉매 기금'에 최대 1억 달러를 투자하며, 지역 사회 내 주택 건설 가속화 및 주민 대상 디지털 교육 지원을 강화합니다.",
-            "summary_en": "OpenAI is committing up to $100 million to the SF Housing Catalyst Fund to accelerate local housing construction while continuing to support digital skills training and small businesses in San Francisco.",
-            "link": "https://openai.com/index/investing-in-san-francisco-housing"
         }
     ]
 }

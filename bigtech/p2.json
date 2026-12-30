@@ -1,6 +1,15 @@
 {
-    "last_update": "2026-12-29 21:57:18",
+    "last_update": "2026-12-30 23:43:48",
     "articles": [
+        {
+            "company": "OpenAI",
+            "timestamp": 1796914800000,
+            "date": "2026-12-10",
+            "title": "Investing in San Francisco",
+            "summary_kr": "오픈AI는 샌프란시스코의 주택난 해소를 위해 'SF 하우징 촉매 기금'에 최대 1억 달러를 투자하며, 지역 사회 내 주택 건설 가속화 및 주민 대상 디지털 교육 지원을 강화합니다.",
+            "summary_en": "OpenAI is committing up to $100 million to the SF Housing Catalyst Fund to accelerate local housing construction while continuing to support digital skills training and small businesses in San Francisco.",
+            "link": "https://openai.com/index/investing-in-san-francisco-housing"
+        },
         {
             "company": "Microsoft",
             "timestamp": 1796912982000,
@@ -891,15 +900,6 @@
             "summary_kr": "AI 모델 Claude가 양자 회로 설계를 최적화하여 양자 알고리즘에 필요한 자원을 획기적으로 줄임으로써, 기존 하드웨어 개선 없이도 양자 컴퓨팅의 효율성을 크게 향상시켰습니다.",
             "summary_en": "Claude has demonstrated the ability to optimize quantum circuit designs, significantly reducing resource requirements and enhancing quantum computing efficiency without the need for hardware improvements.",
             "link": "https://www.anthropic.com/research/designing-efficient-quantum-circuits"
-        },
-        {
-            "company": "Google",
-            "timestamp": 1795548600000,
-            "date": "2026-11-24",
-            "title": "We’re launching Humanity’s First Exam and a Kaggle hackathon to test LLM reliability.",
-            "summary_kr": "AI 모델의 일상적 질문에 대한 일관된 답변 능력을 평가하기 위해 새로운 벤치마크인 'Humanity’s First Exam(HFE)'이 출시되었으며, 이를 고도화하기 위한 캐글 해커톤이 진행됩니다.",
-            "summary_en": "The 'Humanity’s First Exam' (HFE) benchmark has been launched on Kaggle to evaluate the consistency of LLMs in answering everyday questions, accompanied by a community-driven hackathon to enhance the dataset.",
-            "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam"
         }
     ]
 }

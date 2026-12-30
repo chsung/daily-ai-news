@@ -1,6 +1,15 @@
 {
-    "last_update": "2026-12-29 21:57:18",
+    "last_update": "2026-12-30 23:43:48",
     "articles": [
+        {
+            "company": "Google",
+            "timestamp": 1795548600000,
+            "date": "2026-11-24",
+            "title": "We’re launching Humanity’s First Exam and a Kaggle hackathon to test LLM reliability.",
+            "summary_kr": "AI 모델의 일상적 질문에 대한 일관된 답변 능력을 평가하기 위해 새로운 벤치마크인 'Humanity’s First Exam(HFE)'이 출시되었으며, 이를 고도화하기 위한 캐글 해커톤이 진행됩니다.",
+            "summary_en": "The 'Humanity’s First Exam' (HFE) benchmark has been launched on Kaggle to evaluate the consistency of LLMs in answering everyday questions, accompanied by a community-driven hackathon to enhance the dataset.",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam"
+        },
         {
             "company": "NVIDIA",
             "timestamp": 1795545845000,
@@ -891,15 +900,6 @@
             "summary_kr": "NVIDIA가 공개한 cuDLA 파이썬 바인딩을 통해 개발자는 C++ 없이도 Jetson AGX Orin 환경에서 DLA 하드웨어를 활용해 효율적인 AI 추론을 구현할 수 있게 되었습니다.",
             "summary_en": "NVIDIA's new cuDLA Python bindings enable developers to execute efficient AI inference on Jetson AGX Orin hardware directly through Python, eliminating the need for C++ runtime management.",
             "link": "https://developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla"
-        },
-        {
-            "company": "NVIDIA",
-            "timestamp": 1794589200000,
-            "date": "2026-11-13",
-            "title": "When One GPU Isn’t Enough: Serving GLM-5.3 Across Two NVIDIA DGX Stations with vLLM",
-            "summary_kr": "본 기사는 7530억 파라미터 규모의 GLM-5.3 모델을 단일 GPU 용량 한계를 넘어, RDMA로 연결된 두 대의 NVIDIA DGX 스테이션에서 vLLM과 텐서 병렬 처리를 통해 구동하는 방법을 설명합니다.",
-            "summary_en": "This article demonstrates how to serve the 753B-parameter GLM-5.3 model by leveraging vLLM and tensor parallelism to split model weights across two RDMA-connected NVIDIA DGX Stations.",
-            "link": "https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm"
         }
     ]
 }
