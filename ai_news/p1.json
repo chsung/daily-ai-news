@@ -1,6 +1,20 @@
 {
-    "last_update": "2026-12-30 10:28:15",
+    "last_update": "2026-12-31 10:26:55",
     "articles": [
+        {
+            "title": "Anthropic confirms it was a target too; CEO backs law tying AI research computing to security - CASRAI",
+            "summary_en": "Following recent cyberattacks, Anthropic CEO Dario Amodei is advocating for legislation that links research computing capacity to verified security standards. Amodei acknowledged that current industry security remains insufficient against sophisticated threats and emphasized that protecting model weights is now prioritized over rapid development.",
+            "link": "https://casrai.org/news/anthropic-attacks-amodei-research-compute-security-law-2026",
+            "timestamp": 1798679312000,
+            "date": "2026-12-31"
+        },
+        {
+            "title": "OpenAI chair says AI could replace sales development workers - Yahoo Finance",
+            "summary_en": "OpenAI chair Bret Taylor predicts that AI agents will automate front-line sales development roles, arguing that AI can reduce communication costs by up to two orders of magnitude. This shift would allow companies to pursue previously unprofitable leads while restructuring teams to focus on higher-level sales engagement.",
+            "link": "https://finance.yahoo.com/technology/ai/articles/openai-chair-says-ai-could-110002739.html",
+            "timestamp": 1798628402000,
+            "date": "2026-12-30"
+        },
         {
             "title": "Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them - Smithsonian Magazine",
             "summary_en": "Anthropic has released 'Claude Conjectures,' a catalog of 270 AI-generated biological hypotheses, and pledged up to $100 million in funding to incentivize scientists to validate these findings. The initiative seeks to accelerate scientific discovery by leveraging AI agents to scan genetic and protein databases for novel biological leads.",
@@ -685,20 +699,6 @@
             "summary_en": "Google has released MedGemma 2, an open-source model built on Gemma 4 that features native tool calling and chain-of-thought reasoning to support complex clinical workflows. The model demonstrates significant performance improvements over its predecessor, including up to a 56% boost in clinical calculation accuracy and enhanced source grounding for healthcare applications.",
             "link": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
             "timestamp": 1796317994000,
-            "date": "2026-12-03"
-        },
-        {
-            "title": "Snowflake Expands Microsoft Collaboration with Multi-Billion Dollar Commitment to Accelerate the Agentic Enterprise - Snowflake",
-            "summary_en": "Snowflake has announced a multi-billion dollar commitment to strengthen its collaboration with Microsoft, aimed at accelerating the development and deployment of agentic AI solutions for enterprises.",
-            "link": "https://www.snowflake.com/en/news/press-releases/snowflake-expands-microsoft-collaboration",
-            "timestamp": 1796246584000,
-            "date": "2026-12-02"
-        },
-        {
-            "title": "NSA asked OpenAI and Anthropic to pause crypto research after undisclosed breakthroughs - MLQ.ai",
-            "summary_en": "The U.S. National Security Agency reportedly requested that OpenAI and Anthropic halt specific cryptographic research following the discovery of undisclosed breakthroughs in the field.",
-            "link": "https://mlq.ai/news/nsa-asked-openai-and-anthropic-to-pause-cryptography-research-nyt-reports",
-            "timestamp": 1796333280000,
             "date": "2026-12-03"
         }
     ]
