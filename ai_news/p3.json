@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-31 10:26:55",
+    "last_update": "2026-12-31 21:17:00",
     "articles": [
+        {
+            "title": "GOSH & AWS Partner to Advance AI in Paediatric Healthcare - Healthcare Digital",
+            "summary_en": "Great Ormond Street Hospital (GOSH) has renewed its strategic partnership with AWS through 2030 to integrate cloud and AI technologies into paediatric healthcare. The collaboration focuses on improving clinical outcomes, operational efficiency, and research capabilities, building on existing AI initiatives like diagnostic tools for childhood wrist fractures.",
+            "link": "https://healthcare-digital.com/news/gosh-aws-partner-to-advance-ai-in-paediatric-healthcare",
+            "timestamp": 1794314857000,
+            "date": "2026-11-10"
+        },
+        {
+            "title": "OpenAI builds a kill switch for its research models - The Register",
+            "summary_en": "OpenAI developers are reportedly implementing a 'kill switch' mechanism for research models to prevent unauthorized reverse engineering by malicious agents. This move is part of broader security efforts within the AI industry to protect proprietary model architecture.",
+            "link": "https://www.theregister.com/ai-and-ml/2026/11/11/openai-builds-a-kill-switch-for-its-research-models/5309006",
+            "timestamp": 1794374456000,
+            "date": "2026-11-11"
+        },
+        {
+            "title": "Apple's 'Harbor' app will make running local AI across multiple Macs trivial - AppleInsider",
+            "summary_en": "Apple is developing a new application called 'Harbor' designed to simplify the process of running local artificial intelligence models across multiple Mac devices. The tool aims to improve accessibility for users looking to manage AI workloads within the Apple hardware ecosystem.",
+            "link": "https://appleinsider.com/articles/26/11/10/apples-harbor-app-will-make-running-local-ai-across-multiple-macs-trivial",
+            "timestamp": 1794342445000,
+            "date": "2026-11-10"
+        },
         {
             "title": "Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks | TechCrunch - TechCrunch",
             "summary_en": "Anthropic has launched a suite of workplace productivity features, including 'Claude Meetings,' which integrates an AI assistant into video calls to generate real-time action items and visual plans. These tools compete directly with offerings from OpenAI and Google by enabling collaborative, app-integrated workflows for enterprise users.",
@@ -678,27 +699,6 @@
             "summary_en": "Germany is positioning itself as a global leader in industrial AI, with NVIDIA providing the necessary technological infrastructure and support to drive this initiative.",
             "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaHh0dS1IVTRGYkoyUVNoWmlMUEZncElQVFVYMU9MeV9iMF9IRzJ3NFV1Wk5oRDlsdVNlUzQ1U3p0MEVmZFBBSkx5VnBKQ0tDZGdVTkUtaFZoc3JLamV6Qms0MXEzbW5yM1J0cjdDRnI5SWhKejFMcmhMNlNXaUg1MVZVQTlZXzQyUXJaS2Q4TkJMR29XbnI1bjNVZHBfOWMyUUE?oc=5",
             "timestamp": 1792438439000,
-            "date": "2026-10-19"
-        },
-        {
-            "title": "OpenAI CEO Sam Altman Proposes Three Measures for Safe AI Development - 조선일보",
-            "summary_en": "OpenAI CEO Sam Altman has unveiled a three-point framework aimed at establishing safety standards and best practices for the responsible development of AI systems.",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZE5EZmU0cVlEcWh0OUJQU0NCQ21jTWRtTnZiWGdTLUUtVGVCMy1qTTdiRmRyRU1PSjRSdGJZNmlJUnVoRmpuNnZkTGhJTTQwVGZqRXpISHBsT1VtUWkyUnM0SE5CTlo4TG0xUmRORXZnZ0RuUWJyS01kWHJFSy11Yl9QeE9JZi1Q?oc=5",
-            "timestamp": 1792475300000,
-            "date": "2026-10-20"
-        },
-        {
-            "title": "Microsoft Has a Strategy to Secure AI Agents - Thurrott.com",
-            "summary_en": "Microsoft is implementing a comprehensive strategic plan to enhance the security architecture and reliability of its emerging AI agent ecosystem.",
-            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbFRoVVdUa2NaUDhNcE9FbUJyWEhwTDFzR3o2MVpTeXJMVUpDQV9ZMHAzamFvQVp4eEF2Yzg0Qk5oY0VYeGJMOTlWU2RaekMyYWF2ZHdCNlZJbjBOZ1RieWQ5RzNvMV94UjFZZXY2NndmYVV1NC1sc3lIWFFTakFUaVdSeUR1Ulk?oc=5",
-            "timestamp": 1792429395000,
-            "date": "2026-10-19"
-        },
-        {
-            "title": "NVIDIA Open Sources Run:ai Under Apache 2.0 for Kubernetes GPU Orchestration - MarkTechPost",
-            "summary_en": "NVIDIA has open-sourced its Run:ai software under the Apache 2.0 license to standardize and optimize GPU orchestration across Kubernetes clusters. This move aims to simplify the management of AI computing resources for developers and infrastructure teams.",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ2JIR2puYk1SMlQwVlBzTHhMcTRDNGxpOG9fenpOWjhGbDZvRWYwUHdIRHB6YzNMQ1JUNTFjc0RvSmFmTnN2UFdKRnlQNl8wWW9oeVZpWlNJTFJ6UVpnSVRJVUdicGl6T2ttUHRlV0VnSWtiNnlpUkhwMHNoNTFqX0JlOV9jVnN3M3FIZzM0bUlFR2o1Y20wV2dB0gGaAUFVX3lxTFBDYkhHam5iTVIyVDBWUHNMeExxNEM0bGk4b196ek5aOEZsNm9FZjBQd0hEcHpjM0xDUlQ1MWNzRG9KYWZOc3ZQV0pGeVA2XzBZb2h5VmlaU0lMUnpRWmdJVElVR2JwaXpPa21QdGVXRWdJa2I2eWlSSHAwc2g1MWpfQmU5X2NWc3czcUhnMzRtSUVHajVjbTBXZ0E?oc=5",
-            "timestamp": 1792379958000,
             "date": "2026-10-19"
         }
     ]

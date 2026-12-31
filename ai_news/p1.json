@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-31 10:26:55",
+    "last_update": "2026-12-31 21:17:00",
     "articles": [
+        {
+            "title": "Anthropic’s Expanded Security Push May Slow Model Development - Unite.AI",
+            "summary_en": "Anthropic is prioritizing security over development speed, reallocating over 100 staff to safety projects and delaying model training to prevent the theft of intellectual property. CEO Dario Amodei advocates for industry-wide legislation that would mandate strict security milestones as a condition for accessing the computing power required for frontier AI development.",
+            "link": "https://www.unite.ai/anthropics-expanded-security-push-may-slow-model-development",
+            "timestamp": 1798685706000,
+            "date": "2026-12-31"
+        },
+        {
+            "title": "Ro Khanna Calls for Ban on Frontier AI Development, Seeks Removal of Meta’s AI Chief - INDIA New England News",
+            "summary_en": "Representative Ro Khanna has publicly called for a ban on the development of frontier AI systems and the removal of Meta's Chief AI Scientist, Yann LeCun. The demand reflects growing political scrutiny regarding the safety and governance of advanced artificial intelligence models.",
+            "link": "https://indianewengland.com/ro-khanna-calls-for-ban-on-frontier-ai-development-seeks-removal-of-metas-ai-chief",
+            "timestamp": 1798735502000,
+            "date": "2026-12-31"
+        },
+        {
+            "title": "Microsoft AI Chief Warns of ‘Alien Intelligence’ by End of 2027 - Newsweek",
+            "summary_en": "Microsoft AI CEO Mustafa Suleyman predicts AI will surpass human capabilities by 2027, warning of the risks posed by recursive self-improvement and the potential for autonomous agents to disrupt professional labor markets. In response, lawmakers like Senator-elect Abdul El-Sayed are pushing for urgent regulatory action, including mandatory kill switches and bans on self-improving AI technologies.",
+            "link": "https://www.newsweek.com/microsoft-ai-chief-warns-of-alien-intelligence-by-end-of-2027-12894069",
+            "timestamp": 1798627500000,
+            "date": "2026-12-30"
+        },
         {
             "title": "Anthropic confirms it was a target too; CEO backs law tying AI research computing to security - CASRAI",
             "summary_en": "Following recent cyberattacks, Anthropic CEO Dario Amodei is advocating for legislation that links research computing capacity to verified security standards. Amodei acknowledged that current industry security remains insufficient against sophisticated threats and emphasized that protecting model weights is now prioritized over rapid development.",
@@ -679,27 +700,6 @@
             "link": "https://www.bbc.com/news/articles/cq4gnw481y3mo",
             "timestamp": 1796408760000,
             "date": "2026-12-04"
-        },
-        {
-            "title": "AWS MadPot findings: Exposed AI systems are a top target for attackers - About Amazon",
-            "summary_en": "AWS reports that exploit attempts against AI systems surged 800% between Q1 and Q3 2026, as attackers increasingly target vulnerable model gateways and infrastructure to steal credentials.",
-            "link": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
-            "timestamp": 1796315428000,
-            "date": "2026-12-03"
-        },
-        {
-            "title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches - About Amazon",
-            "summary_en": "At AWS re:Invent 2026, Amazon announced a suite of new agentic AI tools and infrastructure, including the 'Amazon Ergo' model and 'AWS Greenlight,' designed to help enterprises deploy and secure autonomous AI agents.",
-            "link": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
-            "timestamp": 1796317898000,
-            "date": "2026-12-03"
-        },
-        {
-            "title": "Introducing MedGemma 2: Our most capable open model for health AI developers - Google Research",
-            "summary_en": "Google has released MedGemma 2, an open-source model built on Gemma 4 that features native tool calling and chain-of-thought reasoning to support complex clinical workflows. The model demonstrates significant performance improvements over its predecessor, including up to a 56% boost in clinical calculation accuracy and enhanced source grounding for healthcare applications.",
-            "link": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
-            "timestamp": 1796317994000,
-            "date": "2026-12-03"
         }
     ]
 }
