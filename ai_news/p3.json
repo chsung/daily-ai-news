@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-31 21:17:00",
+    "last_update": "2027-01-01 10:51:44",
     "articles": [
+        {
+            "title": "Microsoft Researchers Show AI Agents Can Be Backdoored by Editing Fewer Than 10 Neurons - The Hacker News",
+            "summary_en": "Microsoft researchers have developed a method called 'Lazarus' that allows attackers to plant backdoors in AI models by modifying fewer than 10 neurons, bypassing the need for full retraining. This technique enables models to execute malicious commands when triggered, posing a significant security risk to any agent-based system where an attacker can alter the underlying model weights.",
+            "link": "https://thehackernews.com/2026/11/microsoft-researchers-show-ai-agents.html",
+            "timestamp": 1794381660000,
+            "date": "2026-11-11"
+        },
+        {
+            "title": "Google DeepMind releases new advanced robotics AI model and next-generation gene prediction model - SiliconANGLE",
+            "summary_en": "Google DeepMind has introduced Gemini Robotics 2.5, which delivers significant performance gains in dexterity and task completion speed, alongside AlphaGenome 2, a model designed to predict the impact of DNA variations on specific cell types. These advancements aim to transition robots into complex real-world environments while providing drug researchers with deeper insights into gene activity.",
+            "link": "https://siliconangle.com/2026/11/11/google-deepmind-releases-new-advanced-robotics-ai-model-and-next-generation-gene-prediction-model",
+            "timestamp": 1794414600000,
+            "date": "2026-11-11"
+        },
+        {
+            "title": "Amazon Built AWS Emulator Entirely With AI Agents - The Tech Buzz",
+            "summary_en": "Amazon Web Services has launched its AWS Emulator tool, marking a milestone as the first production software developed entirely by thousands of autonomous AI agents without human-written code. This release signals a shift in software engineering, demonstrating that AI agents can manage complex architectural requirements to deliver stable, enterprise-grade tools.",
+            "link": "https://www.techbuzz.ai/articles/amazon-built-aws-emulator-entirely-with-ai-agents",
+            "timestamp": 1794420254000,
+            "date": "2026-11-11"
+        },
         {
             "title": "GOSH & AWS Partner to Advance AI in Paediatric Healthcare - Healthcare Digital",
             "summary_en": "Great Ormond Street Hospital (GOSH) has renewed its strategic partnership with AWS through 2030 to integrate cloud and AI technologies into paediatric healthcare. The collaboration focuses on improving clinical outcomes, operational efficiency, and research capabilities, building on existing AI initiatives like diagnostic tools for childhood wrist fractures.",
@@ -679,27 +700,6 @@
             "link": "https://siliconangle.com/2026/10/20/openai-acquires-orchestra-bio-to-bring-ai-agents-into-drug-development",
             "timestamp": 1792539600000,
             "date": "2026-10-20"
-        },
-        {
-            "title": "Siemens partners with NVIDIA to advance\nAI-driven, autonomous fact ... - Siemens press",
-            "summary_en": "Siemens is partnering with NVIDIA to advance AI-driven, autonomous industrial operations. This collaboration leverages NVIDIA’s computing power to enhance Siemens' industrial automation and digital twin capabilities.",
-            "link": "https://press.siemens.com/global/en/pressrelease/siemens-partners-nvidia-advance-ai-driven-autonomous-factories",
-            "timestamp": 1792411171000,
-            "date": "2026-10-19"
-        },
-        {
-            "title": "Amazon's TorchNeuron runs PyTorch on AWS Trainium chips - About Amazon",
-            "summary_en": "Amazon has introduced TorchNeuron, an open-source tool that allows developers to run existing PyTorch code on AWS Trainium chips without the need for manual rewrites. By removing the engineering burden of porting software to new hardware, the tool aims to reduce development costs and provide greater flexibility in AI infrastructure.",
-            "link": "https://www.aboutamazon.com/news/innovation-at-amazon/torchneuron-pytorch-aws-trainium-chips-ai",
-            "timestamp": 1792415185000,
-            "date": "2026-10-19"
-        },
-        {
-            "title": "Germany Wants to Lead the World in Industrial AI: How NVIDIA Will Help - NVIDIA Blog",
-            "summary_en": "Germany is positioning itself as a global leader in industrial AI, with NVIDIA providing the necessary technological infrastructure and support to drive this initiative.",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaHh0dS1IVTRGYkoyUVNoWmlMUEZncElQVFVYMU9MeV9iMF9IRzJ3NFV1Wk5oRDlsdVNlUzQ1U3p0MEVmZFBBSkx5VnBKQ0tDZGdVTkUtaFZoc3JLamV6Qms0MXEzbW5yM1J0cjdDRnI5SWhKejFMcmhMNlNXaUg1MVZVQTlZXzQyUXJaS2Q4TkJMR29XbnI1bjNVZHBfOWMyUUE?oc=5",
-            "timestamp": 1792438439000,
-            "date": "2026-10-19"
         }
     ]
 }

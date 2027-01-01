@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-31 21:17:00",
+    "last_update": "2027-01-01 10:51:44",
     "articles": [
+        {
+            "title": "Microsoft AI Chief Warns Humanity Could Lose Control of AI in 2027 - Islam Times - اسلام تايمز",
+            "summary_en": "Microsoft AI Chief Mustafa Suleyman warns that rapid advancements in self-improving AI systems could lead to a loss of human control by 2027. He advocates for international cooperation and mandatory safety protocols to mitigate risks of cyberattacks and societal disruption before a major incident occurs.",
+            "link": "https://www.islamtimes.com/en/news/1321712/microsoft-ai-chief-warns-humanity-could-lose-control-of-in-2027",
+            "timestamp": 1798794003000,
+            "date": "2027-01-01"
+        },
+        {
+            "title": "Ro Khanna Calls for Ban on Frontier AI Development, Seeks Removal of Meta’s AI Chief - INDIA New England News",
+            "summary_en": "Congressman Ro Khanna has called for a ban on frontier AI development and the removal of Meta's Chief AI Officer Alexandr Wang following a controversy over Wang's derogatory remarks regarding human intelligence. The incident highlights intensifying political scrutiny in Washington over corporate power concentration and the societal impacts of advanced AI.",
+            "link": "https://indianewengland.com/ro-khanna-calls-for-ban-on-frontier-ai-development-seeks-removal-of-metas-ai-chief/",
+            "timestamp": 1798735656000,
+            "date": "2026-12-31"
+        },
+        {
+            "title": "Apple to release AI glasses, iPhone 20 and robotic home device in 2027 - The News International",
+            "summary_en": "Apple is reportedly planning a significant 2027 hardware rollout, including AI-powered smart glasses, a robotic smart home display, and a 20th-anniversary iPhone model. These developments signify a push to integrate advanced AI capabilities across a broader ecosystem of mobile, wearable, and home devices.",
+            "link": "https://www.thenews.com.pk/latest/1429806-apple-to-release-ai-glasses-iphone-20-and-robotic-home-device-in-2027",
+            "timestamp": 1798733820000,
+            "date": "2026-12-31"
+        },
         {
             "title": "Anthropic’s Expanded Security Push May Slow Model Development - Unite.AI",
             "summary_en": "Anthropic is prioritizing security over development speed, reallocating over 100 staff to safety projects and delaying model training to prevent the theft of intellectual property. CEO Dario Amodei advocates for industry-wide legislation that would mandate strict security milestones as a condition for accessing the computing power required for frontier AI development.",
@@ -678,27 +699,6 @@
             "summary_en": "Anthropic has joined the NSA in a coordinated warning urging organizations to rapidly migrate to post-quantum cryptography to mitigate future encryption vulnerabilities exposed by AI research. This initiative positions Anthropic as a key player in security compliance, though it also invites increased regulatory scrutiny over the firm's role in AI cryptanalysis.",
             "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-ant-joins-nsa-quantum-231702343.html",
             "timestamp": 1796426222000,
-            "date": "2026-12-04"
-        },
-        {
-            "title": "Capital Group Launches AI Connector for Anthropic's Claude to Empower Financial Advisors - FF News",
-            "summary_en": "Capital Group has launched an AI connector integrating Anthropic's Claude into its platform to provide financial advisors with enhanced data analysis and decision-making capabilities. This deployment reflects the growing trend of financial institutions leveraging large language models to streamline advisory workflows.",
-            "link": "https://ffnews.com/news/as-ai-becomes-the-new-front-door-for-advisors-capital-group-brings-its-leading-i-5c9b3c34",
-            "timestamp": 1796407431000,
-            "date": "2026-12-04"
-        },
-        {
-            "title": "Anthropic Report Details AI Misuse Cases That Could Support Biological Weapons Development - Communications of the ACM",
-            "summary_en": "Anthropic has released a report detailing specific use cases where AI systems could be exploited to assist in the development of biological weapons.",
-            "link": "https://cacm.acm.org/news/anthropic-report-details-ai-misuse-cases-that-could-support-biological-weapons-development",
-            "timestamp": 1796411343000,
-            "date": "2026-12-04"
-        },
-        {
-            "title": "Tech giants agree to 10 rules for AI development after meeting with the King - BBC",
-            "summary_en": "Major tech companies including Nvidia, Google, and Microsoft have committed to the 'Dumfries House Principles,' a new 10-point framework focused on human-centered and safe AI development.",
-            "link": "https://www.bbc.com/news/articles/cq4gnw481y3mo",
-            "timestamp": 1796408760000,
             "date": "2026-12-04"
         }
     ]

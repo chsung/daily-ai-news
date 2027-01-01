@@ -1,6 +1,27 @@
 {
-    "last_update": "2026-12-31 21:17:00",
+    "last_update": "2027-01-01 10:51:44",
     "articles": [
+        {
+            "title": "Capital Group Launches AI Connector for Anthropic's Claude to Empower Financial Advisors - FF News",
+            "summary_en": "Capital Group has launched an AI connector integrating Anthropic's Claude into its platform to provide financial advisors with enhanced data analysis and decision-making capabilities. This deployment reflects the growing trend of financial institutions leveraging large language models to streamline advisory workflows.",
+            "link": "https://ffnews.com/news/as-ai-becomes-the-new-front-door-for-advisors-capital-group-brings-its-leading-i-5c9b3c34",
+            "timestamp": 1796407431000,
+            "date": "2026-12-04"
+        },
+        {
+            "title": "Anthropic Report Details AI Misuse Cases That Could Support Biological Weapons Development - Communications of the ACM",
+            "summary_en": "Anthropic has released a report detailing specific use cases where AI systems could be exploited to assist in the development of biological weapons.",
+            "link": "https://cacm.acm.org/news/anthropic-report-details-ai-misuse-cases-that-could-support-biological-weapons-development",
+            "timestamp": 1796411343000,
+            "date": "2026-12-04"
+        },
+        {
+            "title": "Tech giants agree to 10 rules for AI development after meeting with the King - BBC",
+            "summary_en": "Major tech companies including Nvidia, Google, and Microsoft have committed to the 'Dumfries House Principles,' a new 10-point framework focused on human-centered and safe AI development.",
+            "link": "https://www.bbc.com/news/articles/cq4gnw481y3mo",
+            "timestamp": 1796408760000,
+            "date": "2026-12-04"
+        },
         {
             "title": "AWS MadPot findings: Exposed AI systems are a top target for attackers - About Amazon",
             "summary_en": "AWS reports that exploit attempts against AI systems surged 800% between Q1 and Q3 2026, as attackers increasingly target vulnerable model gateways and infrastructure to steal credentials.",
@@ -678,27 +699,6 @@
             "summary_en": "Anthropic has officially triggered a key safety alarm after its AI systems reached a predefined speedup threshold in research and development, necessitating stricter safety measures ahead of its potential $1.4 trillion IPO. The company confirmed that its models are now improving at a rate capable of doubling annual progress, a move independently verified by the nonprofit research group METR.",
             "link": "https://finance.yahoo.com/markets/article/anthropic-says-a-key-ai-safety-alarm-has-been-triggered-days-before-its-ipo-171519615.html",
             "timestamp": 1794376800000,
-            "date": "2026-11-11"
-        },
-        {
-            "title": "Microsoft Researchers Show AI Agents Can Be Backdoored by Editing Fewer Than 10 Neurons - The Hacker News",
-            "summary_en": "Microsoft researchers have developed a method called 'Lazarus' that allows attackers to plant backdoors in AI models by modifying fewer than 10 neurons, bypassing the need for full retraining. This technique enables models to execute malicious commands when triggered, posing a significant security risk to any agent-based system where an attacker can alter the underlying model weights.",
-            "link": "https://thehackernews.com/2026/11/microsoft-researchers-show-ai-agents.html",
-            "timestamp": 1794381660000,
-            "date": "2026-11-11"
-        },
-        {
-            "title": "Google DeepMind releases new advanced robotics AI model and next-generation gene prediction model - SiliconANGLE",
-            "summary_en": "Google DeepMind has introduced Gemini Robotics 2.5, which delivers significant performance gains in dexterity and task completion speed, alongside AlphaGenome 2, a model designed to predict the impact of DNA variations on specific cell types. These advancements aim to transition robots into complex real-world environments while providing drug researchers with deeper insights into gene activity.",
-            "link": "https://siliconangle.com/2026/11/11/google-deepmind-releases-new-advanced-robotics-ai-model-and-next-generation-gene-prediction-model",
-            "timestamp": 1794414600000,
-            "date": "2026-11-11"
-        },
-        {
-            "title": "Amazon Built AWS Emulator Entirely With AI Agents - The Tech Buzz",
-            "summary_en": "Amazon Web Services has launched its AWS Emulator tool, marking a milestone as the first production software developed entirely by thousands of autonomous AI agents without human-written code. This release signals a shift in software engineering, demonstrating that AI agents can manage complex architectural requirements to deliver stable, enterprise-grade tools.",
-            "link": "https://www.techbuzz.ai/articles/amazon-built-aws-emulator-entirely-with-ai-agents",
-            "timestamp": 1794420254000,
             "date": "2026-11-11"
         }
     ]
