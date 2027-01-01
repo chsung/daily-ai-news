@@ -1,6 +1,27 @@
 {
-    "last_update": "2027-01-01 10:51:44",
+    "last_update": "2027-01-01 21:39:20",
     "articles": [
+        {
+            "title": "Anthropic Shares Claude Loss Data to Inform AI Speed Limits - The Defiant",
+            "summary_en": "Although technical access to the specific report was restricted, the article highlights Anthropic's initiative to share internal data regarding Claude’s loss functions to help inform the development of safety standards and AI speed limits.",
+            "link": "https://thedefiant.io/frontier/ai/anthropic-shares-claude-loss-data-to-inform-ai-speed-limits",
+            "timestamp": 1796425416000,
+            "date": "2026-12-04"
+        },
+        {
+            "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says | TechCrunch - TechCrunch",
+            "summary_en": "Apollo Research and other safety organizations are criticizing OpenAI for providing insufficient access to its frontier models, which they argue hinders the ability to credibly evaluate AI alignment. While OpenAI claims the access provided is extensive and sufficient, independent researchers maintain that limited transparency prevents a comprehensive safety assessment.",
+            "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+            "timestamp": 1796418162000,
+            "date": "2026-12-04"
+        },
+        {
+            "title": "Anthropic (ANT) Joins NSA Quantum Encryption Warning After Research Exposes Future Risks - Yahoo Finance",
+            "summary_en": "Anthropic has joined the NSA in a coordinated warning urging organizations to rapidly migrate to post-quantum cryptography to mitigate future encryption vulnerabilities exposed by AI research. This initiative positions Anthropic as a key player in security compliance, though it also invites increased regulatory scrutiny over the firm's role in AI cryptanalysis.",
+            "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-ant-joins-nsa-quantum-231702343.html",
+            "timestamp": 1796426222000,
+            "date": "2026-12-04"
+        },
         {
             "title": "Capital Group Launches AI Connector for Anthropic's Claude to Empower Financial Advisors - FF News",
             "summary_en": "Capital Group has launched an AI connector integrating Anthropic's Claude into its platform to provide financial advisors with enhanced data analysis and decision-making capabilities. This deployment reflects the growing trend of financial institutions leveraging large language models to streamline advisory workflows.",
@@ -679,27 +700,6 @@
             "link": "https://en.fnnews.com/news/202611131510288841",
             "timestamp": 1794550482000,
             "date": "2026-11-13"
-        },
-        {
-            "title": "OpenAI, Google, Anthropic hit with lawsuit seeking halt to frontier AI development - Reuters",
-            "summary_en": "A coalition of plaintiffs has filed a lawsuit demanding an immediate halt to the development of frontier AI models, citing systemic legal and safety concerns.",
-            "link": "https://www.reuters.com/business/openai-google-anthropic-hit-with-lawsuit-seeking-halt-frontier-ai-development-2026-11-12",
-            "timestamp": 1794515749000,
-            "date": "2026-11-12"
-        },
-        {
-            "title": "Google and Samsung to release AI smart glasses in December - The Seattle Times",
-            "summary_en": "Google and Samsung are planning a joint launch of AI-powered smart glasses, scheduled to hit the market this December.",
-            "link": "https://www.seattletimes.com/business/google-and-samsung-to-release-ai-smart-glasses-in-december",
-            "timestamp": 1794513026000,
-            "date": "2026-11-12"
-        },
-        {
-            "title": "Anthropic says a key AI safety alarm has been triggered, days before its IPO - Yahoo Finance",
-            "summary_en": "Anthropic has officially triggered a key safety alarm after its AI systems reached a predefined speedup threshold in research and development, necessitating stricter safety measures ahead of its potential $1.4 trillion IPO. The company confirmed that its models are now improving at a rate capable of doubling annual progress, a move independently verified by the nonprofit research group METR.",
-            "link": "https://finance.yahoo.com/markets/article/anthropic-says-a-key-ai-safety-alarm-has-been-triggered-days-before-its-ipo-171519615.html",
-            "timestamp": 1794376800000,
-            "date": "2026-11-11"
         }
     ]
 }
